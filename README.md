@@ -25,35 +25,42 @@ jupyter lab
 ```
 
 The notebooks are committed with their outputs, so the figures are also visible without running anything.
-The notebooks read prediction scores, cached data, and metadata
-from `data/` and need neither the sequence data nor the trained models.
+Each notebook reads prediction scores, cached data, and metadata from the directory beside it
+that carries its own name with `_data` appended, and needs neither the sequence data nor the
+trained models.
 
-## Scripts for paper figures
+## Reproducing the paper figures
 
 | Notebook | Dataset | Figures |
 |---|---|---|
-| TODO | Mal-ID data, Zaslavsky et al. | 2, S1 |
+| [`notebooks/mal_id_variance_analysis.ipynb`](notebooks/mal_id_variance_analysis.ipynb) | Mal-ID data, Zaslavsky et al. | 2, S1 |
 | TODO | Mal-ID data, Zaslavsky et al. | 3, S2, S3, S4 |
 | [`notebooks/mal_id_eval.ipynb`](notebooks/mal_id_eval.ipynb) | Mal-ID data, Zaslavsky et al. | 4, S5 |
 | [`notebooks/covid19_eval.ipynb`](notebooks/covid19_eval.ipynb) | COVID-19, Milighetti et al. | 5, S6, S7, S8, S9 |
 | [`notebooks/lupus_eval.ipynb`](notebooks/lupus_eval.ipynb) | Lupus, Bashford-Rogers et al. | 6 |
 | [`notebooks/t1d_eval.ipynb`](notebooks/t1d_eval.ipynb) | Type 1 diabetes, Rawat et al. | 7, S10, S11 |
 
-Each notebook in `notebooks/` reads from its own directory under `data/` and writes to `figures/`.
+Each notebook in `notebooks/` reads from its own `<notebook>_data/` directory beside it and
+writes to `figures/`.
 
 ## Repository contents
 
-- **`notebooks/`** — one notebook per main figure, plus `paper_figures_common.py` (shared paths,
-  plot style, cohort-metadata parsing).
-- **`data/`** — inputs, one directory per dataset:
-  - **`mal_id/`** — test prediction scores per locus (BCR, TCR, BCR+TCR).
-  - **`covid19/`** — prediction scores, cohort metadata, TCR signature hits, cached V gene PCA.
-  - **`lupus/`** — prediction scores.
-  - **`t1d/`** — prediction scores (trained on Mal-ID data and retrained), baseline, DeepRC and
-    HLA-baseline predictions, cohort metadata, train/test split.
-- **`figures/`** — generated figures for the paper, each written in both formats:
-  - **`pdf/`** — vector, as used in the manuscript.
-  - **`png/`** — raster, for quick viewing.
+- **`notebooks/`** — one notebook per dataset, each paired with its own `_data/` input directory beside it, plus additional scripts.
+  - **`mal_id_variance_analysis_data/`** — standardized BCR and TCR V gene count matrices per
+    repertoire, specimen metadata, and the cached PVCA results.
+  - **`mal_id_eval_data/`** — test prediction scores per locus (BCR, TCR, BCR+TCR).
+  - **`covid19_eval_data/`** — prediction scores, cohort metadata, TCR signature hits, cached
+    V gene PCA.
+  - **`lupus_eval_data/`** — prediction scores.
+  - **`t1d_eval_data/`** — prediction scores (trained on Mal-ID data and retrained), baseline,
+    DeepRC and HLA-baseline predictions, cohort metadata, train/test split.
+  - `paper_figures_common.py` (shared paths, plot style,
+  cohort-metadata parsing)
+  - `pvca.R`, the R script that computes the principal variance
+  component analysis behind Figure 2A, whose results are cached in
+  `mal_id_variance_analysis_data/`.
+
+- **`figures/`** — generated figures for the paper.
 
 
 ## Citation

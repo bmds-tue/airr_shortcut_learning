@@ -1,0 +1,617 @@
+specimen_label	study_name	disease	age	sex	ancestry
+M124-S014	HIV	Healthy/Background	27.0	M	
+M124-S042	HIV	Healthy/Background	26.0	F	
+M124-S041	HIV	Healthy/Background	27.0	F	
+M124-S012	HIV	Healthy/Background	26.0	F	
+M124-S037	HIV	Healthy/Background	34.0	F	African
+M124-S036	HIV	Healthy/Background	29.0	F	African
+M124-S035	HIV	Healthy/Background	42.0	F	African
+M124-S038	HIV	Healthy/Background	36.0	F	African
+M124-S039	HIV	Healthy/Background	35.0	F	African
+M124-S040	HIV	Healthy/Background	47.0	F	African
+M64-002	Healthy-StanfordBloodCenter	Healthy/Background	60.0	M	Caucasian
+M64-003	Healthy-StanfordBloodCenter	Healthy/Background	44.0	M	Caucasian
+M64-004	Healthy-StanfordBloodCenter	Healthy/Background	68.0	M	Caucasian
+M64-005	Healthy-StanfordBloodCenter	Healthy/Background	59.0	F	Caucasian
+M64-006	Healthy-StanfordBloodCenter	Healthy/Background	58.0	M	African
+M64-008	Healthy-StanfordBloodCenter	Healthy/Background	19.0	F	Caucasian
+M64-009	Healthy-StanfordBloodCenter	Healthy/Background	60.0	F	Caucasian
+M64-010	Healthy-StanfordBloodCenter	Healthy/Background	50.0	M	Asian
+M64-012	Healthy-StanfordBloodCenter_included-in-resequencing	Healthy/Background	25.0	F	Asian
+M64-013	Healthy-StanfordBloodCenter	Healthy/Background	53.0	M	Caucasian
+M64-014	Healthy-StanfordBloodCenter	Healthy/Background	81.0	M	Caucasian
+M64-016	Healthy-StanfordBloodCenter	Healthy/Background	56.0	M	Asian
+M64-017	Healthy-StanfordBloodCenter	Healthy/Background	47.0	M	Caucasian
+M64-018	Healthy-StanfordBloodCenter	Healthy/Background	52.0	F	Caucasian
+M64-019	Healthy-StanfordBloodCenter	Healthy/Background	52.0	M	Caucasian
+M64-021	Healthy-StanfordBloodCenter	Healthy/Background	34.0	M	Caucasian
+M64-022	Healthy-StanfordBloodCenter	Healthy/Background	40.0	M	Caucasian
+M64-026	Healthy-StanfordBloodCenter	Healthy/Background	68.0	M	Asian
+M64-027	Healthy-StanfordBloodCenter	Healthy/Background	25.0	F	Caucasian
+M64-028	Healthy-StanfordBloodCenter	Healthy/Background	54.0	F	Caucasian
+M64-029	Healthy-StanfordBloodCenter	Healthy/Background	66.0	M	Caucasian
+M64-030	Healthy-StanfordBloodCenter	Healthy/Background	37.0	F	Caucasian
+M64-031	Healthy-StanfordBloodCenter	Healthy/Background	55.0	F	Caucasian
+M64-032	Healthy-StanfordBloodCenter	Healthy/Background	43.0	F	Asian
+M64-033	Healthy-StanfordBloodCenter_included-in-resequencing	Healthy/Background	63.0	M	Caucasian
+M64-034	Healthy-StanfordBloodCenter	Healthy/Background	45.0	F	Caucasian
+M64-035	Healthy-StanfordBloodCenter_included-in-resequencing	Healthy/Background	56.0	F	Caucasian
+M64-036	Healthy-StanfordBloodCenter	Healthy/Background	58.0	F	Caucasian
+M64-037	Healthy-StanfordBloodCenter_included-in-resequencing	Healthy/Background	43.0	M	Asian
+M64-038	Healthy-StanfordBloodCenter_included-in-resequencing	Healthy/Background	61.0	M	Caucasian
+M64-039	Healthy-StanfordBloodCenter	Healthy/Background	17.0	F	Asian
+M64-040	Healthy-StanfordBloodCenter	Healthy/Background	63.0	F	Caucasian
+M64-041	Healthy-StanfordBloodCenter	Healthy/Background	61.0	M	Caucasian
+M64-042	Healthy-StanfordBloodCenter	Healthy/Background	50.0	F	Caucasian
+M64-043	Healthy-StanfordBloodCenter_included-in-resequencing	Healthy/Background	57.0	F	Caucasian
+M64-044	Healthy-StanfordBloodCenter_included-in-resequencing	Healthy/Background	22.0	M	Asian
+M64-046	Healthy-StanfordBloodCenter	Healthy/Background	60.0	F	Caucasian
+M64-047	Healthy-StanfordBloodCenter	Healthy/Background	20.0	M	Caucasian
+M64-048	Healthy-StanfordBloodCenter_included-in-resequencing	Healthy/Background	48.0	F	Caucasian
+M64-049	Healthy-StanfordBloodCenter_included-in-resequencing	Healthy/Background	65.0	M	Caucasian
+M64-050	Healthy-StanfordBloodCenter	Healthy/Background	41.0	M	Caucasian
+M64-051	Healthy-StanfordBloodCenter_included-in-resequencing	Healthy/Background	65.0	F	Caucasian
+M64-052	Healthy-StanfordBloodCenter_included-in-resequencing	Healthy/Background	45.0	M	Caucasian
+M64-053	Healthy-StanfordBloodCenter	Healthy/Background	66.0	M	Asian
+M64-054	Healthy-StanfordBloodCenter_included-in-resequencing	Healthy/Background	63.0	F	Asian
+M64-055	Healthy-StanfordBloodCenter_included-in-resequencing	Healthy/Background	61.0	F	Caucasian
+M64-057	Healthy-StanfordBloodCenter_included-in-resequencing	Healthy/Background	65.0	F	Caucasian
+M64-058	Healthy-StanfordBloodCenter	Healthy/Background	54.0	M	Caucasian
+M64-059	Healthy-StanfordBloodCenter	Healthy/Background	35.0	M	Caucasian
+M64-060	Healthy-StanfordBloodCenter_included-in-resequencing	Healthy/Background	48.0	M	Asian
+M64-061	Healthy-StanfordBloodCenter_included-in-resequencing	Healthy/Background	63.0	F	Asian
+M64-062	Healthy-StanfordBloodCenter	Healthy/Background	39.0	F	Caucasian
+M64-063	Healthy-StanfordBloodCenter_included-in-resequencing	Healthy/Background	53.0	F	Caucasian
+M64-064	Healthy-StanfordBloodCenter_included-in-resequencing	Healthy/Background	65.0	M	Caucasian
+M64-065	Healthy-StanfordBloodCenter_included-in-resequencing	Healthy/Background	26.0	M	Asian
+M64-067	Healthy-StanfordBloodCenter	Healthy/Background	74.0	F	Caucasian
+M64-068	Healthy-StanfordBloodCenter_included-in-resequencing	Healthy/Background	54.0	M	Asian
+M64-069	Healthy-StanfordBloodCenter_included-in-resequencing	Healthy/Background	55.0	M	Asian
+M64-070	Healthy-StanfordBloodCenter	Healthy/Background	43.0	M	Caucasian
+M64-071	Healthy-StanfordBloodCenter	Healthy/Background	78.0	F	Caucasian
+M64-072	Healthy-StanfordBloodCenter	Healthy/Background	60.0	M	Caucasian
+M64-073	Healthy-StanfordBloodCenter_included-in-resequencing	Healthy/Background	37.0	M	Caucasian
+M64-074	Healthy-StanfordBloodCenter	Healthy/Background	69.0	M	Caucasian
+M64-075	Healthy-StanfordBloodCenter_included-in-resequencing	Healthy/Background	48.0	F	Asian
+M64-076	Healthy-StanfordBloodCenter	Healthy/Background	52.0	M	Caucasian
+M64-077	Healthy-StanfordBloodCenter	Healthy/Background	62.0	M	Asian
+M64-078	Healthy-StanfordBloodCenter	Healthy/Background	52.0	F	Caucasian
+M64-079	Healthy-StanfordBloodCenter	Healthy/Background	63.0	F	Asian
+M64-080	Healthy-StanfordBloodCenter_included-in-resequencing	Healthy/Background	59.0	M	Caucasian
+M64-081	Healthy-StanfordBloodCenter_included-in-resequencing	Healthy/Background	67.0	M	Hispanic/Latino
+M64-082	Healthy-StanfordBloodCenter	Healthy/Background	49.0	M	Caucasian
+M64-083	Healthy-StanfordBloodCenter	Healthy/Background	34.0	M	Asian
+M64-084	Healthy-StanfordBloodCenter_included-in-resequencing	Healthy/Background	52.0	M	Caucasian
+M64-085	Healthy-StanfordBloodCenter	Healthy/Background	55.0	M	Caucasian
+M64-086	Healthy-StanfordBloodCenter	Healthy/Background	57.0	M	Caucasian
+M64-087	Healthy-StanfordBloodCenter_included-in-resequencing	Healthy/Background	49.0	M	Caucasian
+M64-088	Healthy-StanfordBloodCenter	Healthy/Background	44.0	F	Hispanic/Latino
+M64-089	Healthy-StanfordBloodCenter	Healthy/Background	46.0	M	Caucasian
+M64-090	Healthy-StanfordBloodCenter	Healthy/Background	50.0	M	Caucasian
+M64-091	Healthy-StanfordBloodCenter_included-in-resequencing	Healthy/Background	44.0	M	Asian
+M64-092	Healthy-StanfordBloodCenter	Healthy/Background	59.0	F	Caucasian
+M64-093	Healthy-StanfordBloodCenter_included-in-resequencing	Healthy/Background	50.0	M	Caucasian
+M64-094	Healthy-StanfordBloodCenter	Healthy/Background	27.0	M	Caucasian
+M64-095	Healthy-StanfordBloodCenter	Healthy/Background	22.0	M	
+M64-096	Healthy-StanfordBloodCenter	Healthy/Background	29.0	F	Caucasian
+M64-097	Healthy-StanfordBloodCenter_included-in-resequencing	Healthy/Background	26.0	F	Caucasian
+M64-098	Healthy-StanfordBloodCenter	Healthy/Background	27.0	F	Caucasian
+M64-099	Healthy-StanfordBloodCenter	Healthy/Background	54.0	M	Hispanic/Latino
+M64-100	Healthy-StanfordBloodCenter	Healthy/Background	30.0	F	Hispanic/Latino
+M64-101	Healthy-StanfordBloodCenter	Healthy/Background	38.0	F	Asian
+M64-103	Healthy-StanfordBloodCenter	Healthy/Background	50.0	F	Caucasian
+M64-104	Healthy-StanfordBloodCenter	Healthy/Background	45.0	M	Asian
+M64-105	Healthy-StanfordBloodCenter	Healthy/Background	38.0	M	Asian
+M64-106	Healthy-StanfordBloodCenter	Healthy/Background	51.0	F	Caucasian
+M64-107	Healthy-StanfordBloodCenter	Healthy/Background	39.0	F	Hispanic/Latino
+M64-108	Healthy-StanfordBloodCenter	Healthy/Background	49.0	F	Caucasian
+M64-109	Healthy-StanfordBloodCenter	Healthy/Background	19.0	M	Caucasian
+M64-110	Healthy-StanfordBloodCenter	Healthy/Background	28.0	F	Asian
+M64-111	Healthy-StanfordBloodCenter	Healthy/Background	57.0	M	Caucasian
+M64-112	Healthy-StanfordBloodCenter	Healthy/Background	18.0	M	Caucasian
+M64-113	Healthy-StanfordBloodCenter	Healthy/Background	54.0	F	Caucasian
+M64-114	Healthy-StanfordBloodCenter	Healthy/Background	27.0	M	Caucasian
+M124-S001	HIV	Healthy/Background	25.0	M	African
+M124-S002	HIV	Healthy/Background	29.0	M	African
+M124-S003	HIV	Healthy/Background	21.0	F	African
+M124-S004	HIV	Healthy/Background	21.0	F	African
+M124-S005	HIV	Healthy/Background	20.0	M	African
+M124-S006	HIV	Healthy/Background	32.0	M	
+M124-S007	HIV	Healthy/Background	21.0	M	
+M124-S008	HIV	Healthy/Background	46.0	M	
+M124-S009	HIV	Healthy/Background	30.0	M	
+M124-S010	HIV	Healthy/Background	22.0	F	
+M124-S011	HIV	Healthy/Background	24.0	F	
+M124-S013	HIV	Healthy/Background	29.0	M	
+M124-S015	HIV	Healthy/Background	51.0	M	
+M124-S016	HIV	Healthy/Background	26.0	M	African
+M124-S017	HIV	Healthy/Background	34.0	M	African
+M124-S018	HIV	Healthy/Background	26.0	M	African
+M124-S019	HIV	Healthy/Background	28.0	F	African
+M124-S020	HIV	Healthy/Background	34.0	M	African
+M124-S021	HIV	Healthy/Background	23.0	M	African
+M124-S022	HIV	Healthy/Background	31.0	M	African
+M124-S023	HIV	Healthy/Background	25.0	M	African
+M124-S024	HIV	Healthy/Background	25.0	F	African
+M124-S025	HIV	Healthy/Background	31.0	F	African
+M124-S026	HIV	Healthy/Background	23.0	M	African
+M124-S027	HIV	Healthy/Background	28.0	M	African
+M124-S028	HIV	Healthy/Background	24.0	F	African
+M124-S029	HIV	Healthy/Background	37.0	F	
+M124-S030	HIV	Healthy/Background	27.0	F	African
+M124-S031	HIV	Healthy/Background	21.0	F	
+M124-S032	HIV	Healthy/Background	29.0	M	African
+M124-S033	HIV	Healthy/Background	28.0	M	African
+M124-S034	HIV	Healthy/Background	27.0	F	African
+M124-S043	HIV	Healthy/Background	21.0	F	
+M281redo-S038	Lupus	Healthy/Background	40.0	F	African
+M281redo-S039	Lupus	Healthy/Background	25.0	M	African
+M281redo-S040	Lupus	Healthy/Background	55.0	F	African
+M281redo-S048	Lupus	Healthy/Background	55.0	F	African
+M281redo-S041	Lupus	Healthy/Background	45.0	F	African
+M281redo-S042	Lupus	Healthy/Background	30.0	F	African
+M281redo-S044	Lupus	Healthy/Background	40.0	M	African
+M281redo-S045	Lupus	Healthy/Background	32.0	F	African
+M281redo-S046	Lupus	Healthy/Background	59.0	F	African
+M281redo-S047	Lupus	Healthy/Background	59.0	F	African
+M281redo-S053	Lupus	Healthy/Background	31.0	F	African
+M281redo-S050	Lupus	Healthy/Background	61.0	F	African
+M281redo-S051	Lupus	Healthy/Background	31.0	F	African
+M281redo-S052	Lupus	Healthy/Background	47.0	F	African
+M281redo-S054	Lupus	Healthy/Background	64.0	F	Caucasian
+M281redo-S056	Lupus	Healthy/Background	25.0	F	Caucasian
+M281redo-S057	Lupus	Healthy/Background	25.0	F	Caucasian
+M281redo-S058	Lupus	Healthy/Background	24.0	F	Caucasian
+M281redo-S059	Lupus	Healthy/Background	26.0	F	Caucasian
+M281redo-S060	Lupus	Healthy/Background	61.0	F	Caucasian
+M281redo-S061	Lupus	Healthy/Background	30.0	F	Caucasian
+M281redo-S062	Lupus	Healthy/Background	52.0	F	Caucasian
+M281redo-S063	Lupus	Healthy/Background	70.0	M	Caucasian
+M281redo-S064	Lupus	Healthy/Background	70.0	F	Caucasian
+M281redo-S065	Lupus	Healthy/Background	53.0	F	Caucasian
+M281redo-S066	Lupus	Healthy/Background	53.0	F	Caucasian
+M281redo-S068	Lupus	Healthy/Background			
+M454-S028	New Lupus RNA	Healthy/Background	40.0	F	Caucasian
+M454-S029	New Lupus RNA	Healthy/Background	58.0	F	Caucasian
+M454-S030	New Lupus RNA	Healthy/Background	33.0	M	Caucasian
+M454-S032	New Lupus RNA	Healthy/Background	67.0	F	Caucasian
+M456-S005	New Lupus Paxgene	Healthy/Background	48.0	M	Caucasian
+M456-S007	New Lupus Paxgene	Healthy/Background	47.0	M	African
+M464-S001	healthy_children	Healthy/Background	10.0	M	Asian
+M464-S002	healthy_children	Healthy/Background	13.0	F	Caucasian
+M464-S004	healthy_children	Healthy/Background	15.0	M	Caucasian
+M464-S005	healthy_children	Healthy/Background	15.0	F	
+M464-S006	healthy_children	Healthy/Background	11.0	M	Asian
+M464-S007	healthy_children	Healthy/Background	9.0	M	Caucasian
+M464-S008	healthy_children	Healthy/Background	13.0	F	Caucasian
+M464-S009	healthy_children	Healthy/Background	18.0	F	Caucasian
+M464-S010	healthy_children	Healthy/Background	15.0	F	Caucasian
+M464-S011	healthy_children	Healthy/Background	13.0	F	Caucasian
+M464-S012	healthy_children	Healthy/Background	18.0	M	Caucasian
+M464-S013	healthy_children	Healthy/Background	17.0	F	Caucasian
+M464-S014	healthy_children	Healthy/Background	16.0	F	Caucasian
+M464-S015	healthy_children	Healthy/Background	11.0	M	Caucasian
+M464-S016	healthy_children	Healthy/Background	17.0	M	Caucasian
+M464-S017	healthy_children	Healthy/Background	12.0	M	
+M464-S018	healthy_children	Healthy/Background	11.0	M	Caucasian
+M464-S019	healthy_children	Healthy/Background	8.0	F	Caucasian
+M464-S020	healthy_children	Healthy/Background	15.0	M	Asian
+M464-S021	healthy_children	Healthy/Background	11.0	F	Asian
+M464-S022	healthy_children	Healthy/Background	11.0	F	
+M464-S023	healthy_children	Healthy/Background	13.0	F	
+M464-S024	healthy_children	Healthy/Background	15.0	M	Caucasian
+M464-S025	healthy_children	Healthy/Background	9.0	M	
+M464-S026	healthy_children	Healthy/Background	16.0	F	Hispanic/Latino
+M464-S027	healthy_children	Healthy/Background	13.0	F	Caucasian
+M464-S028	healthy_children	Healthy/Background	16.0	F	Caucasian
+M464-S029	healthy_children	Healthy/Background	11.0	M	Caucasian
+M464-S030	healthy_children	Healthy/Background	14.0	M	Asian
+M464-S031	healthy_children	Healthy/Background	11.0	F	Asian
+M464-S032	healthy_children	Healthy/Background	12.0	M	Asian
+M464-S033	healthy_children	Healthy/Background	14.0	M	Caucasian
+M464-S034	healthy_children	Healthy/Background	13.0	M	
+M464-S035	healthy_children	Healthy/Background	9.0	M	
+M464-S036	healthy_children	Healthy/Background	16.0	M	Asian
+M464-S037	healthy_children	Healthy/Background	8.0	M	Caucasian
+M464-S039	healthy_children	Healthy/Background	14.0	M	
+M464-S040	healthy_children	Healthy/Background	14.0	F	
+M464-S041	healthy_children	Healthy/Background	14.0	F	
+M464-S042	healthy_children	Healthy/Background	15.0	M	
+M464-S044	healthy_children	Healthy/Background	13.0	F	
+M464-S045	healthy_children	Healthy/Background	12.0	F	Caucasian
+M464-S046	healthy_children	Healthy/Background	13.0	F	Caucasian
+M491-S035	Diabetes biobank	Healthy/Background	23.0		
+M491-S062	Diabetes biobank	Healthy/Background	4.0		
+M491-S088	Diabetes biobank	Healthy/Background	30.0		
+M111-S037	HIV	HIV	48.0	F	African
+M111-S033	HIV	HIV	33.0	F	African
+M111-S038	HIV	HIV	31.0	F	African
+M111-S055	HIV	HIV	49.0	F	African
+M124-S070	HIV	HIV	49.0	F	African
+M111-S042	HIV	HIV	25.0	F	African
+M111-S016	HIV	HIV	22.0	F	African
+M111-S043	HIV	HIV	23.0	F	African
+M111-S018	HIV	HIV	36.0	F	African
+M111-S034	HIV	HIV	41.0	M	African
+M111-S040	HIV	HIV	24.0	F	African
+M111-S041	HIV	HIV	44.0	M	African
+M111-S035	HIV	HIV	29.0	F	African
+M111-S025	HIV	HIV	30.0	M	African
+M111-S011	HIV	HIV	24.0	F	African
+M111-S036	HIV	HIV	33.0	F	African
+M111-S039	HIV	HIV	41.0	F	African
+M111-S022	HIV	HIV	29.0	F	African
+M111-S019	HIV	HIV	25.0	F	African
+M111-S013	HIV	HIV	24.0	F	
+M111-S009	HIV	HIV	47.0	M	
+M111-S030	HIV	HIV	21.0	F	African
+M111-S026	HIV	HIV	41.0	F	African
+M111-S032	HIV	HIV	19.0	F	African
+M111-S031	HIV	HIV	28.0	F	African
+M111-S020	HIV	HIV	34.0	M	African
+M111-S027	HIV	HIV	22.0	F	African
+M111-S004	HIV	HIV	39.0	M	African
+M111-S008	HIV	HIV	40.0	F	African
+M111-S001	HIV	HIV	48.0	F	African
+M111-S005	HIV	HIV	32.0	M	African
+M111-S024	HIV	HIV	29.0	M	African
+M111-S003	HIV	HIV	49.0	M	African
+M111-S053	HIV	HIV	30.0	M	African
+M111-S023	HIV	HIV	56.0	F	African
+M111-S007	HIV	HIV	48.0	M	African
+M111-S045	HIV	HIV	25.0	F	African
+M111-S044	HIV	HIV	35.0	F	African
+M111-S006	HIV	HIV	35.0	F	African
+M111-S021	HIV	HIV	28.0	M	African
+M111-S046	HIV	HIV	36.0	M	African
+M111-S054	HIV	HIV	27.0	F	African
+M111-S047	HIV	HIV	20.0	F	African
+M111-S050	HIV	HIV	39.0	F	African
+M111-S017	HIV	HIV	28.0	F	African
+M111-S015	HIV	HIV	24.0	M	African
+M111-S010	HIV	HIV	43.0	M	African
+M111-S002	HIV	HIV	58.0	F	African
+M111-S048	HIV	HIV	44.0	M	African
+M111-S012	HIV	HIV	21.0	F	
+M111-S028	HIV	HIV	44.0	F	African
+M111-S051	HIV	HIV	42.0	F	African
+M111-S052	HIV	HIV	22.0	F	African
+M111-S049	HIV	HIV	26.0	F	African
+M111-S029	HIV	HIV	31.0	M	African
+M124-S044	HIV	HIV	33.0	F	African
+M124-S045	HIV	HIV	33.0	F	African
+M124-S046	HIV	HIV	27.0	F	African
+M124-S047	HIV	HIV	27.0	M	African
+M124-S048	HIV	HIV	28.0	M	African
+M124-S049	HIV	HIV	27.0	F	African
+M124-S050	HIV	HIV	32.0	M	African
+M124-S051	HIV	HIV	34.0	F	African
+M124-S052	HIV	HIV	23.0	F	African
+M124-S053	HIV	HIV	37.0	F	African
+M124-S054	HIV	HIV	31.0	F	African
+M124-S056	HIV	HIV	21.0	F	African
+M124-S057	HIV	HIV	19.0	F	African
+M124-S058	HIV	HIV	22.0	M	African
+M124-S059	HIV	HIV	28.0	F	African
+M124-S060	HIV	HIV	26.0	F	African
+M124-S061	HIV	HIV	41.0	F	African
+M124-S062	HIV	HIV	36.0	F	African
+M124-S063	HIV	HIV	44.0	F	African
+M124-S065	HIV	HIV	25.0	F	African
+M124-S066	HIV	HIV	27.0	F	African
+M124-S067	HIV	HIV	22.0	M	African
+M124-S068	HIV	HIV	33.0	F	African
+M124-S069	HIV	HIV	33.0	F	African
+M124-S071	HIV	HIV	22.0	M	African
+M124-S072	HIV	HIV	21.0	F	African
+M124-S073	HIV	HIV	35.0	M	African
+M124-S074	HIV	HIV	33.0	M	African
+M124-S075	HIV	HIV	34.0	F	African
+M124-S076	HIV	HIV	45.0	F	African
+M124-S077	HIV	HIV	27.0	M	
+M124-S078	HIV	HIV	47.0	M	
+M124-S079	HIV	HIV	37.0	M	
+M124-S080	HIV	HIV	64.0	M	
+M124-S081	HIV	HIV	28.0	M	
+M124-S082	HIV	HIV	24.0	M	
+M124-S083	HIV	HIV	24.0	F	African
+M124-S084	HIV	HIV	57.0	M	African
+M124-S064	HIV	HIV	20.0	M	
+M124-S085	HIV	HIV	20.0	M	
+M124-S055	HIV	HIV	22.0	M	African
+M124-S086	HIV	HIV	22.0	M	African
+M124-S087	HIV	HIV	35.0	F	African
+M281redo-S001	Lupus	Lupus	51.0	F	African
+M281redo-S002	Lupus	Lupus	51.0	F	African
+M281redo-S027	Lupus	Lupus	51.0	F	African
+M281redo-S028	Lupus	Lupus	51.0	F	African
+M281redo-S003	Lupus	Lupus	39.0	F	African
+M281redo-S004	Lupus	Lupus	37.0	F	African
+M281redo-S005	Lupus	Lupus	37.0	F	African
+M281redo-S006	Lupus	Lupus	21.0	F	African
+M281redo-S009	Lupus	Lupus	21.0	F	African
+M281redo-S036	Lupus	Lupus	21.0	F	African
+M281redo-S007	Lupus	Lupus	55.0	F	African
+M281redo-S008	Lupus	Lupus	55.0	F	African
+M281redo-S034	Lupus	Lupus	55.0	F	African
+M281redo-S010	Lupus	Lupus	24.0	F	African
+M281redo-S030	Lupus	Lupus	24.0	F	African
+M281redo-S031	Lupus	Lupus	24.0	F	African
+M281redo-S011	Lupus	Lupus	36.0	F	Caucasian
+M281redo-S012	Lupus	Lupus	35.0	F	Caucasian
+M281redo-S013	Lupus	Lupus			
+M281redo-S014	Lupus	Lupus	34.0	F	Caucasian
+M281redo-S016	Lupus	Lupus	47.0	M	Caucasian
+M281redo-S017	Lupus	Lupus	71.0	F	Caucasian
+M281redo-S018	Lupus	Lupus	71.0	F	Caucasian
+M281redo-S019	Lupus	Lupus	31.0	F	Caucasian
+M281redo-S020	Lupus	Lupus			
+M281redo-S021	Lupus	Lupus	55.0	F	African
+M281redo-S022	Lupus	Lupus	30.0	F	Caucasian
+M281redo-S023	Lupus	Lupus	23.0	F	Caucasian
+M281redo-S024	Lupus	Lupus	28.0	F	Caucasian
+M281redo-S025	Lupus	Lupus	28.0	F	Caucasian
+M281redo-S026	Lupus	Lupus	32.0	F	Caucasian
+M281redo-S029	Lupus	Lupus	26.0	F	African
+M281redo-S035	Lupus	Lupus	50.0	F	Caucasian
+M281redo-S037	Lupus	Lupus	48.0	F	Caucasian
+M447-S031	Lupus Pediatric	Lupus	16.0	F	Asian
+M447-S032	Lupus Pediatric	Lupus	11.0	F	Caucasian
+M447-S033	Lupus Pediatric	Lupus	18.0	F	Caucasian
+M447-S034	Lupus Pediatric	Lupus	15.0	M	Asian
+M447-S035	Lupus Pediatric	Lupus	14.0	F	Hispanic/Latino
+M447-S036	Lupus Pediatric	Lupus	14.0	M	Caucasian
+M447-S037	Lupus Pediatric	Lupus	13.0	M	Caucasian
+M447-S038	Lupus Pediatric	Lupus	12.0	F	Caucasian
+M447-S039	Lupus Pediatric	Lupus	11.0	F	Caucasian
+M447-S040	Lupus Pediatric	Lupus	15.0	F	African
+M447-S041	Lupus Pediatric	Lupus	11.0	F	Asian
+M447-S042	Lupus Pediatric	Lupus	15.0	F	African
+M447-S043	Lupus Pediatric	Lupus	17.0	M	Hispanic/Latino
+M447-S001	Lupus Pediatric	Lupus	16.0	F	African
+M447-S002	Lupus Pediatric	Lupus	13.0	F	Hispanic/Latino
+M447-S003	Lupus Pediatric	Lupus	18.0	F	Hispanic/Latino
+M447-S004	Lupus Pediatric	Lupus	14.0	F	Asian
+M447-S005	Lupus Pediatric	Lupus	11.0	F	Asian
+M447-S006	Lupus Pediatric	Lupus	8.0	F	Asian
+M447-S007	Lupus Pediatric	Lupus	13.0	M	Hispanic/Latino
+M447-S008	Lupus Pediatric	Lupus	10.0	F	Hispanic/Latino
+M447-S009	Lupus Pediatric	Lupus	15.0	F	Caucasian
+M447-S010	Lupus Pediatric	Lupus	14.0	F	Hispanic/Latino
+M447-S011	Lupus Pediatric	Lupus	13.0	F	Asian
+M447-S012	Lupus Pediatric	Lupus	11.0	F	Asian
+M447-S013	Lupus Pediatric	Lupus	16.0	F	Asian
+M447-S014	Lupus Pediatric	Lupus	12.0	F	Caucasian
+M447-S015	Lupus Pediatric	Lupus	10.0	F	Caucasian
+M447-S016	Lupus Pediatric	Lupus	13.0	M	Caucasian
+M447-S017	Lupus Pediatric	Lupus	16.0	F	Caucasian
+M447-S018	Lupus Pediatric	Lupus	15.0	F	Asian
+M447-S019	Lupus Pediatric	Lupus	14.0	F	Asian
+M447-S020	Lupus Pediatric	Lupus	11.0	M	Hispanic/Latino
+M447-S021	Lupus Pediatric	Lupus	15.0	F	Hispanic/Latino
+M447-S022	Lupus Pediatric	Lupus	14.0	M	Hispanic/Latino
+M447-S023	Lupus Pediatric	Lupus	11.0	F	Hispanic/Latino
+M447-S024	Lupus Pediatric	Lupus	12.0	F	Caucasian
+M447-S025	Lupus Pediatric	Lupus	13.0	M	Asian
+M447-S026	Lupus Pediatric	Lupus	13.0	F	
+M447-S027	Lupus Pediatric	Lupus	7.0	M	Asian
+M447-S028	Lupus Pediatric	Lupus	17.0	M	Asian
+M447-S029	Lupus Pediatric	Lupus	16.0	F	Hispanic/Latino
+M447-S030	Lupus Pediatric	Lupus	12.0	F	Asian
+M454-S011	New Lupus RNA	Lupus	29.0	F	Caucasian
+M454-S015	New Lupus RNA	Lupus	45.0	F	Caucasian
+M454-S018	New Lupus RNA	Lupus	21.0	F	African
+M454-S019	New Lupus RNA	Lupus	38.0	F	Caucasian
+M454-S020	New Lupus RNA	Lupus	24.0	F	Caucasian
+M454-S021	New Lupus RNA	Lupus	39.0	F	Asian
+M454-S031	New Lupus RNA	Lupus	34.0	F	Caucasian
+M454-S033	New Lupus RNA	Lupus	47.0	M	Caucasian
+M454-S035	New Lupus RNA	Lupus	58.0	F	Caucasian
+M454-S059	New Lupus RNA	Lupus	68.0	F	Caucasian
+M454-S049	New Lupus RNA	Lupus	42.0	F	Caucasian
+M454-S050	New Lupus RNA	Lupus	42.0	F	Caucasian
+M454-S052	New Lupus RNA	Lupus	68.0	F	Hispanic/Latino
+M454-S058	New Lupus RNA	Lupus	51.0	F	Caucasian
+M454-S060	New Lupus RNA	Lupus	46.0	F	Caucasian
+M454-S017	New Lupus RNA	Lupus	29.0	F	Caucasian
+M456-S001	New Lupus Paxgene	Lupus	51.0	F	Caucasian
+M456-S002	New Lupus Paxgene	Lupus	34.0	F	African
+M456-S006	New Lupus Paxgene	Lupus	46.0	F	Asian
+M456-S008	New Lupus Paxgene	Lupus	49.0	F	African
+M456-S009	New Lupus Paxgene	Lupus	42.0	F	African
+M369-S001	Covid19-buffycoat	Covid19	73.0	F	
+M371-S004	Covid19-buffycoat	Covid19	64.0	M	
+M371-S031	Covid19-buffycoat	Covid19	36.0	M	
+M371-S015	Covid19-buffycoat	Covid19	40.0	F	
+M371-S005	Covid19-buffycoat	Covid19	66.0	M	
+M371-S023	Covid19-buffycoat	Covid19	88.0	F	
+M371-S024	Covid19-buffycoat	Covid19	77.0	F	
+M371-S009	Covid19-buffycoat	Covid19	36.0	M	
+M371-S011	Covid19-buffycoat	Covid19	45.0	F	
+M371-S028	Covid19-buffycoat	Covid19	69.0	F	
+M404-S002	Covid19-Seattle	Covid19	26.0	M	
+M404-S005	Covid19-Seattle	Covid19	57.0	M	Caucasian
+M404-S008	Covid19-Seattle	Covid19	73.0	F	Caucasian
+M404-S011	Covid19-Seattle	Covid19	57.0	M	Asian
+M404-S014	Covid19-Seattle	Covid19	71.0	F	African
+M418-S198	Covid19-Stanford	Covid19	68.0	M	Caucasian
+M418-S205	Covid19-Stanford	Covid19	55.0	F	Asian
+M418-S219	Covid19-Stanford	Covid19	63.0	M	
+M418-S229	Covid19-Stanford	Covid19	74.0	F	Caucasian
+M418-S231	Covid19-Stanford	Covid19	34.0	F	Asian
+M418-S094	Covid19-Stanford	Covid19	25.0	F	Hispanic/Latino
+M418-S095	Covid19-Stanford	Covid19	33.0	M	Hispanic/Latino
+M418-S102	Covid19-Stanford	Covid19	43.0	M	
+M418-S105	Covid19-Stanford	Covid19	24.0	F	Hispanic/Latino
+M418-S110	Covid19-Stanford	Covid19	25.0	M	Hispanic/Latino
+M418-S114	Covid19-Stanford	Covid19	44.0	M	Hispanic/Latino
+M418-S118	Covid19-Stanford	Covid19	68.0	M	Hispanic/Latino
+M418-S139	Covid19-Stanford	Covid19	34.0	F	Hispanic/Latino
+M418-S144	Covid19-Stanford	Covid19	43.0	M	Hispanic/Latino
+M418-S148	Covid19-Stanford	Covid19	43.0	F	Hispanic/Latino
+M418-S162	Covid19-Stanford	Covid19	31.0	F	Hispanic/Latino
+M418-S163	Covid19-Stanford	Covid19	21.0	M	Hispanic/Latino
+M418-S169	Covid19-Stanford	Covid19	37.0	F	African
+M418-S174	Covid19-Stanford	Covid19	57.0	F	Hispanic/Latino
+M418-S180	Covid19-Stanford	Covid19	31.0	F	Hispanic/Latino
+M418-S182	Covid19-Stanford	Covid19	55.0	M	Hispanic/Latino
+M418-S184	Covid19-Stanford	Covid19	86.0	F	Hispanic/Latino
+M418-S192	Covid19-Stanford	Covid19	25.0	F	Hispanic/Latino
+M418-S193	Covid19-Stanford	Covid19	43.0	M	Hispanic/Latino
+M418-S001	Covid19-Stanford	Covid19	63.0	M	Hispanic/Latino
+M418-S007	Covid19-Stanford	Covid19	48.0	M	Asian
+M418-S009	Covid19-Stanford	Covid19	43.0	M	Caucasian
+M418-S010	Covid19-Stanford	Covid19	41.0	F	Hispanic/Latino
+M418-S012	Covid19-Stanford	Covid19	61.0	M	Hispanic/Latino
+M418-S014	Covid19-Stanford	Covid19	33.0	M	Asian
+M418-S016	Covid19-Stanford	Covid19	24.0	F	Hispanic/Latino
+M418-S021	Covid19-Stanford	Covid19	48.0	F	Hispanic/Latino
+M418-S022	Covid19-Stanford	Covid19	54.0	F	
+M418-S024	Covid19-Stanford	Covid19	58.0	F	Caucasian
+M418-S025	Covid19-Stanford	Covid19	71.0	M	Caucasian
+M418-S026	Covid19-Stanford	Covid19	40.0	F	Hispanic/Latino
+M418-S027	Covid19-Stanford	Covid19	58.0	F	Hispanic/Latino
+M418-S031	Covid19-Stanford	Covid19	83.0	M	Caucasian
+M418-S032	Covid19-Stanford	Covid19	79.0	M	Asian
+M418-S033	Covid19-Stanford	Covid19	71.0	F	Caucasian
+M418-S035	Covid19-Stanford	Covid19	69.0	F	Asian
+M418-S038	Covid19-Stanford	Covid19	50.0	M	Hispanic/Latino
+M418-S043	Covid19-Stanford	Covid19	34.0	F	Hispanic/Latino
+M418-S044	Covid19-Stanford	Covid19	40.0	F	Hispanic/Latino
+M418-S046	Covid19-Stanford	Covid19	61.0	M	Hispanic/Latino
+M418-S047	Covid19-Stanford	Covid19	30.0	M	Caucasian
+M418-S049	Covid19-Stanford	Covid19	45.0	F	Asian
+M418-S054	Covid19-Stanford	Covid19	67.0	M	Asian
+M433-S038	Flu vaccine UPenn 2021	Influenza	25.0	M	
+M433-S039	Flu vaccine UPenn 2021	Influenza	24.0	M	
+M433-S040	Flu vaccine UPenn 2021	Influenza	34.0	M	
+M433-S041	Flu vaccine UPenn 2021	Influenza	26.0	F	
+M433-S042	Flu vaccine UPenn 2021	Influenza	25.0	F	
+M433-S043	Flu vaccine UPenn 2021	Influenza	33.0	F	
+M433-S044	Flu vaccine UPenn 2021	Influenza	27.0	F	
+M433-S045	Flu vaccine UPenn 2021	Influenza	32.0	F	
+M433-S046	Flu vaccine UPenn 2021	Influenza	24.0	F	
+M433-S071	Flu vaccine UPenn 2021	Influenza	41.0	M	
+M433-S047	Flu vaccine UPenn 2021	Influenza	24.0	M	
+M433-S048	Flu vaccine UPenn 2021	Influenza	26.0	M	
+M433-S049	Flu vaccine UPenn 2021	Influenza	25.0	F	
+M433-S050	Flu vaccine UPenn 2021	Influenza	57.0	M	
+M433-S051	Flu vaccine UPenn 2021	Influenza	26.0	M	
+M433-S052	Flu vaccine UPenn 2021	Influenza	60.0	F	
+M433-S053	Flu vaccine UPenn 2021	Influenza	24.0	F	
+M433-S054	Flu vaccine UPenn 2021	Influenza	38.0	F	
+M433-S055	Flu vaccine UPenn 2021	Influenza	32.0	F	
+M433-S072	Flu vaccine UPenn 2021	Influenza	28.0	F	
+M433-S073	Flu vaccine UPenn 2021	Influenza	22.0	F	
+M433-S056	Flu vaccine UPenn 2021	Influenza	28.0	F	
+M433-S057	Flu vaccine UPenn 2021	Influenza	23.0	F	
+M433-S074	Flu vaccine UPenn 2021	Influenza	22.0	M	
+M433-S058	Flu vaccine UPenn 2021	Influenza	24.0	M	
+M433-S059	Flu vaccine UPenn 2021	Influenza	23.0	F	
+M433-S060	Flu vaccine UPenn 2021	Influenza	26.0	F	
+M433-S061	Flu vaccine UPenn 2021	Influenza	26.0	M	
+M433-S062	Flu vaccine UPenn 2021	Influenza	27.0	F	
+M433-S063	Flu vaccine UPenn 2021	Influenza	21.0	F	
+M433-S064	Flu vaccine UPenn 2021	Influenza	21.0	M	
+M433-S065	Flu vaccine UPenn 2021	Influenza	30.0	M	
+M433-S066	Flu vaccine UPenn 2021	Influenza	28.0	F	
+M433-S067	Flu vaccine UPenn 2021	Influenza	64.0	M	
+M433-S068	Flu vaccine UPenn 2021	Influenza	62.0	F	
+M433-S069	Flu vaccine UPenn 2021	Influenza	51.0	M	
+M433-S070	Flu vaccine UPenn 2021	Influenza	71.0	M	
+M491-S002	Diabetes biobank	T1D	8.0		
+M491-S006	Diabetes biobank	T1D			
+M491-S007	Diabetes biobank	T1D			
+M491-S009	Diabetes biobank	T1D			
+M491-S013	Diabetes biobank	T1D			
+M491-S015	Diabetes biobank	T1D	13.0		
+M491-S016	Diabetes biobank	T1D			
+M491-S017	Diabetes biobank	T1D			
+M491-S018	Diabetes biobank	T1D			
+M491-S019	Diabetes biobank	T1D			
+M491-S020	Diabetes biobank	T1D			
+M491-S166	Diabetes biobank	T1D			
+M491-S023	Diabetes biobank	T1D	12.0		
+M491-S026	Diabetes biobank	T1D			
+M491-S028	Diabetes biobank	T1D	20.0		
+M491-S029	Diabetes biobank	T1D			
+M491-S032	Diabetes biobank	T1D	6.0		
+M491-S036	Diabetes biobank	T1D	18.0		
+M491-S037	Diabetes biobank	T1D			
+M491-S039	Diabetes biobank	T1D	24.0		
+M491-S040	Diabetes biobank	T1D			
+M491-S041	Diabetes biobank	T1D			
+M491-S043	Diabetes biobank	T1D	13.0		
+M491-S045	Diabetes biobank	T1D			
+M491-S046	Diabetes biobank	T1D	3.0		
+M491-S047	Diabetes biobank	T1D			
+M491-S048	Diabetes biobank	T1D			
+M491-S049	Diabetes biobank	T1D			
+M491-S127	Diabetes biobank	T1D			
+M491-S050	Diabetes biobank	T1D	66.0		
+M491-S051	Diabetes biobank	T1D			
+M491-S052	Diabetes biobank	T1D			
+M491-S053	Diabetes biobank	T1D	10.0		
+M491-S054	Diabetes biobank	T1D	15.0		
+M491-S057	Diabetes biobank	T1D			
+M491-S064	Diabetes biobank	T1D			
+M491-S065	Diabetes biobank	T1D			
+M491-S066	Diabetes biobank	T1D			
+M491-S067	Diabetes biobank	T1D	14.0		
+M491-S068	Diabetes biobank	T1D			
+M491-S070	Diabetes biobank	T1D			
+M491-S071	Diabetes biobank	T1D	18.0		
+M491-S072	Diabetes biobank	T1D	12.0		
+M491-S074	Diabetes biobank	T1D	6.0		
+M491-S075	Diabetes biobank	T1D			
+M491-S077	Diabetes biobank	T1D			
+M491-S078	Diabetes biobank	T1D			
+M491-S079	Diabetes biobank	T1D	9.0		
+M491-S080	Diabetes biobank	T1D			
+M491-S083	Diabetes biobank	T1D	61.0		
+M491-S085	Diabetes biobank	T1D			
+M491-S101	Diabetes biobank	T1D			
+M491-S086	Diabetes biobank	T1D	16.0		
+M491-S087	Diabetes biobank	T1D	74.0		
+M491-S089	Diabetes biobank	T1D	17.0		
+M491-S090	Diabetes biobank	T1D	16.0		
+M491-S091	Diabetes biobank	T1D	2.0		
+M491-S093	Diabetes biobank	T1D			
+M491-S096	Diabetes biobank	T1D	8.0		
+M491-S097	Diabetes biobank	T1D	31.0		
+M491-S098	Diabetes biobank	T1D	8.0		
+M491-S099	Diabetes biobank	T1D	8.0		
+M491-S100	Diabetes biobank	T1D	16.0		
+M491-S102	Diabetes biobank	T1D	13.0		
+M491-S105	Diabetes biobank	T1D	12.0		
+M491-S106	Diabetes biobank	T1D	11.0		
+M491-S107	Diabetes biobank	T1D	17.0		
+M491-S109	Diabetes biobank	T1D			
+M491-S111	Diabetes biobank	T1D	4.0		
+M491-S112	Diabetes biobank	T1D	13.0		
+M491-S116	Diabetes biobank	T1D	12.0		
+M491-S117	Diabetes biobank	T1D	20.0		
+M491-S118	Diabetes biobank	T1D			
+M491-S120	Diabetes biobank	T1D	68.0		
+M491-S121	Diabetes biobank	T1D	17.0		
+M491-S123	Diabetes biobank	T1D	16.0		
+M491-S156	Diabetes biobank	T1D	16.0		
+M491-S124	Diabetes biobank	T1D	34.0		
+M491-S125	Diabetes biobank	T1D	34.0		
+M491-S126	Diabetes biobank	T1D	33.0		
+M491-S129	Diabetes biobank	T1D			
+M491-S131	Diabetes biobank	T1D	6.0		
+M491-S133	Diabetes biobank	T1D	10.0		
+M491-S134	Diabetes biobank	T1D	14.0		
+M491-S136	Diabetes biobank	T1D			
+M491-S138	Diabetes biobank	T1D	11.0		
+M491-S141	Diabetes biobank	T1D			
+M491-S145	Diabetes biobank	T1D	41.0		
+M491-S146	Diabetes biobank	T1D	15.0		
+M491-S147	Diabetes biobank	T1D	17.0		
+M491-S148	Diabetes biobank	T1D	14.0		
+M491-S149	Diabetes biobank	T1D	11.0		
+M491-S150	Diabetes biobank	T1D	59.0		
+M491-S153	Diabetes biobank	T1D	16.0		
+M491-S160	Diabetes biobank	T1D	16.0		
+M491-S167	Diabetes biobank	T1D			

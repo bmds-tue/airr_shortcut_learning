@@ -1,7 +1,8 @@
 """Shared paths and cohort-metadata helpers for the Mal-ID paper figure notebooks.
 
-Every notebook in this directory reads its inputs from `DATA_DIR` and writes its
-figures to `FIGURE_DIR`, so no notebook carries a path of its own.
+Each notebook reads its inputs from the directory beside it that carries its own name
+with `_data` appended, and writes its figures to `FIGURE_DIR`, so no notebook carries a
+path of its own.
 
 The Milighetti COVID-19 helpers below parse collection week and PCR status out of
 the external-cohort metadata's `sample_name` field, which encodes them as
@@ -17,7 +18,7 @@ import numpy as np
 import pandas as pd
 
 _REPO_ROOT = Path(__file__).resolve().parent.parent
-DATA_DIR = _REPO_ROOT / "data"
+_NOTEBOOK_DIR = Path(__file__).resolve().parent
 FIGURE_DIR = _REPO_ROOT / "figures"
 # Figures are written in both formats, each in its own subdirectory.
 PDF_DIR = FIGURE_DIR / "pdf"
@@ -39,13 +40,18 @@ def figure_file(name, suffix: str) -> Path:
         raise ValueError(f"figures are written as .pdf or .png, not {suffix!r}") from None
     return target / f"{Path(name).stem}{suffix}"
 
-# One directory per analysis; each notebook reads only from its own.
-MAL_ID_DIR = DATA_DIR / "mal_id"
-COVID19_DIR = DATA_DIR / "covid19"
-LUPUS_DIR = DATA_DIR / "lupus"
-T1D_DIR = DATA_DIR / "t1d"
+def notebook_data_dir(notebook: str) -> Path:
+    """The input directory belonging to one notebook: `<notebook>_data` beside it."""
+    return _NOTEBOOK_DIR / f"{notebook}_data"
 
-COHORT_METADATA_PATH = COVID19_DIR / "cohort_metadata.tsv"
+# One directory per notebook; each notebook reads only from its own.
+MAL_ID_VARIANCE_ANALYSIS_DATA = notebook_data_dir("mal_id_variance_analysis")
+MAL_ID_EVAL_DATA = notebook_data_dir("mal_id_eval")
+COVID19_EVAL_DATA = notebook_data_dir("covid19_eval")
+LUPUS_EVAL_DATA = notebook_data_dir("lupus_eval")
+T1D_EVAL_DATA = notebook_data_dir("t1d_eval")
+
+COHORT_METADATA_PATH = COVID19_EVAL_DATA / "cohort_metadata.tsv"
 
 
 def rel(path) -> Path:

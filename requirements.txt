@@ -1,0 +1,16 @@
+# pip alternative to environment.yml (use with Python 3.9).
+#
+#   python3.9 -m venv .venv && source .venv/bin/activate
+#   pip install -r requirements.txt
+#
+# Versions match those used to generate the published figures.
+pandas==1.5.3
+numpy==1.24.3
+matplotlib==3.7.1
+seaborn==0.13.0
+scipy==1.11.1
+scikit-learn==1.2.2
+statsmodels==0.14.6
+jupyterlab==4.5.2
+notebook==7.5.2
+ipykernel==6.30.1

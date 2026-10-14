@@ -1,0 +1,22 @@
+# Conda environment that reproduces every figure in this repository.
+#
+#   conda env create -f environment.yml
+#   conda activate airr_shortcut_eval
+#   jupyter lab
+#
+# Versions are pinned to those used to generate the published figures.
+name: airr_shortcut_eval
+channels:
+  - conda-forge
+dependencies:
+  - python=3.9.18
+  - pandas=1.5.3
+  - numpy=1.24.3
+  - matplotlib-base=3.7.1
+  - seaborn=0.13.0
+  - scipy=1.11.1
+  - scikit-learn=1.2.2
+  - statsmodels=0.14.6
+  - jupyterlab=4.5.2
+  - notebook=7.5.2
+  - ipykernel=6.30.1

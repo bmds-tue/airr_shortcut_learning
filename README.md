@@ -48,7 +48,8 @@ writes to `figures/`.
 - **`notebooks/`** — one notebook per dataset, each paired with its own `_data/` input directory beside it, plus additional scripts.
   - **`mal_id_variance_analysis_data/`** — standardized BCR and TCR V gene count matrices per
     repertoire, specimen metadata, and the cached PVCA results.
-  - **`mal_id_eval_data/`** — test prediction scores per locus (BCR, TCR, BCR+TCR).
+  - **`mal_id_eval_data/`** — test prediction scores per locus (BCR, TCR, BCR+TCR), and the
+    single-submodel metamodel scores behind Models 1-3 in Supplementary Figure S5.
   - **`covid19_eval_data/`** — prediction scores, cohort metadata, TCR signature hits, cached
     V gene PCA, and the Mal-ID cohort test scores behind Figure 5A.
   - **`lupus_eval_data/`** — prediction scores.

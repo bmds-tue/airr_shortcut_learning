@@ -52,13 +52,15 @@ writes to `figures/`.
   - **`covid19_eval_data/`** — prediction scores, cohort metadata, TCR signature hits, cached
     V gene PCA, and the Mal-ID cohort test scores behind Figure 5A.
   - **`lupus_eval_data/`** — prediction scores.
-  - **`t1d_eval_data/`** — prediction scores (trained on Mal-ID data and retrained), baseline,
-    DeepRC and HLA-baseline predictions, cohort metadata, train/test split.
+  - **`t1d_eval_data/`** — prediction scores (trained on Mal-ID data and retrained), baseline
+    and DeepRC predictions, HLA typing scores, cohort metadata, train/test split.
   - `paper_figures_common.py` (shared paths, plot style,
   cohort-metadata parsing)
   - `pvca.R`, the R script that computes the principal variance
   component analysis behind Figure 2A, whose results are cached in
   `mal_id_variance_analysis_data/`.
+  - `t1d_hla_typing_forest.py`, the script that computes the HLA typing scores behind
+  Figure 7 and Supplementary Figure S11, cached in `t1d_eval_data/`.
 
 - **`figures/`** — generated figures for the paper.
 

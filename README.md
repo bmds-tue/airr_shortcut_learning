@@ -50,7 +50,7 @@ writes to `figures/`.
     repertoire, specimen metadata, and the cached PVCA results.
   - **`mal_id_eval_data/`** — test prediction scores per locus (BCR, TCR, BCR+TCR).
   - **`covid19_eval_data/`** — prediction scores, cohort metadata, TCR signature hits, cached
-    V gene PCA.
+    V gene PCA, and the Mal-ID cohort test scores behind Figure 5A.
   - **`lupus_eval_data/`** — prediction scores.
   - **`t1d_eval_data/`** — prediction scores (trained on Mal-ID data and retrained), baseline,
     DeepRC and HLA-baseline predictions, cohort metadata, train/test split.

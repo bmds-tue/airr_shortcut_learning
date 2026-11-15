@@ -1,0 +1,886 @@
+feature_set	specimen_label	study_name	role	true_label	batch_label	test_fold	p_Healthy	p_HIV	p_Lupus	p_T1D
+BCR	M124-S042	HIV	control	Healthy	HIV	0	0.398	0.272	0.292	0.038
+BCR	M124-S036	HIV	control	Healthy	HIV	0	0.14	0.52	0.32	0.02
+BCR	M124-S040	HIV	control	Healthy	HIV	0	0.148	0.68	0.172	0.0
+BCR	M64-002	Healthy-StanfordBloodCenter	control	Healthy	Healthy	0	0.89	0.098	0.012	0.0
+BCR	M64-003	Healthy-StanfordBloodCenter	control	Healthy	Healthy	0	0.722	0.144	0.122	0.012
+BCR	M64-010	Healthy-StanfordBloodCenter	control	Healthy	Healthy	0	0.964	0.032	0.004	0.0
+BCR	M64-014	Healthy-StanfordBloodCenter	control	Healthy	Healthy	0	0.778	0.134	0.086	0.002
+BCR	M64-017	Healthy-StanfordBloodCenter	control	Healthy	Healthy	0	0.714	0.2	0.082	0.004
+BCR	M64-026	Healthy-StanfordBloodCenter	control	Healthy	Healthy	0	0.642	0.188	0.17	0.0
+BCR	M64-029	Healthy-StanfordBloodCenter	control	Healthy	Healthy	0	0.6	0.246	0.114	0.04
+BCR	M64-032	Healthy-StanfordBloodCenter	control	Healthy	Healthy	0	0.742	0.19	0.068	0.0
+BCR	M64-035	Healthy-StanfordBloodCenter_included-in-resequencing	control	Healthy	Healthy	0	0.902	0.058	0.04	0.0
+BCR	M64-040	Healthy-StanfordBloodCenter	control	Healthy	Healthy	0	0.968	0.018	0.014	0.0
+BCR	M64-041	Healthy-StanfordBloodCenter	control	Healthy	Healthy	0	0.87	0.114	0.016	0.0
+BCR	M64-043	Healthy-StanfordBloodCenter_included-in-resequencing	control	Healthy	Healthy	0	0.858	0.1	0.042	0.0
+BCR	M64-044	Healthy-StanfordBloodCenter_included-in-resequencing	control	Healthy	Healthy	0	0.898	0.066	0.036	0.0
+BCR	M64-047	Healthy-StanfordBloodCenter	control	Healthy	Healthy	0	0.828	0.068	0.102	0.002
+BCR	M64-053	Healthy-StanfordBloodCenter	control	Healthy	Healthy	0	0.792	0.126	0.054	0.028
+BCR	M64-054	Healthy-StanfordBloodCenter_included-in-resequencing	control	Healthy	Healthy	0	0.854	0.11	0.034	0.002
+BCR	M64-057	Healthy-StanfordBloodCenter_included-in-resequencing	control	Healthy	Healthy	0	0.618	0.214	0.168	0.0
+BCR	M64-058	Healthy-StanfordBloodCenter	control	Healthy	Healthy	0	0.894	0.05	0.044	0.012
+BCR	M64-062	Healthy-StanfordBloodCenter	control	Healthy	Healthy	0	0.784	0.102	0.11	0.004
+BCR	M64-065	Healthy-StanfordBloodCenter_included-in-resequencing	control	Healthy	Healthy	0	0.868	0.082	0.048	0.002
+BCR	M64-068	Healthy-StanfordBloodCenter_included-in-resequencing	control	Healthy	Healthy	0	0.94	0.024	0.034	0.002
+BCR	M64-077	Healthy-StanfordBloodCenter	control	Healthy	Healthy	0	0.936	0.034	0.03	0.0
+BCR	M64-078	Healthy-StanfordBloodCenter	control	Healthy	Healthy	0	0.936	0.05	0.014	0.0
+BCR	M64-081	Healthy-StanfordBloodCenter_included-in-resequencing	control	Healthy	Healthy	0	0.94	0.038	0.02	0.002
+BCR	M64-084	Healthy-StanfordBloodCenter_included-in-resequencing	control	Healthy	Healthy	0	0.754	0.148	0.098	0.0
+BCR	M64-085	Healthy-StanfordBloodCenter	control	Healthy	Healthy	0	0.866	0.078	0.048	0.008
+BCR	M64-086	Healthy-StanfordBloodCenter	control	Healthy	Healthy	0	0.756	0.1	0.144	0.0
+BCR	M64-089	Healthy-StanfordBloodCenter	control	Healthy	Healthy	0	0.91	0.046	0.044	0.0
+BCR	M64-090	Healthy-StanfordBloodCenter	control	Healthy	Healthy	0	0.934	0.046	0.02	0.0
+BCR	M64-101	Healthy-StanfordBloodCenter	control	Healthy	Healthy	0	0.914	0.056	0.03	0.0
+BCR	M64-103	Healthy-StanfordBloodCenter	control	Healthy	Healthy	0	0.964	0.02	0.016	0.0
+BCR	M64-107	Healthy-StanfordBloodCenter	control	Healthy	Healthy	0	0.786	0.096	0.118	0.0
+BCR	M64-109	Healthy-StanfordBloodCenter	control	Healthy	Healthy	0	0.936	0.056	0.008	0.0
+BCR	M64-111	Healthy-StanfordBloodCenter	control	Healthy	Healthy	0	0.728	0.114	0.154	0.004
+BCR	M64-112	Healthy-StanfordBloodCenter	control	Healthy	Healthy	0	0.864	0.078	0.054	0.004
+BCR	M64-114	Healthy-StanfordBloodCenter	control	Healthy	Healthy	0	0.912	0.054	0.034	0.0
+BCR	M124-S002	HIV	control	Healthy	HIV	0	0.168	0.554	0.278	0.0
+BCR	M124-S005	HIV	control	Healthy	HIV	0	0.158	0.594	0.234	0.014
+BCR	M124-S006	HIV	control	Healthy	HIV	0	0.332	0.338	0.324	0.006
+BCR	M124-S009	HIV	control	Healthy	HIV	0	0.542	0.252	0.206	0.0
+BCR	M124-S013	HIV	control	Healthy	HIV	0	0.316	0.43	0.246	0.008
+BCR	M124-S018	HIV	control	Healthy	HIV	0	0.244	0.346	0.396	0.014
+BCR	M124-S027	HIV	control	Healthy	HIV	0	0.236	0.466	0.248	0.05
+BCR	M124-S030	HIV	control	Healthy	HIV	0	0.064	0.774	0.162	0.0
+BCR	M124-S031	HIV	control	Healthy	HIV	0	0.402	0.218	0.378	0.002
+BCR	M124-S032	HIV	control	Healthy	HIV	0	0.152	0.47	0.354	0.024
+BCR	M124-S033	HIV	control	Healthy	HIV	0	0.078	0.578	0.242	0.102
+BCR	M281redo-S040	Lupus	control	Healthy	Lupus	0	0.282	0.44	0.278	0.0
+BCR	M281redo-S048	Lupus	control	Healthy	Lupus	0	0.256	0.392	0.352	0.0
+BCR	M281redo-S041	Lupus	control	Healthy	Lupus	0	0.082	0.588	0.326	0.004
+BCR	M281redo-S045	Lupus	control	Healthy	Lupus	0	0.282	0.346	0.336	0.036
+BCR	M281redo-S051	Lupus	control	Healthy	Lupus	0	0.144	0.688	0.168	0.0
+BCR	M281redo-S054	Lupus	control	Healthy	Lupus	0	0.462	0.21	0.328	0.0
+BCR	M281redo-S056	Lupus	control	Healthy	Lupus	0	0.308	0.214	0.474	0.004
+BCR	M281redo-S057	Lupus	control	Healthy	Lupus	0	0.486	0.212	0.296	0.006
+BCR	M281redo-S058	Lupus	control	Healthy	Lupus	0	0.258	0.244	0.396	0.102
+BCR	M281redo-S061	Lupus	control	Healthy	Lupus	0	0.178	0.104	0.32	0.398
+BCR	M454-S028	New Lupus RNA	control	Healthy	Lupus	0	0.784	0.116	0.098	0.002
+BCR	M456-S005	New Lupus Paxgene	control	Healthy	Lupus	0	0.722	0.11	0.166	0.002
+BCR	M456-S007	New Lupus Paxgene	control	Healthy	Lupus	0	0.492	0.396	0.112	0.0
+BCR	M464-S002	healthy_children	control	Healthy	Healthy	0	0.634	0.242	0.122	0.002
+BCR	M464-S006	healthy_children	control	Healthy	Healthy	0	0.622	0.226	0.15	0.002
+BCR	M464-S007	healthy_children	control	Healthy	Healthy	0	0.38	0.378	0.24	0.002
+BCR	M464-S010	healthy_children	control	Healthy	Healthy	0	0.564	0.128	0.308	0.0
+BCR	M464-S014	healthy_children	control	Healthy	Healthy	0	0.514	0.262	0.224	0.0
+BCR	M464-S018	healthy_children	control	Healthy	Healthy	0	0.558	0.2	0.188	0.054
+BCR	M464-S027	healthy_children	control	Healthy	Healthy	0	0.608	0.116	0.246	0.03
+BCR	M464-S033	healthy_children	control	Healthy	Healthy	0	0.238	0.126	0.542	0.094
+BCR	M464-S034	healthy_children	control	Healthy	Healthy	0	0.492	0.088	0.364	0.056
+BCR	M464-S040	healthy_children	control	Healthy	Healthy	0	0.316	0.214	0.294	0.176
+BCR	M464-S041	healthy_children	control	Healthy	Healthy	0	0.39	0.218	0.29	0.102
+BCR	M464-S042	healthy_children	control	Healthy	Healthy	0	0.656	0.122	0.22	0.002
+BCR	M491-S062	Diabetes biobank	control	Healthy	T1D	0	0.41	0.232	0.26	0.098
+BCR	M111-S037	HIV	patient	HIV	HIV	0	0.178	0.632	0.188	0.002
+BCR	M111-S016	HIV	patient	HIV	HIV	0	0.272	0.274	0.442	0.012
+BCR	M111-S043	HIV	patient	HIV	HIV	0	0.114	0.624	0.262	0.0
+BCR	M111-S035	HIV	patient	HIV	HIV	0	0.122	0.716	0.158	0.004
+BCR	M111-S025	HIV	patient	HIV	HIV	0	0.146	0.766	0.088	0.0
+BCR	M111-S011	HIV	patient	HIV	HIV	0	0.424	0.444	0.132	0.0
+BCR	M111-S036	HIV	patient	HIV	HIV	0	0.172	0.65	0.168	0.01
+BCR	M111-S009	HIV	patient	HIV	HIV	0	0.526	0.248	0.222	0.004
+BCR	M111-S030	HIV	patient	HIV	HIV	0	0.192	0.68	0.128	0.0
+BCR	M111-S031	HIV	patient	HIV	HIV	0	0.13	0.736	0.132	0.002
+BCR	M111-S020	HIV	patient	HIV	HIV	0	0.242	0.574	0.182	0.002
+BCR	M111-S003	HIV	patient	HIV	HIV	0	0.334	0.53	0.134	0.002
+BCR	M111-S023	HIV	patient	HIV	HIV	0	0.088	0.672	0.24	0.0
+BCR	M111-S007	HIV	patient	HIV	HIV	0	0.26	0.518	0.184	0.038
+BCR	M111-S021	HIV	patient	HIV	HIV	0	0.194	0.598	0.208	0.0
+BCR	M111-S054	HIV	patient	HIV	HIV	0	0.254	0.654	0.092	0.0
+BCR	M111-S048	HIV	patient	HIV	HIV	0	0.426	0.358	0.21	0.006
+BCR	M111-S028	HIV	patient	HIV	HIV	0	0.324	0.426	0.25	0.0
+BCR	M124-S044	HIV	patient	HIV	HIV	0	0.164	0.234	0.48	0.122
+BCR	M124-S048	HIV	patient	HIV	HIV	0	0.11	0.732	0.142	0.016
+BCR	M124-S054	HIV	patient	HIV	HIV	0	0.236	0.452	0.29	0.022
+BCR	M124-S058	HIV	patient	HIV	HIV	0	0.102	0.266	0.528	0.104
+BCR	M124-S060	HIV	patient	HIV	HIV	0	0.208	0.552	0.224	0.016
+BCR	M124-S065	HIV	patient	HIV	HIV	0	0.244	0.474	0.264	0.018
+BCR	M124-S066	HIV	patient	HIV	HIV	0	0.134	0.57	0.296	0.0
+BCR	M124-S067	HIV	patient	HIV	HIV	0	0.138	0.532	0.328	0.002
+BCR	M124-S068	HIV	patient	HIV	HIV	0	0.124	0.502	0.318	0.056
+BCR	M124-S072	HIV	patient	HIV	HIV	0	0.084	0.542	0.372	0.002
+BCR	M124-S073	HIV	patient	HIV	HIV	0	0.266	0.398	0.336	0.0
+BCR	M124-S080	HIV	patient	HIV	HIV	0	0.456	0.254	0.272	0.018
+BCR	M124-S083	HIV	patient	HIV	HIV	0	0.146	0.492	0.348	0.014
+BCR	M124-S055	HIV	patient	HIV	HIV	0	0.12	0.478	0.38	0.022
+BCR	M124-S086	HIV	patient	HIV	HIV	0	0.098	0.554	0.33	0.018
+BCR	M281redo-S007	Lupus	patient	Lupus	Lupus	0	0.114	0.264	0.62	0.002
+BCR	M281redo-S008	Lupus	patient	Lupus	Lupus	0	0.104	0.24	0.654	0.002
+BCR	M281redo-S034	Lupus	patient	Lupus	Lupus	0	0.084	0.488	0.428	0.0
+BCR	M281redo-S014	Lupus	patient	Lupus	Lupus	0	0.318	0.142	0.54	0.0
+BCR	M281redo-S017	Lupus	patient	Lupus	Lupus	0	0.314	0.184	0.422	0.08
+BCR	M281redo-S018	Lupus	patient	Lupus	Lupus	0	0.256	0.156	0.484	0.104
+BCR	M281redo-S019	Lupus	patient	Lupus	Lupus	0	0.472	0.19	0.328	0.01
+BCR	M281redo-S020	Lupus	patient	Lupus	Lupus	0	0.17	0.118	0.71	0.002
+BCR	M281redo-S023	Lupus	patient	Lupus	Lupus	0	0.196	0.21	0.576	0.018
+BCR	M281redo-S026	Lupus	patient	Lupus	Lupus	0	0.286	0.164	0.542	0.008
+BCR	M281redo-S029	Lupus	patient	Lupus	Lupus	0	0.142	0.63	0.22	0.008
+BCR	M454-S015	New Lupus RNA	patient	Lupus	Lupus	0	0.486	0.226	0.27	0.018
+BCR	M454-S018	New Lupus RNA	patient	Lupus	Lupus	0	0.406	0.482	0.112	0.0
+BCR	M454-S049	New Lupus RNA	patient	Lupus	Lupus	0	0.522	0.104	0.336	0.038
+BCR	M454-S050	New Lupus RNA	patient	Lupus	Lupus	0	0.166	0.154	0.46	0.22
+BCR	M456-S008	New Lupus Paxgene	patient	Lupus	Lupus	0	0.678	0.244	0.078	0.0
+BCR	M491-S016	Diabetes biobank	patient	T1D	T1D	0	0.28	0.168	0.542	0.01
+BCR	M491-S017	Diabetes biobank	patient	T1D	T1D	0	0.304	0.368	0.252	0.076
+BCR	M491-S037	Diabetes biobank	patient	T1D	T1D	0	0.308	0.25	0.288	0.154
+BCR	M491-S048	Diabetes biobank	patient	T1D	T1D	0	0.358	0.114	0.328	0.2
+BCR	M491-S049	Diabetes biobank	patient	T1D	T1D	0	0.452	0.084	0.332	0.132
+BCR	M491-S127	Diabetes biobank	patient	T1D	T1D	0	0.254	0.288	0.454	0.004
+BCR	M491-S057	Diabetes biobank	patient	T1D	T1D	0	0.42	0.088	0.444	0.048
+BCR	M491-S064	Diabetes biobank	patient	T1D	T1D	0	0.304	0.168	0.328	0.2
+BCR	M491-S065	Diabetes biobank	patient	T1D	T1D	0	0.294	0.134	0.214	0.358
+BCR	M491-S067	Diabetes biobank	patient	T1D	T1D	0	0.302	0.16	0.528	0.01
+BCR	M491-S068	Diabetes biobank	patient	T1D	T1D	0	0.272	0.144	0.506	0.078
+BCR	M491-S070	Diabetes biobank	patient	T1D	T1D	0	0.484	0.2	0.276	0.04
+BCR	M491-S071	Diabetes biobank	patient	T1D	T1D	0	0.25	0.218	0.316	0.216
+BCR	M491-S077	Diabetes biobank	patient	T1D	T1D	0	0.226	0.256	0.51	0.008
+BCR	M491-S083	Diabetes biobank	patient	T1D	T1D	0	0.162	0.28	0.554	0.004
+BCR	M491-S086	Diabetes biobank	patient	T1D	T1D	0	0.24	0.164	0.594	0.002
+BCR	M491-S087	Diabetes biobank	patient	T1D	T1D	0	0.224	0.15	0.616	0.01
+BCR	M491-S098	Diabetes biobank	patient	T1D	T1D	0	0.314	0.318	0.368	0.0
+BCR	M491-S102	Diabetes biobank	patient	T1D	T1D	0	0.274	0.428	0.292	0.006
+BCR	M491-S106	Diabetes biobank	patient	T1D	T1D	0	0.288	0.272	0.432	0.008
+BCR	M491-S107	Diabetes biobank	patient	T1D	T1D	0	0.344	0.332	0.32	0.004
+BCR	M491-S109	Diabetes biobank	patient	T1D	T1D	0	0.198	0.164	0.484	0.154
+BCR	M491-S111	Diabetes biobank	patient	T1D	T1D	0	0.162	0.22	0.564	0.054
+BCR	M491-S117	Diabetes biobank	patient	T1D	T1D	0	0.278	0.234	0.478	0.01
+BCR	M491-S124	Diabetes biobank	patient	T1D	T1D	0	0.258	0.198	0.466	0.078
+BCR	M491-S126	Diabetes biobank	patient	T1D	T1D	0	0.182	0.162	0.65	0.006
+BCR	M491-S136	Diabetes biobank	patient	T1D	T1D	0	0.174	0.662	0.156	0.008
+BCR	M491-S146	Diabetes biobank	patient	T1D	T1D	0	0.528	0.064	0.408	0.0
+BCR	M491-S148	Diabetes biobank	patient	T1D	T1D	0	0.19	0.376	0.37	0.064
+BCR	M491-S149	Diabetes biobank	patient	T1D	T1D	0	0.266	0.326	0.406	0.002
+BCR	M491-S153	Diabetes biobank	patient	T1D	T1D	0	0.324	0.156	0.434	0.086
+BCR	M491-S160	Diabetes biobank	patient	T1D	T1D	0	0.158	0.296	0.536	0.01
+BCR	M124-S014	HIV	control	Healthy	HIV	1	0.234	0.496	0.27	0.0
+BCR	M124-S012	HIV	control	Healthy	HIV	1	0.198	0.386	0.35	0.066
+BCR	M124-S035	HIV	control	Healthy	HIV	1	0.2	0.55	0.25	0.0
+BCR	M124-S039	HIV	control	Healthy	HIV	1	0.272	0.458	0.27	0.0
+BCR	M64-009	Healthy-StanfordBloodCenter	control	Healthy	Healthy	1	0.894	0.024	0.082	0.0
+BCR	M64-012	Healthy-StanfordBloodCenter_included-in-resequencing	control	Healthy	Healthy	1	0.852	0.054	0.094	0.0
+BCR	M64-016	Healthy-StanfordBloodCenter	control	Healthy	Healthy	1	0.274	0.246	0.284	0.196
+BCR	M64-018	Healthy-StanfordBloodCenter	control	Healthy	Healthy	1	0.44	0.182	0.368	0.01
+BCR	M64-027	Healthy-StanfordBloodCenter	control	Healthy	Healthy	1	0.652	0.148	0.186	0.014
+BCR	M64-028	Healthy-StanfordBloodCenter	control	Healthy	Healthy	1	0.804	0.098	0.094	0.004
+BCR	M64-031	Healthy-StanfordBloodCenter	control	Healthy	Healthy	1	0.722	0.102	0.174	0.002
+BCR	M64-033	Healthy-StanfordBloodCenter_included-in-resequencing	control	Healthy	Healthy	1	0.914	0.048	0.038	0.0
+BCR	M64-037	Healthy-StanfordBloodCenter_included-in-resequencing	control	Healthy	Healthy	1	0.68	0.128	0.186	0.006
+BCR	M64-038	Healthy-StanfordBloodCenter_included-in-resequencing	control	Healthy	Healthy	1	0.81	0.048	0.138	0.004
+BCR	M64-049	Healthy-StanfordBloodCenter_included-in-resequencing	control	Healthy	Healthy	1	0.874	0.03	0.092	0.004
+BCR	M64-051	Healthy-StanfordBloodCenter_included-in-resequencing	control	Healthy	Healthy	1	0.566	0.082	0.346	0.006
+BCR	M64-052	Healthy-StanfordBloodCenter_included-in-resequencing	control	Healthy	Healthy	1	0.824	0.042	0.134	0.0
+BCR	M64-055	Healthy-StanfordBloodCenter_included-in-resequencing	control	Healthy	Healthy	1	0.72	0.13	0.148	0.002
+BCR	M64-059	Healthy-StanfordBloodCenter	control	Healthy	Healthy	1	0.794	0.078	0.128	0.0
+BCR	M64-061	Healthy-StanfordBloodCenter_included-in-resequencing	control	Healthy	Healthy	1	0.696	0.128	0.172	0.004
+BCR	M64-064	Healthy-StanfordBloodCenter_included-in-resequencing	control	Healthy	Healthy	1	0.898	0.024	0.078	0.0
+BCR	M64-069	Healthy-StanfordBloodCenter_included-in-resequencing	control	Healthy	Healthy	1	0.832	0.064	0.102	0.002
+BCR	M64-073	Healthy-StanfordBloodCenter_included-in-resequencing	control	Healthy	Healthy	1	0.838	0.07	0.092	0.0
+BCR	M64-075	Healthy-StanfordBloodCenter_included-in-resequencing	control	Healthy	Healthy	1	0.89	0.036	0.074	0.0
+BCR	M64-076	Healthy-StanfordBloodCenter	control	Healthy	Healthy	1	0.88	0.034	0.086	0.0
+BCR	M64-080	Healthy-StanfordBloodCenter_included-in-resequencing	control	Healthy	Healthy	1	0.782	0.08	0.138	0.0
+BCR	M64-087	Healthy-StanfordBloodCenter_included-in-resequencing	control	Healthy	Healthy	1	0.422	0.302	0.23	0.046
+BCR	M64-091	Healthy-StanfordBloodCenter_included-in-resequencing	control	Healthy	Healthy	1	0.982	0.012	0.006	0.0
+BCR	M64-092	Healthy-StanfordBloodCenter	control	Healthy	Healthy	1	0.874	0.042	0.084	0.0
+BCR	M64-096	Healthy-StanfordBloodCenter	control	Healthy	Healthy	1	0.878	0.054	0.068	0.0
+BCR	M64-097	Healthy-StanfordBloodCenter_included-in-resequencing	control	Healthy	Healthy	1	0.958	0.022	0.02	0.0
+BCR	M64-098	Healthy-StanfordBloodCenter	control	Healthy	Healthy	1	0.824	0.046	0.118	0.012
+BCR	M64-104	Healthy-StanfordBloodCenter	control	Healthy	Healthy	1	0.89	0.034	0.076	0.0
+BCR	M64-105	Healthy-StanfordBloodCenter	control	Healthy	Healthy	1	0.938	0.016	0.046	0.0
+BCR	M64-106	Healthy-StanfordBloodCenter	control	Healthy	Healthy	1	0.798	0.054	0.126	0.022
+BCR	M64-110	Healthy-StanfordBloodCenter	control	Healthy	Healthy	1	0.748	0.116	0.136	0.0
+BCR	M64-113	Healthy-StanfordBloodCenter	control	Healthy	Healthy	1	0.826	0.092	0.082	0.0
+BCR	M124-S007	HIV	control	Healthy	HIV	1	0.22	0.342	0.434	0.004
+BCR	M124-S008	HIV	control	Healthy	HIV	1	0.144	0.658	0.192	0.006
+BCR	M124-S010	HIV	control	Healthy	HIV	1	0.362	0.354	0.284	0.0
+BCR	M124-S011	HIV	control	Healthy	HIV	1	0.26	0.368	0.296	0.076
+BCR	M124-S015	HIV	control	Healthy	HIV	1	0.362	0.27	0.368	0.0
+BCR	M124-S019	HIV	control	Healthy	HIV	1	0.322	0.348	0.324	0.006
+BCR	M124-S020	HIV	control	Healthy	HIV	1	0.144	0.736	0.12	0.0
+BCR	M124-S021	HIV	control	Healthy	HIV	1	0.24	0.486	0.272	0.002
+BCR	M124-S025	HIV	control	Healthy	HIV	1	0.178	0.328	0.34	0.154
+BCR	M124-S028	HIV	control	Healthy	HIV	1	0.17	0.472	0.358	0.0
+BCR	M124-S029	HIV	control	Healthy	HIV	1	0.1	0.69	0.208	0.002
+BCR	M124-S034	HIV	control	Healthy	HIV	1	0.128	0.62	0.23	0.022
+BCR	M281redo-S042	Lupus	control	Healthy	Lupus	1	0.168	0.54	0.29	0.002
+BCR	M281redo-S044	Lupus	control	Healthy	Lupus	1	0.188	0.47	0.334	0.008
+BCR	M281redo-S046	Lupus	control	Healthy	Lupus	1	0.054	0.562	0.384	0.0
+BCR	M281redo-S047	Lupus	control	Healthy	Lupus	1	0.104	0.54	0.348	0.008
+BCR	M281redo-S050	Lupus	control	Healthy	Lupus	1	0.176	0.406	0.418	0.0
+BCR	M281redo-S064	Lupus	control	Healthy	Lupus	1	0.188	0.212	0.52	0.08
+BCR	M281redo-S065	Lupus	control	Healthy	Lupus	1	0.234	0.32	0.358	0.088
+BCR	M281redo-S066	Lupus	control	Healthy	Lupus	1	0.17	0.376	0.412	0.042
+BCR	M281redo-S068	Lupus	control	Healthy	Lupus	1	0.332	0.116	0.544	0.008
+BCR	M454-S029	New Lupus RNA	control	Healthy	Lupus	1	0.3	0.138	0.538	0.024
+BCR	M464-S005	healthy_children	control	Healthy	Healthy	1	0.6	0.106	0.286	0.008
+BCR	M464-S008	healthy_children	control	Healthy	Healthy	1	0.478	0.134	0.388	0.0
+BCR	M464-S012	healthy_children	control	Healthy	Healthy	1	0.506	0.168	0.306	0.02
+BCR	M464-S019	healthy_children	control	Healthy	Healthy	1	0.408	0.166	0.26	0.166
+BCR	M464-S020	healthy_children	control	Healthy	Healthy	1	0.382	0.152	0.458	0.008
+BCR	M464-S021	healthy_children	control	Healthy	Healthy	1	0.374	0.162	0.454	0.01
+BCR	M464-S022	healthy_children	control	Healthy	Healthy	1	0.362	0.23	0.362	0.046
+BCR	M464-S025	healthy_children	control	Healthy	Healthy	1	0.362	0.414	0.218	0.006
+BCR	M464-S026	healthy_children	control	Healthy	Healthy	1	0.528	0.172	0.238	0.062
+BCR	M464-S029	healthy_children	control	Healthy	Healthy	1	0.516	0.168	0.308	0.008
+BCR	M464-S036	healthy_children	control	Healthy	Healthy	1	0.448	0.274	0.268	0.01
+BCR	M464-S037	healthy_children	control	Healthy	Healthy	1	0.368	0.388	0.242	0.002
+BCR	M464-S039	healthy_children	control	Healthy	Healthy	1	0.362	0.19	0.428	0.02
+BCR	M464-S044	healthy_children	control	Healthy	Healthy	1	0.364	0.24	0.36	0.036
+BCR	M464-S045	healthy_children	control	Healthy	Healthy	1	0.39	0.246	0.282	0.082
+BCR	M491-S035	Diabetes biobank	control	Healthy	T1D	1	0.274	0.214	0.398	0.114
+BCR	M111-S055	HIV	patient	HIV	HIV	1	0.136	0.682	0.18	0.002
+BCR	M124-S070	HIV	patient	HIV	HIV	1	0.076	0.646	0.274	0.004
+BCR	M111-S042	HIV	patient	HIV	HIV	1	0.394	0.394	0.212	0.0
+BCR	M111-S018	HIV	patient	HIV	HIV	1	0.394	0.35	0.256	0.0
+BCR	M111-S034	HIV	patient	HIV	HIV	1	0.186	0.6	0.208	0.006
+BCR	M111-S026	HIV	patient	HIV	HIV	1	0.33	0.392	0.276	0.002
+BCR	M111-S004	HIV	patient	HIV	HIV	1	0.352	0.378	0.27	0.0
+BCR	M111-S001	HIV	patient	HIV	HIV	1	0.28	0.352	0.368	0.0
+BCR	M111-S005	HIV	patient	HIV	HIV	1	0.238	0.466	0.296	0.0
+BCR	M111-S024	HIV	patient	HIV	HIV	1	0.382	0.408	0.206	0.004
+BCR	M111-S045	HIV	patient	HIV	HIV	1	0.31	0.522	0.168	0.0
+BCR	M111-S046	HIV	patient	HIV	HIV	1	0.358	0.31	0.33	0.002
+BCR	M111-S047	HIV	patient	HIV	HIV	1	0.23	0.67	0.096	0.004
+BCR	M111-S017	HIV	patient	HIV	HIV	1	0.212	0.488	0.3	0.0
+BCR	M111-S015	HIV	patient	HIV	HIV	1	0.278	0.454	0.268	0.0
+BCR	M111-S010	HIV	patient	HIV	HIV	1	0.318	0.418	0.264	0.0
+BCR	M111-S002	HIV	patient	HIV	HIV	1	0.46	0.31	0.23	0.0
+BCR	M111-S051	HIV	patient	HIV	HIV	1	0.158	0.622	0.176	0.044
+BCR	M124-S045	HIV	patient	HIV	HIV	1	0.06	0.776	0.164	0.0
+BCR	M124-S047	HIV	patient	HIV	HIV	1	0.146	0.608	0.22	0.026
+BCR	M124-S052	HIV	patient	HIV	HIV	1	0.136	0.7	0.164	0.0
+BCR	M124-S056	HIV	patient	HIV	HIV	1	0.196	0.62	0.158	0.026
+BCR	M124-S061	HIV	patient	HIV	HIV	1	0.23	0.334	0.358	0.078
+BCR	M124-S062	HIV	patient	HIV	HIV	1	0.16	0.4	0.436	0.004
+BCR	M124-S063	HIV	patient	HIV	HIV	1	0.114	0.64	0.242	0.004
+BCR	M124-S069	HIV	patient	HIV	HIV	1	0.102	0.53	0.368	0.0
+BCR	M124-S071	HIV	patient	HIV	HIV	1	0.088	0.614	0.294	0.004
+BCR	M124-S074	HIV	patient	HIV	HIV	1	0.188	0.6	0.196	0.016
+BCR	M124-S075	HIV	patient	HIV	HIV	1	0.14	0.702	0.156	0.002
+BCR	M124-S077	HIV	patient	HIV	HIV	1	0.212	0.498	0.29	0.0
+BCR	M124-S078	HIV	patient	HIV	HIV	1	0.114	0.624	0.26	0.002
+BCR	M124-S064	HIV	patient	HIV	HIV	1	0.128	0.378	0.438	0.056
+BCR	M124-S085	HIV	patient	HIV	HIV	1	0.102	0.504	0.394	0.0
+BCR	M281redo-S001	Lupus	patient	Lupus	Lupus	1	0.218	0.226	0.538	0.018
+BCR	M281redo-S002	Lupus	patient	Lupus	Lupus	1	0.21	0.394	0.386	0.01
+BCR	M281redo-S027	Lupus	patient	Lupus	Lupus	1	0.252	0.324	0.412	0.012
+BCR	M281redo-S028	Lupus	patient	Lupus	Lupus	1	0.35	0.388	0.258	0.004
+BCR	M281redo-S003	Lupus	patient	Lupus	Lupus	1	0.278	0.296	0.414	0.012
+BCR	M281redo-S005	Lupus	patient	Lupus	Lupus	1	0.29	0.166	0.38	0.164
+BCR	M281redo-S010	Lupus	patient	Lupus	Lupus	1	0.106	0.642	0.25	0.002
+BCR	M281redo-S030	Lupus	patient	Lupus	Lupus	1	0.272	0.462	0.248	0.018
+BCR	M281redo-S031	Lupus	patient	Lupus	Lupus	1	0.22	0.594	0.186	0.0
+BCR	M281redo-S013	Lupus	patient	Lupus	Lupus	1	0.306	0.374	0.276	0.044
+BCR	M281redo-S022	Lupus	patient	Lupus	Lupus	1	0.308	0.178	0.512	0.002
+BCR	M281redo-S035	Lupus	patient	Lupus	Lupus	1	0.28	0.224	0.468	0.028
+BCR	M281redo-S037	Lupus	patient	Lupus	Lupus	1	0.188	0.478	0.334	0.0
+BCR	M454-S019	New Lupus RNA	patient	Lupus	Lupus	1	0.262	0.422	0.314	0.002
+BCR	M454-S033	New Lupus RNA	patient	Lupus	Lupus	1	0.364	0.19	0.384	0.062
+BCR	M454-S059	New Lupus RNA	patient	Lupus	Lupus	1	0.262	0.304	0.32	0.114
+BCR	M454-S052	New Lupus RNA	patient	Lupus	Lupus	1	0.452	0.212	0.332	0.004
+BCR	M454-S058	New Lupus RNA	patient	Lupus	Lupus	1	0.208	0.184	0.372	0.236
+BCR	M454-S017	New Lupus RNA	patient	Lupus	Lupus	1	0.338	0.126	0.534	0.002
+BCR	M456-S009	New Lupus Paxgene	patient	Lupus	Lupus	1	0.366	0.232	0.398	0.004
+BCR	M491-S009	Diabetes biobank	patient	T1D	T1D	1	0.234	0.284	0.298	0.184
+BCR	M491-S018	Diabetes biobank	patient	T1D	T1D	1	0.298	0.386	0.276	0.04
+BCR	M491-S019	Diabetes biobank	patient	T1D	T1D	1	0.3	0.256	0.414	0.03
+BCR	M491-S020	Diabetes biobank	patient	T1D	T1D	1	0.252	0.176	0.566	0.006
+BCR	M491-S166	Diabetes biobank	patient	T1D	T1D	1	0.142	0.31	0.428	0.12
+BCR	M491-S023	Diabetes biobank	patient	T1D	T1D	1	0.226	0.296	0.46	0.018
+BCR	M491-S026	Diabetes biobank	patient	T1D	T1D	1	0.414	0.198	0.252	0.136
+BCR	M491-S029	Diabetes biobank	patient	T1D	T1D	1	0.456	0.206	0.302	0.036
+BCR	M491-S032	Diabetes biobank	patient	T1D	T1D	1	0.232	0.35	0.244	0.174
+BCR	M491-S036	Diabetes biobank	patient	T1D	T1D	1	0.288	0.114	0.3	0.298
+BCR	M491-S039	Diabetes biobank	patient	T1D	T1D	1	0.304	0.216	0.43	0.05
+BCR	M491-S041	Diabetes biobank	patient	T1D	T1D	1	0.258	0.194	0.498	0.05
+BCR	M491-S045	Diabetes biobank	patient	T1D	T1D	1	0.42	0.264	0.282	0.034
+BCR	M491-S046	Diabetes biobank	patient	T1D	T1D	1	0.324	0.162	0.378	0.136
+BCR	M491-S047	Diabetes biobank	patient	T1D	T1D	1	0.35	0.188	0.418	0.044
+BCR	M491-S054	Diabetes biobank	patient	T1D	T1D	1	0.358	0.222	0.3	0.12
+BCR	M491-S066	Diabetes biobank	patient	T1D	T1D	1	0.262	0.158	0.322	0.258
+BCR	M491-S075	Diabetes biobank	patient	T1D	T1D	1	0.17	0.356	0.452	0.022
+BCR	M491-S080	Diabetes biobank	patient	T1D	T1D	1	0.234	0.222	0.514	0.03
+BCR	M491-S085	Diabetes biobank	patient	T1D	T1D	1	0.278	0.222	0.476	0.024
+BCR	M491-S101	Diabetes biobank	patient	T1D	T1D	1	0.32	0.368	0.282	0.03
+BCR	M491-S089	Diabetes biobank	patient	T1D	T1D	1	0.214	0.25	0.534	0.002
+BCR	M491-S096	Diabetes biobank	patient	T1D	T1D	1	0.24	0.234	0.39	0.136
+BCR	M491-S100	Diabetes biobank	patient	T1D	T1D	1	0.166	0.53	0.302	0.002
+BCR	M491-S121	Diabetes biobank	patient	T1D	T1D	1	0.244	0.192	0.346	0.218
+BCR	M491-S123	Diabetes biobank	patient	T1D	T1D	1	0.234	0.374	0.388	0.004
+BCR	M491-S156	Diabetes biobank	patient	T1D	T1D	1	0.3	0.186	0.482	0.032
+BCR	M491-S129	Diabetes biobank	patient	T1D	T1D	1	0.248	0.392	0.356	0.004
+BCR	M491-S131	Diabetes biobank	patient	T1D	T1D	1	0.166	0.218	0.484	0.132
+BCR	M491-S133	Diabetes biobank	patient	T1D	T1D	1	0.372	0.19	0.432	0.006
+BCR	M491-S141	Diabetes biobank	patient	T1D	T1D	1	0.228	0.352	0.27	0.15
+BCR	M491-S147	Diabetes biobank	patient	T1D	T1D	1	0.28	0.218	0.502	0.0
+BCR	M491-S150	Diabetes biobank	patient	T1D	T1D	1	0.292	0.188	0.518	0.002
+BCR	M491-S167	Diabetes biobank	patient	T1D	T1D	1	0.246	0.26	0.416	0.078
+BCR	M124-S041	HIV	control	Healthy	HIV	2	0.226	0.552	0.202	0.02
+BCR	M124-S037	HIV	control	Healthy	HIV	2	0.09	0.32	0.57	0.02
+BCR	M124-S038	HIV	control	Healthy	HIV	2	0.13	0.662	0.206	0.002
+BCR	M64-004	Healthy-StanfordBloodCenter	control	Healthy	Healthy	2	0.654	0.14	0.17	0.036
+BCR	M64-005	Healthy-StanfordBloodCenter	control	Healthy	Healthy	2	0.85	0.088	0.058	0.004
+BCR	M64-006	Healthy-StanfordBloodCenter	control	Healthy	Healthy	2	0.866	0.04	0.092	0.002
+BCR	M64-008	Healthy-StanfordBloodCenter	control	Healthy	Healthy	2	0.77	0.128	0.094	0.008
+BCR	M64-013	Healthy-StanfordBloodCenter	control	Healthy	Healthy	2	0.912	0.042	0.046	0.0
+BCR	M64-019	Healthy-StanfordBloodCenter	control	Healthy	Healthy	2	0.394	0.15	0.386	0.07
+BCR	M64-021	Healthy-StanfordBloodCenter	control	Healthy	Healthy	2	0.684	0.106	0.182	0.028
+BCR	M64-022	Healthy-StanfordBloodCenter	control	Healthy	Healthy	2	0.722	0.152	0.12	0.006
+BCR	M64-030	Healthy-StanfordBloodCenter	control	Healthy	Healthy	2	0.33	0.438	0.214	0.018
+BCR	M64-034	Healthy-StanfordBloodCenter	control	Healthy	Healthy	2	0.702	0.126	0.148	0.024
+BCR	M64-036	Healthy-StanfordBloodCenter	control	Healthy	Healthy	2	0.684	0.122	0.184	0.01
+BCR	M64-039	Healthy-StanfordBloodCenter	control	Healthy	Healthy	2	0.88	0.052	0.066	0.002
+BCR	M64-042	Healthy-StanfordBloodCenter	control	Healthy	Healthy	2	0.708	0.182	0.088	0.022
+BCR	M64-046	Healthy-StanfordBloodCenter	control	Healthy	Healthy	2	0.862	0.054	0.084	0.0
+BCR	M64-048	Healthy-StanfordBloodCenter_included-in-resequencing	control	Healthy	Healthy	2	0.758	0.16	0.082	0.0
+BCR	M64-050	Healthy-StanfordBloodCenter	control	Healthy	Healthy	2	0.81	0.112	0.078	0.0
+BCR	M64-060	Healthy-StanfordBloodCenter_included-in-resequencing	control	Healthy	Healthy	2	0.72	0.122	0.156	0.002
+BCR	M64-063	Healthy-StanfordBloodCenter_included-in-resequencing	control	Healthy	Healthy	2	0.672	0.124	0.196	0.008
+BCR	M64-067	Healthy-StanfordBloodCenter	control	Healthy	Healthy	2	0.776	0.11	0.104	0.01
+BCR	M64-070	Healthy-StanfordBloodCenter	control	Healthy	Healthy	2	0.836	0.064	0.1	0.0
+BCR	M64-071	Healthy-StanfordBloodCenter	control	Healthy	Healthy	2	0.596	0.174	0.226	0.004
+BCR	M64-072	Healthy-StanfordBloodCenter	control	Healthy	Healthy	2	0.89	0.048	0.052	0.01
+BCR	M64-074	Healthy-StanfordBloodCenter	control	Healthy	Healthy	2	0.946	0.014	0.04	0.0
+BCR	M64-079	Healthy-StanfordBloodCenter	control	Healthy	Healthy	2	0.834	0.098	0.068	0.0
+BCR	M64-082	Healthy-StanfordBloodCenter	control	Healthy	Healthy	2	0.754	0.164	0.08	0.002
+BCR	M64-083	Healthy-StanfordBloodCenter	control	Healthy	Healthy	2	0.754	0.14	0.106	0.0
+BCR	M64-088	Healthy-StanfordBloodCenter	control	Healthy	Healthy	2	0.632	0.264	0.094	0.01
+BCR	M64-093	Healthy-StanfordBloodCenter_included-in-resequencing	control	Healthy	Healthy	2	0.936	0.026	0.038	0.0
+BCR	M64-094	Healthy-StanfordBloodCenter	control	Healthy	Healthy	2	0.508	0.208	0.272	0.012
+BCR	M64-095	Healthy-StanfordBloodCenter	control	Healthy	Healthy	2	0.888	0.078	0.034	0.0
+BCR	M64-099	Healthy-StanfordBloodCenter	control	Healthy	Healthy	2	0.876	0.064	0.06	0.0
+BCR	M64-100	Healthy-StanfordBloodCenter	control	Healthy	Healthy	2	0.926	0.042	0.032	0.0
+BCR	M64-108	Healthy-StanfordBloodCenter	control	Healthy	Healthy	2	0.816	0.076	0.108	0.0
+BCR	M124-S001	HIV	control	Healthy	HIV	2	0.11	0.726	0.158	0.006
+BCR	M124-S003	HIV	control	Healthy	HIV	2	0.086	0.584	0.282	0.048
+BCR	M124-S004	HIV	control	Healthy	HIV	2	0.122	0.646	0.22	0.012
+BCR	M124-S016	HIV	control	Healthy	HIV	2	0.18	0.518	0.256	0.046
+BCR	M124-S017	HIV	control	Healthy	HIV	2	0.162	0.658	0.17	0.01
+BCR	M124-S022	HIV	control	Healthy	HIV	2	0.28	0.546	0.158	0.016
+BCR	M124-S023	HIV	control	Healthy	HIV	2	0.2	0.664	0.136	0.0
+BCR	M124-S024	HIV	control	Healthy	HIV	2	0.098	0.512	0.36	0.03
+BCR	M124-S026	HIV	control	Healthy	HIV	2	0.082	0.618	0.288	0.012
+BCR	M124-S043	HIV	control	Healthy	HIV	2	0.194	0.528	0.276	0.002
+BCR	M281redo-S038	Lupus	control	Healthy	Lupus	2	0.05	0.568	0.37	0.012
+BCR	M281redo-S039	Lupus	control	Healthy	Lupus	2	0.108	0.318	0.57	0.004
+BCR	M281redo-S053	Lupus	control	Healthy	Lupus	2	0.164	0.54	0.284	0.012
+BCR	M281redo-S052	Lupus	control	Healthy	Lupus	2	0.132	0.236	0.61	0.022
+BCR	M281redo-S059	Lupus	control	Healthy	Lupus	2	0.27	0.472	0.252	0.006
+BCR	M281redo-S060	Lupus	control	Healthy	Lupus	2	0.352	0.146	0.396	0.106
+BCR	M281redo-S062	Lupus	control	Healthy	Lupus	2	0.19	0.168	0.48	0.162
+BCR	M281redo-S063	Lupus	control	Healthy	Lupus	2	0.22	0.206	0.546	0.028
+BCR	M454-S030	New Lupus RNA	control	Healthy	Lupus	2	0.356	0.318	0.314	0.012
+BCR	M454-S032	New Lupus RNA	control	Healthy	Lupus	2	0.416	0.188	0.38	0.016
+BCR	M464-S001	healthy_children	control	Healthy	Healthy	2	0.21	0.564	0.216	0.01
+BCR	M464-S004	healthy_children	control	Healthy	Healthy	2	0.444	0.37	0.18	0.006
+BCR	M464-S009	healthy_children	control	Healthy	Healthy	2	0.298	0.38	0.314	0.008
+BCR	M464-S011	healthy_children	control	Healthy	Healthy	2	0.546	0.22	0.222	0.012
+BCR	M464-S013	healthy_children	control	Healthy	Healthy	2	0.508	0.304	0.188	0.0
+BCR	M464-S015	healthy_children	control	Healthy	Healthy	2	0.33	0.386	0.264	0.02
+BCR	M464-S016	healthy_children	control	Healthy	Healthy	2	0.234	0.422	0.312	0.032
+BCR	M464-S017	healthy_children	control	Healthy	Healthy	2	0.524	0.228	0.248	0.0
+BCR	M464-S023	healthy_children	control	Healthy	Healthy	2	0.298	0.248	0.42	0.034
+BCR	M464-S024	healthy_children	control	Healthy	Healthy	2	0.278	0.436	0.28	0.006
+BCR	M464-S028	healthy_children	control	Healthy	Healthy	2	0.596	0.158	0.204	0.042
+BCR	M464-S030	healthy_children	control	Healthy	Healthy	2	0.414	0.25	0.17	0.166
+BCR	M464-S031	healthy_children	control	Healthy	Healthy	2	0.448	0.158	0.268	0.126
+BCR	M464-S032	healthy_children	control	Healthy	Healthy	2	0.562	0.134	0.188	0.116
+BCR	M464-S035	healthy_children	control	Healthy	Healthy	2	0.5	0.252	0.196	0.052
+BCR	M464-S046	healthy_children	control	Healthy	Healthy	2	0.362	0.232	0.382	0.024
+BCR	M491-S088	Diabetes biobank	control	Healthy	T1D	2	0.238	0.228	0.352	0.182
+BCR	M111-S033	HIV	patient	HIV	HIV	2	0.35	0.438	0.212	0.0
+BCR	M111-S038	HIV	patient	HIV	HIV	2	0.358	0.444	0.198	0.0
+BCR	M111-S040	HIV	patient	HIV	HIV	2	0.42	0.314	0.266	0.0
+BCR	M111-S041	HIV	patient	HIV	HIV	2	0.392	0.404	0.196	0.008
+BCR	M111-S039	HIV	patient	HIV	HIV	2	0.41	0.342	0.244	0.004
+BCR	M111-S022	HIV	patient	HIV	HIV	2	0.134	0.57	0.292	0.004
+BCR	M111-S019	HIV	patient	HIV	HIV	2	0.194	0.464	0.314	0.028
+BCR	M111-S013	HIV	patient	HIV	HIV	2	0.18	0.578	0.232	0.01
+BCR	M111-S032	HIV	patient	HIV	HIV	2	0.274	0.464	0.25	0.012
+BCR	M111-S027	HIV	patient	HIV	HIV	2	0.116	0.478	0.388	0.018
+BCR	M111-S008	HIV	patient	HIV	HIV	2	0.316	0.4	0.272	0.012
+BCR	M111-S053	HIV	patient	HIV	HIV	2	0.218	0.566	0.216	0.0
+BCR	M111-S044	HIV	patient	HIV	HIV	2	0.28	0.582	0.136	0.002
+BCR	M111-S006	HIV	patient	HIV	HIV	2	0.268	0.482	0.23	0.02
+BCR	M111-S050	HIV	patient	HIV	HIV	2	0.492	0.278	0.228	0.002
+BCR	M111-S012	HIV	patient	HIV	HIV	2	0.29	0.446	0.262	0.002
+BCR	M111-S052	HIV	patient	HIV	HIV	2	0.25	0.532	0.21	0.008
+BCR	M111-S049	HIV	patient	HIV	HIV	2	0.29	0.388	0.322	0.0
+BCR	M111-S029	HIV	patient	HIV	HIV	2	0.172	0.58	0.244	0.004
+BCR	M124-S046	HIV	patient	HIV	HIV	2	0.072	0.696	0.214	0.018
+BCR	M124-S049	HIV	patient	HIV	HIV	2	0.112	0.684	0.2	0.004
+BCR	M124-S050	HIV	patient	HIV	HIV	2	0.112	0.664	0.222	0.002
+BCR	M124-S051	HIV	patient	HIV	HIV	2	0.122	0.628	0.24	0.01
+BCR	M124-S053	HIV	patient	HIV	HIV	2	0.18	0.592	0.222	0.006
+BCR	M124-S057	HIV	patient	HIV	HIV	2	0.086	0.616	0.294	0.004
+BCR	M124-S059	HIV	patient	HIV	HIV	2	0.15	0.542	0.282	0.026
+BCR	M124-S076	HIV	patient	HIV	HIV	2	0.12	0.572	0.308	0.0
+BCR	M124-S079	HIV	patient	HIV	HIV	2	0.216	0.506	0.252	0.026
+BCR	M124-S081	HIV	patient	HIV	HIV	2	0.384	0.378	0.234	0.004
+BCR	M124-S082	HIV	patient	HIV	HIV	2	0.208	0.62	0.168	0.004
+BCR	M124-S084	HIV	patient	HIV	HIV	2	0.162	0.556	0.24	0.042
+BCR	M124-S087	HIV	patient	HIV	HIV	2	0.178	0.504	0.31	0.008
+BCR	M281redo-S004	Lupus	patient	Lupus	Lupus	2	0.112	0.332	0.448	0.108
+BCR	M281redo-S006	Lupus	patient	Lupus	Lupus	2	0.11	0.14	0.742	0.008
+BCR	M281redo-S009	Lupus	patient	Lupus	Lupus	2	0.17	0.186	0.638	0.006
+BCR	M281redo-S036	Lupus	patient	Lupus	Lupus	2	0.108	0.526	0.362	0.004
+BCR	M281redo-S011	Lupus	patient	Lupus	Lupus	2	0.178	0.302	0.45	0.07
+BCR	M281redo-S012	Lupus	patient	Lupus	Lupus	2	0.178	0.224	0.576	0.022
+BCR	M281redo-S016	Lupus	patient	Lupus	Lupus	2	0.162	0.176	0.52	0.142
+BCR	M281redo-S021	Lupus	patient	Lupus	Lupus	2	0.13	0.3	0.566	0.004
+BCR	M281redo-S024	Lupus	patient	Lupus	Lupus	2	0.202	0.596	0.19	0.012
+BCR	M281redo-S025	Lupus	patient	Lupus	Lupus	2	0.28	0.142	0.548	0.03
+BCR	M454-S011	New Lupus RNA	patient	Lupus	Lupus	2	0.098	0.3	0.55	0.052
+BCR	M454-S020	New Lupus RNA	patient	Lupus	Lupus	2	0.306	0.282	0.39	0.022
+BCR	M454-S021	New Lupus RNA	patient	Lupus	Lupus	2	0.27	0.278	0.346	0.106
+BCR	M454-S031	New Lupus RNA	patient	Lupus	Lupus	2	0.32	0.182	0.33	0.168
+BCR	M454-S035	New Lupus RNA	patient	Lupus	Lupus	2	0.298	0.31	0.368	0.024
+BCR	M454-S060	New Lupus RNA	patient	Lupus	Lupus	2	0.418	0.168	0.38	0.034
+BCR	M456-S001	New Lupus Paxgene	patient	Lupus	Lupus	2	0.45	0.246	0.29	0.014
+BCR	M456-S002	New Lupus Paxgene	patient	Lupus	Lupus	2	0.398	0.316	0.286	0.0
+BCR	M456-S006	New Lupus Paxgene	patient	Lupus	Lupus	2	0.33	0.354	0.27	0.046
+BCR	M491-S002	Diabetes biobank	patient	T1D	T1D	2	0.33	0.188	0.416	0.066
+BCR	M491-S006	Diabetes biobank	patient	T1D	T1D	2	0.296	0.41	0.278	0.016
+BCR	M491-S007	Diabetes biobank	patient	T1D	T1D	2	0.21	0.31	0.474	0.006
+BCR	M491-S013	Diabetes biobank	patient	T1D	T1D	2	0.18	0.296	0.508	0.016
+BCR	M491-S015	Diabetes biobank	patient	T1D	T1D	2	0.222	0.278	0.386	0.114
+BCR	M491-S028	Diabetes biobank	patient	T1D	T1D	2	0.336	0.12	0.228	0.316
+BCR	M491-S040	Diabetes biobank	patient	T1D	T1D	2	0.286	0.224	0.254	0.236
+BCR	M491-S043	Diabetes biobank	patient	T1D	T1D	2	0.382	0.178	0.298	0.142
+BCR	M491-S050	Diabetes biobank	patient	T1D	T1D	2	0.35	0.138	0.214	0.298
+BCR	M491-S051	Diabetes biobank	patient	T1D	T1D	2	0.332	0.148	0.232	0.288
+BCR	M491-S052	Diabetes biobank	patient	T1D	T1D	2	0.376	0.18	0.312	0.132
+BCR	M491-S053	Diabetes biobank	patient	T1D	T1D	2	0.294	0.112	0.244	0.35
+BCR	M491-S072	Diabetes biobank	patient	T1D	T1D	2	0.198	0.322	0.456	0.024
+BCR	M491-S074	Diabetes biobank	patient	T1D	T1D	2	0.224	0.348	0.418	0.01
+BCR	M491-S078	Diabetes biobank	patient	T1D	T1D	2	0.276	0.264	0.438	0.022
+BCR	M491-S079	Diabetes biobank	patient	T1D	T1D	2	0.206	0.252	0.442	0.1
+BCR	M491-S090	Diabetes biobank	patient	T1D	T1D	2	0.268	0.17	0.528	0.034
+BCR	M491-S091	Diabetes biobank	patient	T1D	T1D	2	0.116	0.242	0.62	0.022
+BCR	M491-S093	Diabetes biobank	patient	T1D	T1D	2	0.262	0.272	0.432	0.034
+BCR	M491-S097	Diabetes biobank	patient	T1D	T1D	2	0.274	0.17	0.544	0.012
+BCR	M491-S099	Diabetes biobank	patient	T1D	T1D	2	0.178	0.434	0.378	0.01
+BCR	M491-S105	Diabetes biobank	patient	T1D	T1D	2	0.236	0.234	0.512	0.018
+BCR	M491-S112	Diabetes biobank	patient	T1D	T1D	2	0.096	0.266	0.632	0.006
+BCR	M491-S116	Diabetes biobank	patient	T1D	T1D	2	0.178	0.452	0.352	0.018
+BCR	M491-S118	Diabetes biobank	patient	T1D	T1D	2	0.148	0.272	0.57	0.01
+BCR	M491-S120	Diabetes biobank	patient	T1D	T1D	2	0.182	0.186	0.622	0.01
+BCR	M491-S125	Diabetes biobank	patient	T1D	T1D	2	0.284	0.276	0.438	0.002
+BCR	M491-S134	Diabetes biobank	patient	T1D	T1D	2	0.224	0.194	0.576	0.006
+BCR	M491-S138	Diabetes biobank	patient	T1D	T1D	2	0.344	0.278	0.342	0.036
+BCR	M491-S145	Diabetes biobank	patient	T1D	T1D	2	0.312	0.2	0.482	0.006
+TCR	M124-S042	HIV	control	Healthy	HIV	0	0.056	0.932	0.0	0.012
+TCR	M124-S036	HIV	control	Healthy	HIV	0	0.084	0.904	0.006	0.006
+TCR	M124-S040	HIV	control	Healthy	HIV	0	0.042	0.948	0.008	0.002
+TCR	M64-002	Healthy-StanfordBloodCenter	control	Healthy	Healthy	0	0.662	0.29	0.036	0.012
+TCR	M64-003	Healthy-StanfordBloodCenter	control	Healthy	Healthy	0	0.57	0.124	0.134	0.172
+TCR	M64-010	Healthy-StanfordBloodCenter	control	Healthy	Healthy	0	0.872	0.032	0.074	0.022
+TCR	M64-014	Healthy-StanfordBloodCenter	control	Healthy	Healthy	0	0.918	0.036	0.044	0.002
+TCR	M64-017	Healthy-StanfordBloodCenter	control	Healthy	Healthy	0	0.666	0.278	0.052	0.004
+TCR	M64-026	Healthy-StanfordBloodCenter	control	Healthy	Healthy	0	0.932	0.058	0.008	0.002
+TCR	M64-029	Healthy-StanfordBloodCenter	control	Healthy	Healthy	0	0.768	0.194	0.026	0.012
+TCR	M64-032	Healthy-StanfordBloodCenter	control	Healthy	Healthy	0	0.836	0.14	0.024	0.0
+TCR	M64-035	Healthy-StanfordBloodCenter_included-in-resequencing	control	Healthy	Healthy	0	0.95	0.024	0.022	0.004
+TCR	M64-040	Healthy-StanfordBloodCenter	control	Healthy	Healthy	0	0.874	0.04	0.062	0.024
+TCR	M64-041	Healthy-StanfordBloodCenter	control	Healthy	Healthy	0	0.684	0.062	0.224	0.03
+TCR	M64-043	Healthy-StanfordBloodCenter_included-in-resequencing	control	Healthy	Healthy	0	0.918	0.048	0.014	0.02
+TCR	M64-044	Healthy-StanfordBloodCenter_included-in-resequencing	control	Healthy	Healthy	0	0.93	0.02	0.05	0.0
+TCR	M64-047	Healthy-StanfordBloodCenter	control	Healthy	Healthy	0	0.962	0.006	0.022	0.01
+TCR	M64-053	Healthy-StanfordBloodCenter	control	Healthy	Healthy	0	0.98	0.014	0.004	0.002
+TCR	M64-054	Healthy-StanfordBloodCenter_included-in-resequencing	control	Healthy	Healthy	0	0.914	0.012	0.062	0.012
+TCR	M64-057	Healthy-StanfordBloodCenter_included-in-resequencing	control	Healthy	Healthy	0	0.802	0.004	0.19	0.004
+TCR	M64-058	Healthy-StanfordBloodCenter	control	Healthy	Healthy	0	0.908	0.018	0.074	0.0
+TCR	M64-062	Healthy-StanfordBloodCenter	control	Healthy	Healthy	0	0.988	0.006	0.006	0.0
+TCR	M64-065	Healthy-StanfordBloodCenter_included-in-resequencing	control	Healthy	Healthy	0	0.956	0.018	0.026	0.0
+TCR	M64-068	Healthy-StanfordBloodCenter_included-in-resequencing	control	Healthy	Healthy	0	0.802	0.014	0.176	0.008
+TCR	M64-077	Healthy-StanfordBloodCenter	control	Healthy	Healthy	0	0.508	0.082	0.378	0.032
+TCR	M64-078	Healthy-StanfordBloodCenter	control	Healthy	Healthy	0	0.7	0.062	0.138	0.1
+TCR	M64-081	Healthy-StanfordBloodCenter_included-in-resequencing	control	Healthy	Healthy	0	0.922	0.012	0.052	0.014
+TCR	M64-084	Healthy-StanfordBloodCenter_included-in-resequencing	control	Healthy	Healthy	0	0.986	0.01	0.004	0.0
+TCR	M64-085	Healthy-StanfordBloodCenter	control	Healthy	Healthy	0	0.804	0.128	0.052	0.016
+TCR	M64-086	Healthy-StanfordBloodCenter	control	Healthy	Healthy	0	0.688	0.294	0.008	0.01
+TCR	M64-089	Healthy-StanfordBloodCenter	control	Healthy	Healthy	0	0.808	0.168	0.012	0.012
+TCR	M64-090	Healthy-StanfordBloodCenter	control	Healthy	Healthy	0	0.806	0.164	0.01	0.02
+TCR	M64-101	Healthy-StanfordBloodCenter	control	Healthy	Healthy	0	0.94	0.044	0.012	0.004
+TCR	M64-103	Healthy-StanfordBloodCenter	control	Healthy	Healthy	0	0.936	0.044	0.016	0.004
+TCR	M64-107	Healthy-StanfordBloodCenter	control	Healthy	Healthy	0	0.898	0.062	0.012	0.028
+TCR	M64-109	Healthy-StanfordBloodCenter	control	Healthy	Healthy	0	0.818	0.09	0.086	0.006
+TCR	M64-111	Healthy-StanfordBloodCenter	control	Healthy	Healthy	0	0.868	0.028	0.042	0.062
+TCR	M64-112	Healthy-StanfordBloodCenter	control	Healthy	Healthy	0	0.9	0.026	0.06	0.014
+TCR	M64-114	Healthy-StanfordBloodCenter	control	Healthy	Healthy	0	0.966	0.03	0.004	0.0
+TCR	M124-S002	HIV	control	Healthy	HIV	0	0.048	0.926	0.006	0.02
+TCR	M124-S005	HIV	control	Healthy	HIV	0	0.014	0.966	0.004	0.016
+TCR	M124-S006	HIV	control	Healthy	HIV	0	0.036	0.954	0.002	0.008
+TCR	M124-S009	HIV	control	Healthy	HIV	0	0.042	0.92	0.012	0.026
+TCR	M124-S013	HIV	control	Healthy	HIV	0	0.096	0.878	0.006	0.02
+TCR	M124-S018	HIV	control	Healthy	HIV	0	0.092	0.86	0.036	0.012
+TCR	M124-S027	HIV	control	Healthy	HIV	0	0.102	0.862	0.012	0.024
+TCR	M124-S030	HIV	control	Healthy	HIV	0	0.038	0.94	0.004	0.018
+TCR	M124-S031	HIV	control	Healthy	HIV	0	0.038	0.95	0.0	0.012
+TCR	M124-S032	HIV	control	Healthy	HIV	0	0.106	0.886	0.006	0.002
+TCR	M124-S033	HIV	control	Healthy	HIV	0	0.132	0.758	0.04	0.07
+TCR	M454-S028	New Lupus RNA	control	Healthy	Lupus	0	0.612	0.236	0.09	0.062
+TCR	M456-S005	New Lupus Paxgene	control	Healthy	Lupus	0	0.718	0.07	0.196	0.016
+TCR	M456-S007	New Lupus Paxgene	control	Healthy	Lupus	0	0.67	0.116	0.208	0.006
+TCR	M464-S002	healthy_children	control	Healthy	Healthy	0	0.924	0.026	0.012	0.038
+TCR	M464-S006	healthy_children	control	Healthy	Healthy	0	0.938	0.02	0.002	0.04
+TCR	M464-S007	healthy_children	control	Healthy	Healthy	0	0.78	0.024	0.006	0.19
+TCR	M464-S010	healthy_children	control	Healthy	Healthy	0	0.908	0.01	0.002	0.08
+TCR	M464-S014	healthy_children	control	Healthy	Healthy	0	0.954	0.008	0.004	0.034
+TCR	M464-S018	healthy_children	control	Healthy	Healthy	0	0.956	0.01	0.006	0.028
+TCR	M464-S027	healthy_children	control	Healthy	Healthy	0	0.922	0.0	0.004	0.074
+TCR	M464-S033	healthy_children	control	Healthy	Healthy	0	0.76	0.034	0.09	0.116
+TCR	M464-S034	healthy_children	control	Healthy	Healthy	0	0.86	0.002	0.02	0.118
+TCR	M464-S040	healthy_children	control	Healthy	Healthy	0	0.95	0.002	0.008	0.04
+TCR	M464-S041	healthy_children	control	Healthy	Healthy	0	0.64	0.052	0.06	0.248
+TCR	M464-S042	healthy_children	control	Healthy	Healthy	0	0.95	0.004	0.004	0.042
+TCR	M491-S062	Diabetes biobank	control	Healthy	T1D	0	0.202	0.49	0.026	0.282
+TCR	M111-S037	HIV	patient	HIV	HIV	0	0.238	0.718	0.006	0.038
+TCR	M111-S016	HIV	patient	HIV	HIV	0	0.346	0.55	0.044	0.06
+TCR	M111-S043	HIV	patient	HIV	HIV	0	0.292	0.638	0.048	0.022
+TCR	M111-S035	HIV	patient	HIV	HIV	0	0.14	0.796	0.024	0.04
+TCR	M111-S025	HIV	patient	HIV	HIV	0	0.116	0.876	0.002	0.006
+TCR	M111-S011	HIV	patient	HIV	HIV	0	0.122	0.862	0.01	0.006
+TCR	M111-S036	HIV	patient	HIV	HIV	0	0.058	0.93	0.006	0.006
+TCR	M111-S009	HIV	patient	HIV	HIV	0	0.376	0.5	0.074	0.05
+TCR	M111-S030	HIV	patient	HIV	HIV	0	0.266	0.72	0.002	0.012
+TCR	M111-S031	HIV	patient	HIV	HIV	0	0.116	0.854	0.012	0.018
+TCR	M111-S020	HIV	patient	HIV	HIV	0	0.216	0.62	0.03	0.134
+TCR	M111-S003	HIV	patient	HIV	HIV	0	0.16	0.828	0.002	0.01
+TCR	M111-S023	HIV	patient	HIV	HIV	0	0.054	0.924	0.012	0.01
+TCR	M111-S007	HIV	patient	HIV	HIV	0	0.236	0.65	0.056	0.058
+TCR	M111-S021	HIV	patient	HIV	HIV	0	0.036	0.952	0.002	0.01
+TCR	M111-S054	HIV	patient	HIV	HIV	0	0.166	0.73	0.034	0.07
+TCR	M111-S048	HIV	patient	HIV	HIV	0	0.366	0.594	0.016	0.024
+TCR	M111-S028	HIV	patient	HIV	HIV	0	0.242	0.694	0.018	0.046
+TCR	M124-S044	HIV	patient	HIV	HIV	0	0.174	0.73	0.042	0.054
+TCR	M124-S048	HIV	patient	HIV	HIV	0	0.038	0.946	0.014	0.002
+TCR	M124-S054	HIV	patient	HIV	HIV	0	0.168	0.776	0.044	0.012
+TCR	M124-S058	HIV	patient	HIV	HIV	0	0.326	0.468	0.082	0.124
+TCR	M124-S060	HIV	patient	HIV	HIV	0	0.068	0.84	0.012	0.08
+TCR	M124-S065	HIV	patient	HIV	HIV	0	0.014	0.978	0.002	0.006
+TCR	M124-S066	HIV	patient	HIV	HIV	0	0.02	0.97	0.004	0.006
+TCR	M124-S067	HIV	patient	HIV	HIV	0	0.074	0.862	0.03	0.034
+TCR	M124-S068	HIV	patient	HIV	HIV	0	0.036	0.922	0.014	0.028
+TCR	M124-S072	HIV	patient	HIV	HIV	0	0.128	0.742	0.028	0.102
+TCR	M124-S073	HIV	patient	HIV	HIV	0	0.044	0.914	0.006	0.036
+TCR	M124-S080	HIV	patient	HIV	HIV	0	0.118	0.772	0.03	0.08
+TCR	M124-S083	HIV	patient	HIV	HIV	0	0.14	0.824	0.01	0.026
+TCR	M124-S055	HIV	patient	HIV	HIV	0	0.082	0.854	0.026	0.038
+TCR	M124-S086	HIV	patient	HIV	HIV	0	0.136	0.736	0.024	0.104
+TCR	M454-S015	New Lupus RNA	patient	Lupus	Lupus	0	0.588	0.17	0.158	0.084
+TCR	M454-S018	New Lupus RNA	patient	Lupus	Lupus	0	0.522	0.13	0.234	0.114
+TCR	M454-S049	New Lupus RNA	patient	Lupus	Lupus	0	0.648	0.158	0.12	0.074
+TCR	M454-S050	New Lupus RNA	patient	Lupus	Lupus	0	0.342	0.316	0.248	0.094
+TCR	M456-S008	New Lupus Paxgene	patient	Lupus	Lupus	0	0.774	0.042	0.174	0.01
+TCR	M491-S016	Diabetes biobank	patient	T1D	T1D	0	0.198	0.556	0.044	0.202
+TCR	M491-S017	Diabetes biobank	patient	T1D	T1D	0	0.254	0.332	0.05	0.364
+TCR	M491-S037	Diabetes biobank	patient	T1D	T1D	0	0.166	0.708	0.032	0.094
+TCR	M491-S048	Diabetes biobank	patient	T1D	T1D	0	0.208	0.616	0.102	0.074
+TCR	M491-S049	Diabetes biobank	patient	T1D	T1D	0	0.294	0.398	0.064	0.244
+TCR	M491-S127	Diabetes biobank	patient	T1D	T1D	0	0.408	0.07	0.06	0.462
+TCR	M491-S057	Diabetes biobank	patient	T1D	T1D	0	0.236	0.512	0.096	0.156
+TCR	M491-S064	Diabetes biobank	patient	T1D	T1D	0	0.144	0.636	0.024	0.196
+TCR	M491-S065	Diabetes biobank	patient	T1D	T1D	0	0.196	0.59	0.028	0.186
+TCR	M491-S067	Diabetes biobank	patient	T1D	T1D	0	0.37	0.226	0.124	0.28
+TCR	M491-S068	Diabetes biobank	patient	T1D	T1D	0	0.16	0.574	0.046	0.22
+TCR	M491-S070	Diabetes biobank	patient	T1D	T1D	0	0.202	0.58	0.026	0.192
+TCR	M491-S071	Diabetes biobank	patient	T1D	T1D	0	0.25	0.332	0.032	0.386
+TCR	M491-S077	Diabetes biobank	patient	T1D	T1D	0	0.602	0.098	0.032	0.268
+TCR	M491-S083	Diabetes biobank	patient	T1D	T1D	0	0.384	0.082	0.04	0.494
+TCR	M491-S086	Diabetes biobank	patient	T1D	T1D	0	0.3	0.174	0.016	0.51
+TCR	M491-S087	Diabetes biobank	patient	T1D	T1D	0	0.272	0.062	0.012	0.654
+TCR	M491-S098	Diabetes biobank	patient	T1D	T1D	0	0.434	0.09	0.022	0.454
+TCR	M491-S102	Diabetes biobank	patient	T1D	T1D	0	0.444	0.088	0.016	0.452
+TCR	M491-S106	Diabetes biobank	patient	T1D	T1D	0	0.492	0.084	0.026	0.398
+TCR	M491-S107	Diabetes biobank	patient	T1D	T1D	0	0.326	0.106	0.072	0.496
+TCR	M491-S109	Diabetes biobank	patient	T1D	T1D	0	0.474	0.074	0.016	0.436
+TCR	M491-S111	Diabetes biobank	patient	T1D	T1D	0	0.39	0.172	0.04	0.398
+TCR	M491-S117	Diabetes biobank	patient	T1D	T1D	0	0.682	0.104	0.046	0.168
+TCR	M491-S124	Diabetes biobank	patient	T1D	T1D	0	0.432	0.082	0.056	0.43
+TCR	M491-S126	Diabetes biobank	patient	T1D	T1D	0	0.286	0.072	0.05	0.592
+TCR	M491-S136	Diabetes biobank	patient	T1D	T1D	0	0.32	0.242	0.034	0.404
+TCR	M491-S146	Diabetes biobank	patient	T1D	T1D	0	0.474	0.186	0.134	0.206
+TCR	M491-S148	Diabetes biobank	patient	T1D	T1D	0	0.128	0.76	0.036	0.076
+TCR	M491-S149	Diabetes biobank	patient	T1D	T1D	0	0.206	0.64	0.032	0.122
+TCR	M491-S153	Diabetes biobank	patient	T1D	T1D	0	0.228	0.158	0.214	0.4
+TCR	M491-S160	Diabetes biobank	patient	T1D	T1D	0	0.374	0.186	0.122	0.318
+TCR	M124-S014	HIV	control	Healthy	HIV	1	0.094	0.842	0.02	0.044
+TCR	M124-S012	HIV	control	Healthy	HIV	1	0.2	0.752	0.018	0.03
+TCR	M124-S035	HIV	control	Healthy	HIV	1	0.086	0.796	0.018	0.1
+TCR	M124-S039	HIV	control	Healthy	HIV	1	0.026	0.956	0.01	0.008
+TCR	M64-009	Healthy-StanfordBloodCenter	control	Healthy	Healthy	1	0.864	0.036	0.072	0.028
+TCR	M64-012	Healthy-StanfordBloodCenter_included-in-resequencing	control	Healthy	Healthy	1	0.864	0.036	0.1	0.0
+TCR	M64-016	Healthy-StanfordBloodCenter	control	Healthy	Healthy	1	0.718	0.066	0.216	0.0
+TCR	M64-018	Healthy-StanfordBloodCenter	control	Healthy	Healthy	1	0.678	0.128	0.192	0.002
+TCR	M64-027	Healthy-StanfordBloodCenter	control	Healthy	Healthy	1	0.87	0.042	0.088	0.0
+TCR	M64-028	Healthy-StanfordBloodCenter	control	Healthy	Healthy	1	0.648	0.24	0.092	0.02
+TCR	M64-031	Healthy-StanfordBloodCenter	control	Healthy	Healthy	1	0.666	0.012	0.322	0.0
+TCR	M64-033	Healthy-StanfordBloodCenter_included-in-resequencing	control	Healthy	Healthy	1	0.872	0.04	0.08	0.008
+TCR	M64-037	Healthy-StanfordBloodCenter_included-in-resequencing	control	Healthy	Healthy	1	0.876	0.03	0.088	0.006
+TCR	M64-038	Healthy-StanfordBloodCenter_included-in-resequencing	control	Healthy	Healthy	1	0.888	0.062	0.046	0.004
+TCR	M64-049	Healthy-StanfordBloodCenter_included-in-resequencing	control	Healthy	Healthy	1	0.898	0.024	0.072	0.006
+TCR	M64-051	Healthy-StanfordBloodCenter_included-in-resequencing	control	Healthy	Healthy	1	0.922	0.006	0.072	0.0
+TCR	M64-052	Healthy-StanfordBloodCenter_included-in-resequencing	control	Healthy	Healthy	1	0.906	0.034	0.04	0.02
+TCR	M64-055	Healthy-StanfordBloodCenter_included-in-resequencing	control	Healthy	Healthy	1	0.942	0.006	0.052	0.0
+TCR	M64-059	Healthy-StanfordBloodCenter	control	Healthy	Healthy	1	0.702	0.146	0.134	0.018
+TCR	M64-061	Healthy-StanfordBloodCenter_included-in-resequencing	control	Healthy	Healthy	1	0.888	0.002	0.11	0.0
+TCR	M64-064	Healthy-StanfordBloodCenter_included-in-resequencing	control	Healthy	Healthy	1	0.848	0.004	0.146	0.002
+TCR	M64-069	Healthy-StanfordBloodCenter_included-in-resequencing	control	Healthy	Healthy	1	0.598	0.012	0.39	0.0
+TCR	M64-073	Healthy-StanfordBloodCenter_included-in-resequencing	control	Healthy	Healthy	1	0.796	0.102	0.072	0.03
+TCR	M64-075	Healthy-StanfordBloodCenter_included-in-resequencing	control	Healthy	Healthy	1	0.698	0.05	0.244	0.008
+TCR	M64-076	Healthy-StanfordBloodCenter	control	Healthy	Healthy	1	0.866	0.034	0.096	0.004
+TCR	M64-080	Healthy-StanfordBloodCenter_included-in-resequencing	control	Healthy	Healthy	1	0.92	0.008	0.072	0.0
+TCR	M64-087	Healthy-StanfordBloodCenter_included-in-resequencing	control	Healthy	Healthy	1	0.898	0.016	0.086	0.0
+TCR	M64-091	Healthy-StanfordBloodCenter_included-in-resequencing	control	Healthy	Healthy	1	0.99	0.0	0.008	0.002
+TCR	M64-092	Healthy-StanfordBloodCenter	control	Healthy	Healthy	1	0.904	0.042	0.046	0.008
+TCR	M64-096	Healthy-StanfordBloodCenter	control	Healthy	Healthy	1	0.858	0.032	0.092	0.018
+TCR	M64-097	Healthy-StanfordBloodCenter_included-in-resequencing	control	Healthy	Healthy	1	0.864	0.002	0.134	0.0
+TCR	M64-098	Healthy-StanfordBloodCenter	control	Healthy	Healthy	1	0.924	0.048	0.026	0.002
+TCR	M64-104	Healthy-StanfordBloodCenter	control	Healthy	Healthy	1	0.95	0.016	0.034	0.0
+TCR	M64-105	Healthy-StanfordBloodCenter	control	Healthy	Healthy	1	0.918	0.038	0.034	0.01
+TCR	M64-106	Healthy-StanfordBloodCenter	control	Healthy	Healthy	1	0.908	0.012	0.074	0.006
+TCR	M64-110	Healthy-StanfordBloodCenter	control	Healthy	Healthy	1	0.902	0.006	0.092	0.0
+TCR	M64-113	Healthy-StanfordBloodCenter	control	Healthy	Healthy	1	0.916	0.06	0.022	0.002
+TCR	M124-S007	HIV	control	Healthy	HIV	1	0.056	0.826	0.004	0.114
+TCR	M124-S008	HIV	control	Healthy	HIV	1	0.03	0.854	0.004	0.112
+TCR	M124-S010	HIV	control	Healthy	HIV	1	0.14	0.578	0.028	0.254
+TCR	M124-S011	HIV	control	Healthy	HIV	1	0.122	0.808	0.066	0.004
+TCR	M124-S015	HIV	control	Healthy	HIV	1	0.064	0.89	0.008	0.038
+TCR	M124-S019	HIV	control	Healthy	HIV	1	0.1	0.79	0.01	0.1
+TCR	M124-S020	HIV	control	Healthy	HIV	1	0.06	0.898	0.008	0.034
+TCR	M124-S021	HIV	control	Healthy	HIV	1	0.128	0.802	0.04	0.03
+TCR	M124-S025	HIV	control	Healthy	HIV	1	0.32	0.368	0.156	0.156
+TCR	M124-S028	HIV	control	Healthy	HIV	1	0.05	0.92	0.008	0.022
+TCR	M124-S029	HIV	control	Healthy	HIV	1	0.034	0.886	0.008	0.072
+TCR	M124-S034	HIV	control	Healthy	HIV	1	0.116	0.842	0.01	0.032
+TCR	M454-S029	New Lupus RNA	control	Healthy	Lupus	1	0.386	0.274	0.224	0.116
+TCR	M464-S005	healthy_children	control	Healthy	Healthy	1	0.918	0.016	0.046	0.02
+TCR	M464-S008	healthy_children	control	Healthy	Healthy	1	0.888	0.036	0.046	0.03
+TCR	M464-S012	healthy_children	control	Healthy	Healthy	1	0.952	0.008	0.028	0.012
+TCR	M464-S019	healthy_children	control	Healthy	Healthy	1	0.844	0.092	0.05	0.014
+TCR	M464-S020	healthy_children	control	Healthy	Healthy	1	0.904	0.022	0.004	0.07
+TCR	M464-S021	healthy_children	control	Healthy	Healthy	1	0.966	0.012	0.022	0.0
+TCR	M464-S022	healthy_children	control	Healthy	Healthy	1	0.954	0.012	0.016	0.018
+TCR	M464-S025	healthy_children	control	Healthy	Healthy	1	0.952	0.006	0.042	0.0
+TCR	M464-S026	healthy_children	control	Healthy	Healthy	1	0.962	0.006	0.032	0.0
+TCR	M464-S029	healthy_children	control	Healthy	Healthy	1	0.974	0.002	0.022	0.002
+TCR	M464-S036	healthy_children	control	Healthy	Healthy	1	0.956	0.008	0.02	0.016
+TCR	M464-S037	healthy_children	control	Healthy	Healthy	1	0.888	0.044	0.05	0.018
+TCR	M464-S039	healthy_children	control	Healthy	Healthy	1	0.94	0.008	0.034	0.018
+TCR	M464-S044	healthy_children	control	Healthy	Healthy	1	0.97	0.01	0.02	0.0
+TCR	M464-S045	healthy_children	control	Healthy	Healthy	1	0.882	0.008	0.108	0.002
+TCR	M491-S035	Diabetes biobank	control	Healthy	T1D	1	0.438	0.294	0.16	0.108
+TCR	M111-S055	HIV	patient	HIV	HIV	1	0.426	0.44	0.116	0.018
+TCR	M124-S070	HIV	patient	HIV	HIV	1	0.034	0.93	0.002	0.034
+TCR	M111-S042	HIV	patient	HIV	HIV	1	0.436	0.3	0.232	0.032
+TCR	M111-S018	HIV	patient	HIV	HIV	1	0.192	0.698	0.064	0.046
+TCR	M111-S034	HIV	patient	HIV	HIV	1	0.24	0.688	0.034	0.038
+TCR	M111-S026	HIV	patient	HIV	HIV	1	0.11	0.824	0.03	0.036
+TCR	M111-S004	HIV	patient	HIV	HIV	1	0.116	0.822	0.024	0.038
+TCR	M111-S001	HIV	patient	HIV	HIV	1	0.21	0.574	0.036	0.18
+TCR	M111-S005	HIV	patient	HIV	HIV	1	0.142	0.788	0.054	0.016
+TCR	M111-S024	HIV	patient	HIV	HIV	1	0.434	0.392	0.128	0.046
+TCR	M111-S045	HIV	patient	HIV	HIV	1	0.318	0.51	0.142	0.03
+TCR	M111-S046	HIV	patient	HIV	HIV	1	0.166	0.798	0.026	0.01
+TCR	M111-S047	HIV	patient	HIV	HIV	1	0.066	0.918	0.012	0.004
+TCR	M111-S017	HIV	patient	HIV	HIV	1	0.316	0.572	0.06	0.052
+TCR	M111-S015	HIV	patient	HIV	HIV	1	0.25	0.714	0.018	0.018
+TCR	M111-S010	HIV	patient	HIV	HIV	1	0.132	0.812	0.018	0.038
+TCR	M111-S002	HIV	patient	HIV	HIV	1	0.11	0.87	0.02	0.0
+TCR	M111-S051	HIV	patient	HIV	HIV	1	0.12	0.79	0.028	0.062
+TCR	M124-S045	HIV	patient	HIV	HIV	1	0.136	0.786	0.04	0.038
+TCR	M124-S047	HIV	patient	HIV	HIV	1	0.11	0.85	0.016	0.024
+TCR	M124-S052	HIV	patient	HIV	HIV	1	0.064	0.91	0.018	0.008
+TCR	M124-S056	HIV	patient	HIV	HIV	1	0.024	0.958	0.008	0.01
+TCR	M124-S061	HIV	patient	HIV	HIV	1	0.124	0.744	0.046	0.086
+TCR	M124-S062	HIV	patient	HIV	HIV	1	0.058	0.918	0.006	0.018
+TCR	M124-S063	HIV	patient	HIV	HIV	1	0.074	0.804	0.008	0.114
+TCR	M124-S069	HIV	patient	HIV	HIV	1	0.128	0.82	0.016	0.036
+TCR	M124-S071	HIV	patient	HIV	HIV	1	0.192	0.718	0.042	0.048
+TCR	M124-S074	HIV	patient	HIV	HIV	1	0.082	0.844	0.014	0.06
+TCR	M124-S075	HIV	patient	HIV	HIV	1	0.148	0.74	0.026	0.086
+TCR	M124-S077	HIV	patient	HIV	HIV	1	0.034	0.85	0.014	0.102
+TCR	M124-S078	HIV	patient	HIV	HIV	1	0.056	0.782	0.012	0.15
+TCR	M124-S064	HIV	patient	HIV	HIV	1	0.176	0.702	0.052	0.07
+TCR	M124-S085	HIV	patient	HIV	HIV	1	0.092	0.75	0.018	0.14
+TCR	M454-S019	New Lupus RNA	patient	Lupus	Lupus	1	0.558	0.08	0.318	0.044
+TCR	M454-S033	New Lupus RNA	patient	Lupus	Lupus	1	0.528	0.196	0.262	0.014
+TCR	M454-S059	New Lupus RNA	patient	Lupus	Lupus	1	0.514	0.09	0.392	0.004
+TCR	M454-S052	New Lupus RNA	patient	Lupus	Lupus	1	0.378	0.348	0.184	0.09
+TCR	M454-S058	New Lupus RNA	patient	Lupus	Lupus	1	0.576	0.134	0.27	0.02
+TCR	M454-S017	New Lupus RNA	patient	Lupus	Lupus	1	0.494	0.038	0.442	0.026
+TCR	M456-S009	New Lupus Paxgene	patient	Lupus	Lupus	1	0.324	0.054	0.62	0.002
+TCR	M491-S009	Diabetes biobank	patient	T1D	T1D	1	0.266	0.546	0.096	0.092
+TCR	M491-S018	Diabetes biobank	patient	T1D	T1D	1	0.288	0.522	0.086	0.104
+TCR	M491-S019	Diabetes biobank	patient	T1D	T1D	1	0.146	0.722	0.034	0.098
+TCR	M491-S020	Diabetes biobank	patient	T1D	T1D	1	0.25	0.452	0.058	0.24
+TCR	M491-S166	Diabetes biobank	patient	T1D	T1D	1	0.428	0.208	0.226	0.138
+TCR	M491-S023	Diabetes biobank	patient	T1D	T1D	1	0.19	0.564	0.064	0.182
+TCR	M491-S026	Diabetes biobank	patient	T1D	T1D	1	0.264	0.488	0.066	0.182
+TCR	M491-S029	Diabetes biobank	patient	T1D	T1D	1	0.176	0.588	0.032	0.204
+TCR	M491-S032	Diabetes biobank	patient	T1D	T1D	1	0.152	0.676	0.036	0.136
+TCR	M491-S036	Diabetes biobank	patient	T1D	T1D	1	0.314	0.368	0.112	0.206
+TCR	M491-S039	Diabetes biobank	patient	T1D	T1D	1	0.148	0.652	0.034	0.166
+TCR	M491-S041	Diabetes biobank	patient	T1D	T1D	1	0.332	0.366	0.086	0.216
+TCR	M491-S045	Diabetes biobank	patient	T1D	T1D	1	0.29	0.55	0.066	0.094
+TCR	M491-S046	Diabetes biobank	patient	T1D	T1D	1	0.204	0.566	0.032	0.198
+TCR	M491-S047	Diabetes biobank	patient	T1D	T1D	1	0.25	0.536	0.046	0.168
+TCR	M491-S054	Diabetes biobank	patient	T1D	T1D	1	0.376	0.342	0.064	0.218
+TCR	M491-S066	Diabetes biobank	patient	T1D	T1D	1	0.192	0.628	0.05	0.13
+TCR	M491-S075	Diabetes biobank	patient	T1D	T1D	1	0.438	0.116	0.056	0.39
+TCR	M491-S080	Diabetes biobank	patient	T1D	T1D	1	0.624	0.096	0.064	0.216
+TCR	M491-S085	Diabetes biobank	patient	T1D	T1D	1	0.396	0.106	0.038	0.46
+TCR	M491-S101	Diabetes biobank	patient	T1D	T1D	1	0.376	0.17	0.046	0.408
+TCR	M491-S089	Diabetes biobank	patient	T1D	T1D	1	0.374	0.086	0.022	0.518
+TCR	M491-S096	Diabetes biobank	patient	T1D	T1D	1	0.308	0.192	0.026	0.474
+TCR	M491-S100	Diabetes biobank	patient	T1D	T1D	1	0.326	0.192	0.04	0.442
+TCR	M491-S121	Diabetes biobank	patient	T1D	T1D	1	0.37	0.3	0.026	0.304
+TCR	M491-S123	Diabetes biobank	patient	T1D	T1D	1	0.544	0.13	0.034	0.292
+TCR	M491-S156	Diabetes biobank	patient	T1D	T1D	1	0.472	0.092	0.232	0.204
+TCR	M491-S129	Diabetes biobank	patient	T1D	T1D	1	0.39	0.104	0.024	0.482
+TCR	M491-S131	Diabetes biobank	patient	T1D	T1D	1	0.23	0.148	0.012	0.61
+TCR	M491-S133	Diabetes biobank	patient	T1D	T1D	1	0.438	0.11	0.056	0.396
+TCR	M491-S141	Diabetes biobank	patient	T1D	T1D	1	0.38	0.176	0.048	0.396
+TCR	M491-S147	Diabetes biobank	patient	T1D	T1D	1	0.158	0.49	0.046	0.306
+TCR	M491-S150	Diabetes biobank	patient	T1D	T1D	1	0.146	0.41	0.026	0.418
+TCR	M491-S167	Diabetes biobank	patient	T1D	T1D	1	0.444	0.164	0.222	0.17
+TCR	M124-S041	HIV	control	Healthy	HIV	2	0.068	0.846	0.05	0.036
+TCR	M124-S037	HIV	control	Healthy	HIV	2	0.288	0.522	0.086	0.104
+TCR	M124-S038	HIV	control	Healthy	HIV	2	0.016	0.958	0.006	0.02
+TCR	M64-004	Healthy-StanfordBloodCenter	control	Healthy	Healthy	2	0.828	0.072	0.03	0.07
+TCR	M64-005	Healthy-StanfordBloodCenter	control	Healthy	Healthy	2	0.86	0.036	0.03	0.074
+TCR	M64-006	Healthy-StanfordBloodCenter	control	Healthy	Healthy	2	0.876	0.086	0.018	0.02
+TCR	M64-008	Healthy-StanfordBloodCenter	control	Healthy	Healthy	2	0.862	0.028	0.108	0.002
+TCR	M64-013	Healthy-StanfordBloodCenter	control	Healthy	Healthy	2	0.57	0.162	0.156	0.112
+TCR	M64-019	Healthy-StanfordBloodCenter	control	Healthy	Healthy	2	0.818	0.074	0.074	0.034
+TCR	M64-021	Healthy-StanfordBloodCenter	control	Healthy	Healthy	2	0.876	0.02	0.076	0.028
+TCR	M64-022	Healthy-StanfordBloodCenter	control	Healthy	Healthy	2	0.664	0.036	0.262	0.038
+TCR	M64-030	Healthy-StanfordBloodCenter	control	Healthy	Healthy	2	0.858	0.088	0.03	0.024
+TCR	M64-034	Healthy-StanfordBloodCenter	control	Healthy	Healthy	2	0.792	0.064	0.086	0.058
+TCR	M64-036	Healthy-StanfordBloodCenter	control	Healthy	Healthy	2	0.898	0.016	0.062	0.024
+TCR	M64-039	Healthy-StanfordBloodCenter	control	Healthy	Healthy	2	0.894	0.052	0.016	0.038
+TCR	M64-042	Healthy-StanfordBloodCenter	control	Healthy	Healthy	2	0.57	0.232	0.118	0.08
+TCR	M64-046	Healthy-StanfordBloodCenter	control	Healthy	Healthy	2	0.832	0.074	0.062	0.032
+TCR	M64-048	Healthy-StanfordBloodCenter_included-in-resequencing	control	Healthy	Healthy	2	0.634	0.058	0.3	0.008
+TCR	M64-050	Healthy-StanfordBloodCenter	control	Healthy	Healthy	2	0.73	0.118	0.128	0.024
+TCR	M64-060	Healthy-StanfordBloodCenter_included-in-resequencing	control	Healthy	Healthy	2	0.896	0.0	0.104	0.0
+TCR	M64-063	Healthy-StanfordBloodCenter_included-in-resequencing	control	Healthy	Healthy	2	0.462	0.324	0.11	0.104
+TCR	M64-067	Healthy-StanfordBloodCenter	control	Healthy	Healthy	2	0.914	0.036	0.046	0.004
+TCR	M64-070	Healthy-StanfordBloodCenter	control	Healthy	Healthy	2	0.648	0.236	0.09	0.026
+TCR	M64-071	Healthy-StanfordBloodCenter	control	Healthy	Healthy	2	0.834	0.068	0.06	0.038
+TCR	M64-072	Healthy-StanfordBloodCenter	control	Healthy	Healthy	2	0.608	0.08	0.268	0.044
+TCR	M64-074	Healthy-StanfordBloodCenter	control	Healthy	Healthy	2	0.732	0.206	0.054	0.008
+TCR	M64-079	Healthy-StanfordBloodCenter	control	Healthy	Healthy	2	0.91	0.026	0.048	0.016
+TCR	M64-082	Healthy-StanfordBloodCenter	control	Healthy	Healthy	2	0.8	0.098	0.052	0.05
+TCR	M64-083	Healthy-StanfordBloodCenter	control	Healthy	Healthy	2	0.888	0.052	0.058	0.002
+TCR	M64-088	Healthy-StanfordBloodCenter	control	Healthy	Healthy	2	0.708	0.172	0.054	0.066
+TCR	M64-093	Healthy-StanfordBloodCenter_included-in-resequencing	control	Healthy	Healthy	2	0.928	0.002	0.07	0.0
+TCR	M64-094	Healthy-StanfordBloodCenter	control	Healthy	Healthy	2	0.338	0.278	0.124	0.26
+TCR	M64-095	Healthy-StanfordBloodCenter	control	Healthy	Healthy	2	0.864	0.062	0.058	0.016
+TCR	M64-099	Healthy-StanfordBloodCenter	control	Healthy	Healthy	2	0.962	0.03	0.008	0.0
+TCR	M64-100	Healthy-StanfordBloodCenter	control	Healthy	Healthy	2	0.942	0.018	0.014	0.026
+TCR	M64-108	Healthy-StanfordBloodCenter	control	Healthy	Healthy	2	0.976	0.006	0.016	0.002
+TCR	M124-S001	HIV	control	Healthy	HIV	2	0.032	0.928	0.0	0.04
+TCR	M124-S003	HIV	control	Healthy	HIV	2	0.028	0.952	0.012	0.008
+TCR	M124-S004	HIV	control	Healthy	HIV	2	0.034	0.934	0.008	0.024
+TCR	M124-S016	HIV	control	Healthy	HIV	2	0.058	0.912	0.02	0.01
+TCR	M124-S017	HIV	control	Healthy	HIV	2	0.05	0.91	0.034	0.006
+TCR	M124-S022	HIV	control	Healthy	HIV	2	0.04	0.92	0.016	0.024
+TCR	M124-S023	HIV	control	Healthy	HIV	2	0.03	0.946	0.012	0.012
+TCR	M124-S024	HIV	control	Healthy	HIV	2	0.062	0.858	0.076	0.004
+TCR	M124-S026	HIV	control	Healthy	HIV	2	0.072	0.87	0.02	0.038
+TCR	M124-S043	HIV	control	Healthy	HIV	2	0.032	0.958	0.006	0.004
+TCR	M454-S030	New Lupus RNA	control	Healthy	Lupus	2	0.574	0.014	0.404	0.008
+TCR	M454-S032	New Lupus RNA	control	Healthy	Lupus	2	0.462	0.138	0.342	0.058
+TCR	M464-S001	healthy_children	control	Healthy	Healthy	2	0.964	0.018	0.016	0.002
+TCR	M464-S004	healthy_children	control	Healthy	Healthy	2	0.934	0.032	0.022	0.012
+TCR	M464-S009	healthy_children	control	Healthy	Healthy	2	0.954	0.014	0.01	0.022
+TCR	M464-S011	healthy_children	control	Healthy	Healthy	2	0.958	0.01	0.02	0.012
+TCR	M464-S013	healthy_children	control	Healthy	Healthy	2	0.822	0.108	0.026	0.044
+TCR	M464-S015	healthy_children	control	Healthy	Healthy	2	0.834	0.024	0.122	0.02
+TCR	M464-S016	healthy_children	control	Healthy	Healthy	2	0.844	0.02	0.122	0.014
+TCR	M464-S017	healthy_children	control	Healthy	Healthy	2	0.83	0.086	0.07	0.014
+TCR	M464-S023	healthy_children	control	Healthy	Healthy	2	0.894	0.036	0.066	0.004
+TCR	M464-S024	healthy_children	control	Healthy	Healthy	2	0.932	0.022	0.038	0.008
+TCR	M464-S028	healthy_children	control	Healthy	Healthy	2	0.958	0.01	0.028	0.004
+TCR	M464-S030	healthy_children	control	Healthy	Healthy	2	0.896	0.064	0.018	0.022
+TCR	M464-S031	healthy_children	control	Healthy	Healthy	2	0.942	0.006	0.042	0.01
+TCR	M464-S032	healthy_children	control	Healthy	Healthy	2	0.866	0.016	0.104	0.014
+TCR	M464-S035	healthy_children	control	Healthy	Healthy	2	0.806	0.046	0.134	0.014
+TCR	M464-S046	healthy_children	control	Healthy	Healthy	2	0.922	0.026	0.048	0.004
+TCR	M491-S088	Diabetes biobank	control	Healthy	T1D	2	0.578	0.188	0.078	0.156
+TCR	M111-S033	HIV	patient	HIV	HIV	2	0.188	0.732	0.074	0.006
+TCR	M111-S038	HIV	patient	HIV	HIV	2	0.114	0.768	0.084	0.034
+TCR	M111-S040	HIV	patient	HIV	HIV	2	0.068	0.872	0.016	0.044
+TCR	M111-S041	HIV	patient	HIV	HIV	2	0.242	0.496	0.08	0.182
+TCR	M111-S039	HIV	patient	HIV	HIV	2	0.062	0.848	0.054	0.036
+TCR	M111-S022	HIV	patient	HIV	HIV	2	0.316	0.56	0.082	0.042
+TCR	M111-S019	HIV	patient	HIV	HIV	2	0.248	0.594	0.08	0.078
+TCR	M111-S013	HIV	patient	HIV	HIV	2	0.226	0.588	0.088	0.098
+TCR	M111-S032	HIV	patient	HIV	HIV	2	0.32	0.564	0.064	0.052
+TCR	M111-S027	HIV	patient	HIV	HIV	2	0.324	0.554	0.102	0.02
+TCR	M111-S008	HIV	patient	HIV	HIV	2	0.282	0.566	0.094	0.058
+TCR	M111-S053	HIV	patient	HIV	HIV	2	0.264	0.552	0.11	0.074
+TCR	M111-S044	HIV	patient	HIV	HIV	2	0.11	0.81	0.06	0.02
+TCR	M111-S006	HIV	patient	HIV	HIV	2	0.328	0.554	0.056	0.062
+TCR	M111-S050	HIV	patient	HIV	HIV	2	0.226	0.672	0.032	0.07
+TCR	M111-S012	HIV	patient	HIV	HIV	2	0.516	0.126	0.26	0.098
+TCR	M111-S052	HIV	patient	HIV	HIV	2	0.158	0.726	0.048	0.068
+TCR	M111-S049	HIV	patient	HIV	HIV	2	0.092	0.812	0.048	0.048
+TCR	M111-S029	HIV	patient	HIV	HIV	2	0.4	0.4	0.178	0.022
+TCR	M124-S046	HIV	patient	HIV	HIV	2	0.09	0.802	0.056	0.052
+TCR	M124-S049	HIV	patient	HIV	HIV	2	0.028	0.918	0.014	0.04
+TCR	M124-S050	HIV	patient	HIV	HIV	2	0.01	0.972	0.002	0.016
+TCR	M124-S051	HIV	patient	HIV	HIV	2	0.03	0.934	0.036	0.0
+TCR	M124-S053	HIV	patient	HIV	HIV	2	0.124	0.792	0.068	0.016
+TCR	M124-S057	HIV	patient	HIV	HIV	2	0.054	0.894	0.022	0.03
+TCR	M124-S059	HIV	patient	HIV	HIV	2	0.05	0.856	0.03	0.064
+TCR	M124-S076	HIV	patient	HIV	HIV	2	0.028	0.95	0.01	0.012
+TCR	M124-S079	HIV	patient	HIV	HIV	2	0.042	0.866	0.026	0.066
+TCR	M124-S081	HIV	patient	HIV	HIV	2	0.04	0.876	0.014	0.07
+TCR	M124-S082	HIV	patient	HIV	HIV	2	0.22	0.532	0.088	0.16
+TCR	M124-S084	HIV	patient	HIV	HIV	2	0.006	0.98	0.0	0.014
+TCR	M124-S087	HIV	patient	HIV	HIV	2	0.036	0.904	0.04	0.02
+TCR	M454-S011	New Lupus RNA	patient	Lupus	Lupus	2	0.392	0.14	0.362	0.106
+TCR	M454-S020	New Lupus RNA	patient	Lupus	Lupus	2	0.34	0.21	0.348	0.102
+TCR	M454-S021	New Lupus RNA	patient	Lupus	Lupus	2	0.32	0.172	0.41	0.098
+TCR	M454-S031	New Lupus RNA	patient	Lupus	Lupus	2	0.55	0.094	0.18	0.176
+TCR	M454-S035	New Lupus RNA	patient	Lupus	Lupus	2	0.508	0.15	0.238	0.104
+TCR	M454-S060	New Lupus RNA	patient	Lupus	Lupus	2	0.73	0.078	0.138	0.054
+TCR	M456-S001	New Lupus Paxgene	patient	Lupus	Lupus	2	0.434	0.008	0.554	0.004
+TCR	M456-S002	New Lupus Paxgene	patient	Lupus	Lupus	2	0.37	0.024	0.606	0.0
+TCR	M456-S006	New Lupus Paxgene	patient	Lupus	Lupus	2	0.354	0.006	0.64	0.0
+TCR	M491-S002	Diabetes biobank	patient	T1D	T1D	2	0.108	0.378	0.034	0.48
+TCR	M491-S006	Diabetes biobank	patient	T1D	T1D	2	0.072	0.748	0.038	0.142
+TCR	M491-S007	Diabetes biobank	patient	T1D	T1D	2	0.096	0.558	0.032	0.314
+TCR	M491-S013	Diabetes biobank	patient	T1D	T1D	2	0.144	0.596	0.058	0.202
+TCR	M491-S015	Diabetes biobank	patient	T1D	T1D	2	0.088	0.46	0.024	0.428
+TCR	M491-S028	Diabetes biobank	patient	T1D	T1D	2	0.136	0.394	0.046	0.424
+TCR	M491-S040	Diabetes biobank	patient	T1D	T1D	2	0.16	0.442	0.07	0.328
+TCR	M491-S043	Diabetes biobank	patient	T1D	T1D	2	0.25	0.368	0.074	0.308
+TCR	M491-S050	Diabetes biobank	patient	T1D	T1D	2	0.256	0.238	0.102	0.404
+TCR	M491-S051	Diabetes biobank	patient	T1D	T1D	2	0.192	0.372	0.096	0.34
+TCR	M491-S052	Diabetes biobank	patient	T1D	T1D	2	0.128	0.48	0.032	0.36
+TCR	M491-S053	Diabetes biobank	patient	T1D	T1D	2	0.092	0.548	0.038	0.322
+TCR	M491-S072	Diabetes biobank	patient	T1D	T1D	2	0.088	0.442	0.028	0.442
+TCR	M491-S074	Diabetes biobank	patient	T1D	T1D	2	0.526	0.162	0.116	0.196
+TCR	M491-S078	Diabetes biobank	patient	T1D	T1D	2	0.612	0.146	0.096	0.146
+TCR	M491-S079	Diabetes biobank	patient	T1D	T1D	2	0.464	0.326	0.072	0.138
+TCR	M491-S090	Diabetes biobank	patient	T1D	T1D	2	0.476	0.288	0.122	0.114
+TCR	M491-S091	Diabetes biobank	patient	T1D	T1D	2	0.414	0.368	0.138	0.08
+TCR	M491-S093	Diabetes biobank	patient	T1D	T1D	2	0.616	0.158	0.096	0.13
+TCR	M491-S097	Diabetes biobank	patient	T1D	T1D	2	0.586	0.148	0.114	0.152
+TCR	M491-S099	Diabetes biobank	patient	T1D	T1D	2	0.558	0.226	0.082	0.134
+TCR	M491-S105	Diabetes biobank	patient	T1D	T1D	2	0.642	0.174	0.112	0.072
+TCR	M491-S112	Diabetes biobank	patient	T1D	T1D	2	0.618	0.184	0.098	0.1
+TCR	M491-S116	Diabetes biobank	patient	T1D	T1D	2	0.738	0.12	0.084	0.058
+TCR	M491-S118	Diabetes biobank	patient	T1D	T1D	2	0.556	0.226	0.092	0.126
+TCR	M491-S120	Diabetes biobank	patient	T1D	T1D	2	0.502	0.188	0.09	0.22
+TCR	M491-S125	Diabetes biobank	patient	T1D	T1D	2	0.662	0.136	0.088	0.114
+TCR	M491-S134	Diabetes biobank	patient	T1D	T1D	2	0.542	0.18	0.12	0.158
+TCR	M491-S138	Diabetes biobank	patient	T1D	T1D	2	0.582	0.214	0.068	0.136
+TCR	M491-S145	Diabetes biobank	patient	T1D	T1D	2	0.15	0.542	0.054	0.254

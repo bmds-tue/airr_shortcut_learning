@@ -10,16 +10,16 @@ each on the standardized V gene count matrix of Figure 2.
 
 Forests: 500 trees, class_weight="balanced", random_state=0.
 
-Inputs: mal_id_variance_analysis_data/{specimen_metadata.tsv,{bcr,tcr}_vgene_counts_scaled.csv},
-baseline_models_data/malid_test_folds.tsv (the test fold of each specimen in
+Inputs: mal_id_variance_analysis_files/{specimen_metadata.tsv,{bcr,tcr}_vgene_counts_scaled.csv},
+baseline_models_files/malid_test_folds.tsv (the test fold of each specimen in
 Mal-ID's in_house_peak_disease_timepoints split).
-Output: baseline_models_data/healthy_control_forest_test_predictions.tsv
+Output: baseline_models_files/healthy_control_forest_test_predictions.tsv
 
 The cached output was written with scikit-learn 1.9.1, which reproduces it exactly. Other
 scikit-learn versions grow different trees from the same seed: with 1.2.2, as pinned in
 environment.yml, single fold AUCs differ by up to 0.05.
 
-Run from notebooks/:  python healthy_control_forests.py
+Run from anywhere:  python notebooks/baseline_models_files/healthy_control_forests.py
 """
 from pathlib import Path
 
@@ -28,8 +28,8 @@ import pandas as pd
 from sklearn.ensemble import RandomForestClassifier
 
 HERE = Path(__file__).resolve().parent
-MATRICES = HERE / "mal_id_variance_analysis_data"
-DATA_DIR = HERE / "baseline_models_data"
+MATRICES = HERE.parent / "mal_id_variance_analysis_files"
+DATA_DIR = HERE  # baseline_models_files/, beside the notebook
 HEALTHY = "Healthy/Background"
 LABELS = ["Healthy", "HIV", "Lupus", "T1D"]
 

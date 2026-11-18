@@ -1,7 +1,7 @@
 """Shared paths and cohort-metadata helpers for the Mal-ID paper figure notebooks.
 
 Each notebook reads its inputs from the directory beside it that carries its own name
-with `_data` appended, and writes its figures to `FIGURE_DIR`, so no notebook carries a
+with `_files` appended, and writes its figures to `FIGURE_DIR`, so no notebook carries a
 path of its own.
 
 The Milighetti COVID-19 helpers below parse collection week and PCR status out of
@@ -40,20 +40,20 @@ def figure_file(name, suffix: str) -> Path:
         raise ValueError(f"figures are written as .pdf or .png, not {suffix!r}") from None
     return target / f"{Path(name).stem}{suffix}"
 
-def notebook_data_dir(notebook: str) -> Path:
-    """The input directory belonging to one notebook: `<notebook>_data` beside it."""
-    return _NOTEBOOK_DIR / f"{notebook}_data"
+def notebook_files_dir(notebook: str) -> Path:
+    """The directory belonging to one notebook: `<notebook>_files` beside it."""
+    return _NOTEBOOK_DIR / f"{notebook}_files"
 
 # One directory per notebook; each notebook reads only from its own.
-MAL_ID_VARIANCE_ANALYSIS_DATA = notebook_data_dir("mal_id_variance_analysis")
-MAL_ID_EVAL_DATA = notebook_data_dir("mal_id_eval")
-COVID19_EVAL_DATA = notebook_data_dir("covid19_eval")
-LUPUS_EVAL_DATA = notebook_data_dir("lupus_eval")
-T1D_EVAL_DATA = notebook_data_dir("t1d_eval")
-BASELINE_MODELS_DATA = notebook_data_dir("baseline_models")
-SHORTCUT_LEARNING_DATA = notebook_data_dir("shortcut_learning")
+MAL_ID_VARIANCE_ANALYSIS_FILES = notebook_files_dir("mal_id_variance_analysis")
+MAL_ID_EVAL_FILES = notebook_files_dir("mal_id_eval")
+COVID19_EVAL_FILES = notebook_files_dir("covid19_eval")
+LUPUS_EVAL_FILES = notebook_files_dir("lupus_eval")
+T1D_EVAL_FILES = notebook_files_dir("t1d_eval")
+BASELINE_MODELS_FILES = notebook_files_dir("baseline_models")
+SHORTCUT_LEARNING_FILES = notebook_files_dir("shortcut_learning")
 
-COHORT_METADATA_PATH = COVID19_EVAL_DATA / "cohort_metadata.tsv"
+COHORT_METADATA_PATH = COVID19_EVAL_FILES / "cohort_metadata.tsv"
 
 
 def rel(path) -> Path:

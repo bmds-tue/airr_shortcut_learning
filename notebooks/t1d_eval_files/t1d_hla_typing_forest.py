@@ -1,7 +1,7 @@
 """HLA typing score of the Rawat et al. test subjects, used by Figure 7 and Supplementary Figure S11.
 
 A random forest on each subject's typed HLA alleles, trained on the training split of
-`t1d_eval_data/train_test_split.tsv` in the setup of the Figure 7 random forest baselines (200
+`t1d_eval_files/train_test_split.tsv` in the setup of the Figure 7 random forest baselines (200
 trees, class_weight="balanced_subsample"). The input is the microarray-imputed genotype in the
 `allele_designation` column (loci A, B, C, DRB1, DQA1, DQB1, DPA1 and DPB1 at two-field
 resolution), one-hot encoded per allele: presence, not dosage, since a locus listing one allele
@@ -9,11 +9,11 @@ does not say whether the subject is homozygous or the second call is missing. Su
 HLA typing get all-zero features. The score is the mean predicted T1D probability of 20 forests
 (seeds 0-19).
 
-The cached `t1d_eval_data/hla_typing_test_scores.tsv` was written with scikit-learn 1.9.1. Other
+The cached `t1d_eval_files/hla_typing_test_scores.tsv` was written with scikit-learn 1.9.1. Other
 scikit-learn versions grow different trees from the same seeds: with 1.2.2, as pinned in
 environment.yml, single scores differ by up to 0.023.
 
-Run from notebooks/:  python t1d_hla_typing_forest.py
+Run from anywhere:  python notebooks/t1d_eval_files/t1d_hla_typing_forest.py
 """
 from pathlib import Path
 
@@ -22,7 +22,7 @@ import pandas as pd
 from sklearn.ensemble import RandomForestClassifier
 from sklearn.preprocessing import MultiLabelBinarizer
 
-DATA_DIR = Path(__file__).resolve().parent / "t1d_eval_data"
+DATA_DIR = Path(__file__).resolve().parent  # t1d_eval_files/, beside the notebook
 LOCI = ["A", "B", "C", "DRB1", "DQA1", "DQB1", "DPA1", "DPB1"]
 N_SEEDS = 20
 

@@ -21,11 +21,11 @@ argument, which must hold
   afnd.tsv              AFND allele frequencies per population (gene, allele, population, n, ...)
   populations.json      each AFND population's region
   region_freqs_map.json each HLA2TCR feature's AFND allele(s)
-and the features of shortcut_learning_data/hiv_hla_shap_importance.tsv.
-Output: shortcut_learning_data/afnd_region_frequencies.tsv, one row per feature, chain and region.
+and the features of shortcut_learning_files/hiv_hla_shap_importance.tsv.
+Output: shortcut_learning_files/afnd_region_frequencies.tsv, one row per feature, chain and region.
 
-Run from notebooks/:
-    python afnd_region_frequencies.py /path/to/ethnicity_inference/afnd
+Run from anywhere:
+    python notebooks/shortcut_learning_files/afnd_region_frequencies.py /path/to/ethnicity_inference/afnd
 """
 import json
 import sys
@@ -35,7 +35,7 @@ import numpy as np
 import pandas as pd
 
 HERE = Path(__file__).resolve().parent
-DATA_DIR = HERE / "shortcut_learning_data"
+DATA_DIR = HERE
 # Europe and Sub-Saharan Africa are the two the figure draws; North Africa is cached beside them, as AFND
 # keeps it separate and it is the other African region with usable coverage.
 REGIONS = ["Europe", "Sub-Saharan Africa", "North Africa"]

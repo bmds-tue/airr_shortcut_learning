@@ -12,8 +12,8 @@
 #     demographics_batch             sex, ancestry, age, batch
 #     disease_demographics_batch     all of the above
 #
-# The script writes one result per model and locus to
-# mal_id_variance_analysis_data/pvca_{bcr,tcr}_<model>.csv, and
+# The script reads its inputs from, and writes one result per model and locus to, its own
+# directory, mal_id_variance_analysis_files/ (pvca_{bcr,tcr}_<model>.csv), and
 # mal_id_variance_analysis.ipynb reads those cached results when drawing the figure, so
 # the figure can be regenerated without R.
 #
@@ -24,7 +24,7 @@
 #
 # Usage (from anywhere; paths are resolved relative to this file):
 #
-#     Rscript notebooks/pvca.R
+#     Rscript notebooks/mal_id_variance_analysis_files/pvca.R
 #
 # The input matrices are the same standardized V gene count matrices the PCA in
 # Figure 2B uses, restricted to the specimens with complete metadata.
@@ -32,11 +32,11 @@
 library(lme4)   # attached, not merely installed: pvca::PVCA calls VarCorr() unqualified
 library(pvca)
 
-# Resolve the data directory relative to this script rather than the working directory,
-# so the script runs the same from the repository root and from notebooks/.
+# The data directory is the one holding this script, resolved from the script's path rather
+# than the working directory, so the script runs the same from anywhere.
 .script_path <- sub("^--file=", "",
                     grep("^--file=", commandArgs(trailingOnly = FALSE), value = TRUE)[1])
-data_dir <- file.path(dirname(normalizePath(.script_path)), "mal_id_variance_analysis_data")
+data_dir <- dirname(normalizePath(.script_path))
 if (!dir.exists(data_dir)) {
   stop("input directory not found: ", data_dir)
 }

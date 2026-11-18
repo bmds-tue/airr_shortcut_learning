@@ -25,7 +25,7 @@ well, with each repertoire's value of those features, batch, disease and ancestr
 forest on the general repertoire properties and predicted HLA together (Supplementary Figure S2).
 
 Inputs: the vAIRRify-processed Mal-ID dataset (tcrio format), given as the first argument.
-Outputs, in shortcut_learning_data/:
+Outputs, in shortcut_learning_files/:
   oof_predictions.tsv          one row per repertoire and feature set; P(class) per disease
   <run>_shap.tsv               one row per repertoire; SHAP value and value of the top features
   <run>_shap_importance.tsv    mean |SHAP| and direction of the top features
@@ -34,8 +34,8 @@ Outputs, in shortcut_learning_data/:
 
 Needs the vairrify package (and tcrio, shap); written with scikit-learn 1.8.0, shap 0.48.0.
 
-Run from notebooks/:
-    python repertoire_property_forests.py /path/to/vairrify/data/processed/zaslavsky
+Run from anywhere:
+    python notebooks/shortcut_learning_files/repertoire_property_forests.py /path/to/vairrify/data/processed/zaslavsky
 """
 import sys
 from dataclasses import replace
@@ -50,7 +50,7 @@ from vairrify.features import FEATURE_BLOCKS, FeatureBlock
 from tcr_io import operations as ops
 
 HERE = Path(__file__).resolve().parent
-OUT_DIR = HERE / "shortcut_learning_data"
+OUT_DIR = HERE
 LOCUS = "TRB"
 CV_COLUMN = "malid_cross_validation_fold_id_when_in_test_set"
 GENERAL = ["V genes", "J genes", "VJ bias", "VDJ stats", "depth"]

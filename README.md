@@ -34,6 +34,7 @@ trained models.
 | Notebook | Dataset | Figures |
 |---|---|---|
 | [`notebooks/mal_id_variance_analysis.ipynb`](notebooks/mal_id_variance_analysis.ipynb) | Mal-ID data, Zaslavsky et al. | 2, S1 |
+| [`notebooks/shortcut_learning.ipynb`](notebooks/shortcut_learning.ipynb) | Mal-ID data, Zaslavsky et al. | 3A, 3B, 3C |
 | [`notebooks/baseline_models.ipynb`](notebooks/baseline_models.ipynb), TODO | Mal-ID data, Zaslavsky et al. | 3, S2, S3, S4 |
 | [`notebooks/mal_id_eval.ipynb`](notebooks/mal_id_eval.ipynb) | Mal-ID data, Zaslavsky et al. | 4, S5 |
 | [`notebooks/covid19_eval.ipynb`](notebooks/covid19_eval.ipynb) | COVID-19, Milighetti et al. | 5, S6, S7, S8, S9 |
@@ -50,6 +51,10 @@ writes to `figures/`.
     repertoire, specimen metadata, and the cached PVCA results.
   - **`mal_id_eval_data/`** — test prediction scores per locus (BCR, TCR, BCR+TCR), and the
     single-submodel metamodel scores behind Models 1-3 in Supplementary Figure S5.
+  - **`shortcut_learning_data/`** — out-of-fold predictions of the random forests on general
+    repertoire properties and predicted HLA behind Figure 3A, the SHAP values of the Influenza
+    forest with each repertoire's value of its top features (Figures 3B, 3C), and a copy of
+    Mal-ID's TCR test prediction scores.
   - **`baseline_models_data/`** — test-set predictions of the healthy-control
     random forests behind Figure 3D, and the Mal-ID test fold of each specimen.
   - **`covid19_eval_data/`** — prediction scores, cohort metadata, TCR signature hits, cached
@@ -64,6 +69,9 @@ writes to `figures/`.
   `mal_id_variance_analysis_data/`.
   - `t1d_hla_typing_forest.py`, the script that computes the HLA typing scores behind
   Figure 7 and Supplementary Figure S11, cached in `t1d_eval_data/`.
+  - `repertoire_property_forests.py`, the script that trains the forests behind Figure 3A-C with
+  the vAIRRify package, on the vAIRRify-processed Mal-ID data; its outputs are cached in
+  `shortcut_learning_data/`.
   - `healthy_control_forests.py`, the script that trains the healthy-control random forests
   behind Figure 3D, whose predictions are cached in `baseline_models_data/`.
 

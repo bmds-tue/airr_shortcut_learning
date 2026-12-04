@@ -19,15 +19,17 @@ Every feature set is scored on the same repertoires: those with every block.
 Forests: vAIRRify's default baseline forest (400 trees, max_features=0.05, max_depth=10,
 class_weight="balanced_subsample", random_state=42).
 
-For the Influenza forest on the general repertoire properties, the out-of-fold SHAP values of
-its most important features are cached as well, with each repertoire's value of those features
-(Figure 3B); Figure 3C fits a forest on the top two of them.
+For the Influenza forest on the general repertoire properties (Figure 3B-C) and the HIV forest on
+the predicted HLA scores, the out-of-fold SHAP values of their most important features are cached as
+well, with each repertoire's value of those features, batch, disease and ancestry. So is every class's
+forest on the general repertoire properties and predicted HLA together (Supplementary Figure S2).
 
 Inputs: the vAIRRify-processed Mal-ID dataset (tcrio format), given as the first argument.
 Outputs, in shortcut_learning_data/:
   oof_predictions.tsv      one row per repertoire and feature set; P(class) per disease
-  influenza_shap.tsv       one row per repertoire; SHAP value and value of the top features
-  influenza_shap_importance.tsv   mean |SHAP| and direction of the top features
+  <run>_shap.tsv             one row per repertoire; SHAP value and value of the top features
+  <run>_shap_importance.tsv  mean |SHAP| and direction of the top features
+  (runs: influenza, hiv_hla, general_hla_<class> for the six classes)
 
 Needs the vairrify package (and tcrio, shap); written with scikit-learn 1.8.0, shap 0.48.0.
 
@@ -60,7 +62,13 @@ FEATURE_SETS = {
     "hla_carriage": [HLA_CARRIAGE],
     "general_hla_carriage": GENERAL + [HLA_CARRIAGE],
 }
-SHAP_FEATURE_SET, SHAP_TARGET, SHAP_TOP = "general", "Influenza", 20
+# SHAP runs: output file stem -> (feature set, target class). The top SHAP_TOP features are cached per run.
+SHAP_RUNS = {"influenza": ("general", "Influenza"), "hiv_hla": ("hla", "HIV")}
+# Supplementary Figure S2: every class on the general repertoire properties and predicted HLA together.
+S2_CLASSES = {"hiv": "HIV", "t1d": "T1D", "lupus": "Lupus", "covid19": "Covid19", "influenza": "Influenza",
+              "healthy": "Healthy/Background"}
+SHAP_RUNS.update({f"general_hla_{slug}": ("general_hla", cls) for slug, cls in S2_CLASSES.items()})
+SHAP_TOP = 20
 
 # The continuous HLA scores, as a block of their own beside vAIRRify's dichotomised one.
 FEATURE_BLOCKS[HLA_SCORES] = FeatureBlock(
@@ -82,6 +90,32 @@ def design(reps, exclude):
                        exclude=exclude)
 
 
+def write_shap(stem, shap_res, shap_rows, block):
+    """One row per repertoire scored (every one: Mal-ID's folds each hold both classes): the SHAP value and
+    the value of each top feature, with the repertoire's batch, disease and ancestry."""
+    feats = shap_res.table["feature"].to_list()
+    assert len(shap_res.values) == len(shap_rows), "a fold lacked a class; SHAP rows do not line up"
+    shap_table = pd.DataFrame({
+        "repertoire_id": shap_rows["repertoire_id"].to_numpy(),
+        "study_name": shap_rows["study_name"].to_numpy(),
+        "disease": shap_rows["disease"].to_numpy(),
+        "ancestry": shap_rows["ancestry"].to_numpy(),
+        "test_fold": shap_rows[CV_COLUMN].astype(int).to_numpy(),
+    })
+    for i, f in enumerate(feats):
+        shap_table[f"shap:{f}"] = shap_res.values[:, i]
+    shap_table["shap:other features"] = shap_res.others
+    for i, f in enumerate(feats):
+        shap_table[f"value:{f}"] = shap_res.data[:, i]
+    shap_table.to_csv(OUT_DIR / f"{stem}_shap.tsv", sep="\t", index=False, float_format="%.6g")
+
+    importance = shap_res.table.to_pandas()
+    importance.insert(1, "block", importance["feature"].map(block))
+    importance.to_csv(OUT_DIR / f"{stem}_shap_importance.tsv", sep="\t", index=False, float_format="%.6g")
+    print(stem, shap_res.target, f"AUC {shap_res.auc:.3f}; other features summed:", shap_res.n_others)
+    print(importance.head(10).to_string())
+
+
 def main(dataset: Path):
     blocks = sorted({b for bs in FEATURE_SETS.values() for b in bs}, key=list(FEATURE_BLOCKS).index)
     reps = vf.load(dataset, locus=LOCUS, features=blocks)
@@ -89,7 +123,7 @@ def main(dataset: Path):
     exclude = list(reps.ids[~reps.present])
     md = reps.metadata.to_pandas()
 
-    tables, shap_res = [], None
+    tables, shap_results = [], {}
     for name, bs in FEATURE_SETS.items():
         d = design(subset(reps, bs), exclude)
         base = d.baseline(cv_column=CV_COLUMN, min_class_size=10)
@@ -108,35 +142,16 @@ def main(dataset: Path):
             if variable == "disease":
                 out[f"p_{cls}"] = fit.scores
         tables.append(out)
-        if name == SHAP_FEATURE_SET:
-            shap_res = d.shap(base, target=SHAP_TARGET, top=SHAP_TOP)
-            shap_rows = rows
+        for stem, (feature_set, target) in SHAP_RUNS.items():
+            if name == feature_set:
+                shap_results[stem] = (d.shap(base, target=target, top=SHAP_TOP), rows)
 
     OUT_DIR.mkdir(exist_ok=True)
     pd.concat(tables).round(4).to_csv(OUT_DIR / "oof_predictions.tsv", sep="\t", index=False)
 
-    # SHAP: one row per repertoire scored (every one, Mal-ID's folds each hold both classes).
-    feats = shap_res.table["feature"].to_list()
-    assert len(shap_res.values) == len(shap_rows), "a fold lacked a class; SHAP rows do not line up"
-    shap_table = pd.DataFrame({
-        "repertoire_id": shap_rows["repertoire_id"].to_numpy(),
-        "study_name": shap_rows["study_name"].to_numpy(),
-        "disease": shap_rows["disease"].to_numpy(),
-        "test_fold": shap_rows[CV_COLUMN].astype(int).to_numpy(),
-    })
-    for i, f in enumerate(feats):
-        shap_table[f"shap:{f}"] = shap_res.values[:, i]
-    shap_table["shap:other features"] = shap_res.others
-    for i, f in enumerate(feats):
-        shap_table[f"value:{f}"] = shap_res.data[:, i]
-    shap_table.to_csv(OUT_DIR / "influenza_shap.tsv", sep="\t", index=False, float_format="%.6g")
-
     block = dict(zip(reps.feature_names, reps.block_of))
-    importance = shap_res.table.to_pandas()
-    importance.insert(1, "block", importance["feature"].map(block))
-    importance.attrs = {}
-    importance.to_csv(OUT_DIR / "influenza_shap_importance.tsv", sep="\t", index=False, float_format="%.6g")
-    print("other features summed:", shap_res.n_others)
+    for stem, (shap_res, shap_rows) in shap_results.items():
+        write_shap(stem, shap_res, shap_rows, block)
 
     print("wrote", *(p.name for p in sorted(OUT_DIR.iterdir())))
 

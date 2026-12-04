@@ -1,0 +1,21 @@
+feature	block	mean_abs_shap	value-SHAP correlation	association
+reads	depth	0.0584496	-0.215097	negative
+A-66:02	HLA scores	0.0154358	0.677057	positive
+clonotypes at 20k reads	depth	0.0146384	0.805308	positive
+TRBV2	V genes	0.0126485	-0.72145	negative
+DQ-03:02+06:04	HLA scores	0.0110108	0.393219	positive
+A-02:22	HLA scores	0.0105364	0.508526	positive
+clonotypes at 48k reads	depth	0.010118	0.772202	positive
+DQ-01:05+03:03	HLA scores	0.00942137	0.702226	positive
+DP-02:01+02:02	HLA scores	0.00923078	0.330667	positive
+DQ-03:03+03:19	HLA scores	0.00844585	0.544304	positive
+n_v_trim_skew	VDJ stats	0.00812138	0.671378	positive
+DQ-01:05+06:03	HLA scores	0.00802834	0.657933	positive
+DP-01:03+106:01	HLA scores	0.00764507	-0.491537	negative
+DQ-05:03+06:03	HLA scores	0.00754892	0.379223	positive
+C-04:03	HLA scores	0.00716832	-0.294079	negative
+B-15:11	HLA scores	0.00709866	0.495	positive
+n_v_trim_mean	VDJ stats	0.00708143	-0.637963	negative
+n_trims_mean	VDJ stats	0.00680514	-0.641769	negative
+DQ-03:01+05:04	HLA scores	0.00647156	0.366853	positive
+DQ-01:05+06:01	HLA scores	0.00585154	0.515203	positive

@@ -55,7 +55,8 @@ writes to `figures/`.
     repertoire properties and predicted HLA behind Figure 3A and Supplementary Figure S2, the SHAP
     values of the Influenza forest, the HIV forest on predicted HLA, and the per-class forests on
     general repertoire properties and predicted HLA together, with each repertoire's value of their
-    top features and ancestry (Figures 3B, 3C, S2, S3, S4), the AFND reference frequencies of the
+    top features and ancestry (Figures 3B, 3C, S2, S3, S4), the TRB rarefaction curves from tcrio
+    behind Supplementary Figure S3B, the AFND reference frequencies of the
     HLA alleles in Figure S4, and a copy of Mal-ID's TCR test prediction scores.
   - **`baseline_models_data/`** — test-set predictions of the healthy-control
     random forests behind Figure 3D, and the Mal-ID test fold of each specimen.

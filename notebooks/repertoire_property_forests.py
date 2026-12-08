@@ -26,10 +26,11 @@ forest on the general repertoire properties and predicted HLA together (Suppleme
 
 Inputs: the vAIRRify-processed Mal-ID dataset (tcrio format), given as the first argument.
 Outputs, in shortcut_learning_data/:
-  oof_predictions.tsv      one row per repertoire and feature set; P(class) per disease
-  <run>_shap.tsv             one row per repertoire; SHAP value and value of the top features
-  <run>_shap_importance.tsv  mean |SHAP| and direction of the top features
+  oof_predictions.tsv          one row per repertoire and feature set; P(class) per disease
+  <run>_shap.tsv               one row per repertoire; SHAP value and value of the top features
+  <run>_shap_importance.tsv    mean |SHAP| and direction of the top features
   (runs: influenza, hiv_hla, general_hla_<class> for the six classes)
+  rarefaction_curves_TRB.tsv.gz  tcrio RarefactionReport curves for the scored TRB repertoires
 
 Needs the vairrify package (and tcrio, shap); written with scikit-learn 1.8.0, shap 0.48.0.
 
@@ -152,6 +153,18 @@ def main(dataset: Path):
     block = dict(zip(reps.feature_names, reps.block_of))
     for stem, (shap_res, shap_rows) in shap_results.items():
         write_shap(stem, shap_res, shap_rows, block)
+
+    keep_ids = set(reps.ids[reps.present].tolist())
+    curves = (
+        reps.ds.get_result(ops.RarefactionReport.rarefaction_curves)
+        .read()
+        .filter(pl.col("repertoire_id").is_in(list(keep_ids)))
+        .sort(["repertoire_id", "subsampling_depth"])
+        .select(["repertoire_id", "subsampling_depth", "expected_richness", "type", "total_abundance"])
+        .to_pandas()
+    )
+    curves.to_csv(OUT_DIR / f"rarefaction_curves_{LOCUS}.tsv.gz", sep="\t", index=False,
+                  float_format="%.6g", compression="gzip")
 
     print("wrote", *(p.name for p in sorted(OUT_DIR.iterdir())))
 

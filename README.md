@@ -29,6 +29,23 @@ Each notebook reads prediction scores, cached data, and metadata from the direct
 that carries its own name with `_files` appended, and needs neither the sequence data nor the
 trained models.
 
+## Recomputing the cached inputs from the Mal-ID sequence data
+
+The inputs of Figure 2 are computed from the public AIRR files of the Mal-ID data (Zaslavsky et al.),
+which this repository does not ship. Download `metadata.tsv` and the directory `airr_format/` (BCR and
+TCR, one file per participant) from Synapse project
+[syn61987835](https://www.synapse.org/Synapse:syn61987835) into `data/mal_id/` (or set the
+environment variable `MALID_DATA_DIR` to where they are). The files hold every sample, sequencing run
+and library of each participant; `notebooks/malid_airr_selection.py` keeps the rows Mal-ID's models
+used: its specimens, the sequencing runs its ETL keeps for the HIV cohort, its BCR isotypes (IgG, IgA,
+IgD, IgM; no gDNA or IgE libraries) and productive rearrangements. Then, from the repository root:
+
+```bash
+# Figure 2: V gene counts per specimen (~47 GB of AIRR files; ~1.5 h with 20 workers), then the PVCA
+python notebooks/mal_id_variance_analysis_files/count_vgenes.py --workers 20
+Rscript notebooks/mal_id_variance_analysis_files/pvca.R
+```
+
 ## Reproducing the paper figures
 
 | Notebook | Dataset | Figures |
@@ -47,8 +64,9 @@ writes to `figures/`.
 ## Repository contents
 
 - **`notebooks/`** — one notebook per dataset, each paired with its own `_files/` directory beside it, which holds its inputs and the scripts that compute them.
-  - **`mal_id_variance_analysis_files/`** — standardized BCR and TCR V gene count matrices per
-    repertoire, specimen metadata, and the cached PVCA results, together with `pvca.R`, the R
+  - **`mal_id_variance_analysis_files/`** — BCR and TCR V gene counts per repertoire (clones per
+    V gene, and standardized), specimen metadata, and the cached PVCA results, together with
+    `count_vgenes.py`, the script that counts the V genes from the AIRR files, and `pvca.R`, the R
     script that computes the principal variance component analysis behind Figure 2A.
   - **`mal_id_eval_files/`** — test prediction scores per locus (BCR, TCR, BCR+TCR), and the
     single-submodel metamodel scores behind Models 1-3 in Supplementary Figure S5.
@@ -76,6 +94,8 @@ writes to `figures/`.
     and Supplementary Figure S11.
   - `paper_figures_common.py`, shared by all notebooks (paths, plot style, cohort-metadata
     parsing).
+  - `malid_airr_selection.py`, Mal-ID's selection of specimens, sequencing runs and isotypes on its
+    public AIRR files, shared by the scripts that compute the inputs from the sequence data.
 
 - **`figures/`** — generated figures for the paper.
 

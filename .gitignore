@@ -7,3 +7,6 @@ __pycache__/
 # Not part of the public paper repository
 paper_images/
 internal_notes.md
+
+# Mal-ID sequence data and intermediate files of the pipelines (see README)
+/data/

@@ -31,7 +31,7 @@ trained models.
 
 ## Recomputing the cached inputs from the Mal-ID sequence data
 
-The inputs of Figure 2 are computed from the public AIRR files of the Mal-ID data (Zaslavsky et al.),
+The inputs of Figures 2 and 3 and of Supplementary Figures S2-S4 are computed from the public AIRR files of the Mal-ID data (Zaslavsky et al.),
 which this repository does not ship. Download `metadata.tsv` and the directory `airr_format/` (BCR and
 TCR, one file per participant) from Synapse project
 [syn61987835](https://www.synapse.org/Synapse:syn61987835) into `data/mal_id/` (or set the
@@ -44,15 +44,28 @@ IgD, IgM; no gDNA or IgE libraries) and productive rearrangements. Then, from th
 # Figure 2: V gene counts per specimen (~47 GB of AIRR files; ~1.5 h with 20 workers), then the PVCA
 python notebooks/mal_id_variance_analysis_files/count_vgenes.py --workers 20
 Rscript notebooks/mal_id_variance_analysis_files/pvca.R
+
+# Figure 3D: random forests on the V gene counts of the healthy controls (scikit-learn 1.9.1 reproduces
+# the cached predictions exactly; other versions grow different trees)
+python notebooks/shortcut_learning_files/healthy_control_forests.py
+
+# Figure 3A-C, S2-S4, in an environment with vAIRRify (https://github.com/vincentvandeuren/vairrify;
+# written with vairrify 0.0.1, tcrio 1.0.0b8, scikit-learn 1.9.1, shap 0.54.1):
+# the TCR repertoires as a tcrio dataset (written to data/vairrify/), the forests, and the AFND frequencies
+python notebooks/shortcut_learning_files/build_vairrify_dataset.py --workers 8
+python notebooks/shortcut_learning_files/repertoire_property_forests.py
+python notebooks/shortcut_learning_files/afnd_region_frequencies.py
 ```
+
+`build_vairrify_dataset.py` only selects the rows; tcrio reads them with its reader for this export,
+filters the sequences and merges the reads into clonotypes.
 
 ## Reproducing the paper figures
 
 | Notebook | Dataset | Figures |
 |---|---|---|
 | [`notebooks/mal_id_variance_analysis.ipynb`](notebooks/mal_id_variance_analysis.ipynb) | Mal-ID data, Zaslavsky et al. | 2, S1 |
-| [`notebooks/shortcut_learning.ipynb`](notebooks/shortcut_learning.ipynb) | Mal-ID data, Zaslavsky et al. | 3A, 3B, 3C, S2, S3, S4 |
-| [`notebooks/baseline_models.ipynb`](notebooks/baseline_models.ipynb) | Mal-ID data, Zaslavsky et al. | 3D |
+| [`notebooks/shortcut_learning.ipynb`](notebooks/shortcut_learning.ipynb) | Mal-ID data, Zaslavsky et al. | 3, S2, S3, S4 |
 | [`notebooks/mal_id_eval.ipynb`](notebooks/mal_id_eval.ipynb) | Mal-ID data, Zaslavsky et al. | 4, S5 |
 | [`notebooks/covid19_eval.ipynb`](notebooks/covid19_eval.ipynb) | COVID-19, Milighetti et al. | 5, S6, S7, S8, S9 |
 | [`notebooks/lupus_eval.ipynb`](notebooks/lupus_eval.ipynb) | Lupus, Bashford-Rogers et al. | 6 |
@@ -70,21 +83,14 @@ writes to `figures/`.
     script that computes the principal variance component analysis behind Figure 2A.
   - **`mal_id_eval_files/`** — test prediction scores per locus (BCR, TCR, BCR+TCR), and the
     single-submodel metamodel scores behind Models 1-3 in Supplementary Figure S5.
-  - **`shortcut_learning_files/`** — out-of-fold predictions of the random forests on general
-    repertoire properties and predicted HLA behind Figure 3A and Supplementary Figure S2, the SHAP
-    values of the Influenza forest, the HIV forest on predicted HLA, and the per-class forests on
-    general repertoire properties and predicted HLA together, with each repertoire's value of their
-    top features and ancestry (Figures 3B, 3C, S2, S3, S4), the TRB rarefaction curves from tcrio
-    behind Supplementary Figure S3B, the AFND reference frequencies of the
-    HLA alleles in Figure S4, and a copy of Mal-ID's TCR test prediction scores, together with
-    `repertoire_property_forests.py`, the script that trains the forests behind Figures 3A-C and
-    Supplementary Figures S2-S4 with the vAIRRify package, on the vAIRRify-processed Mal-ID data,
-    and `afnd_region_frequencies.py`, the script that reads the Allele Frequency Net Database (AFND)
-    reference of the `ethnicity_inference` project and writes the European and Sub-Saharan African
-    frequencies of Figure S4's HLA alleles.
-  - **`baseline_models_files/`** — test-set predictions of the healthy-control
-    random forests behind Figure 3D, and the Mal-ID test fold of each specimen, together with
-    `healthy_control_forests.py`, the script that trains those forests.
+  - **`shortcut_learning_files/`** — out-of-fold predictions of the random forests on general TCR
+    repertoire properties and predicted HLA carriage behind Figure 3A, their SHAP values with each
+    repertoire's value of the top features (Figures 3B-C, S2, S3, S4), the sequencing run of each TCR
+    library (Figure S3), the AFND reference frequencies of the HLA alleles in Figure S4, Mal-ID's TCR
+    prediction scores and single-submodel metamodel scores (copies), and the test-set predictions of the
+    healthy-control random forests behind Figure 3D with the test fold of each specimen in Mal-ID's models. Beside
+    them, the scripts that compute them: `build_vairrify_dataset.py`, `repertoire_property_forests.py`,
+    `afnd_region_frequencies.py` and `healthy_control_forests.py`.
   - **`covid19_eval_files/`** — prediction scores, cohort metadata, TCR signature hits, cached
     V gene PCA, and the Mal-ID cohort test scores behind Figure 5A.
   - **`lupus_eval_files/`** — prediction scores.

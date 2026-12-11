@@ -50,7 +50,6 @@ MAL_ID_EVAL_FILES = notebook_files_dir("mal_id_eval")
 COVID19_EVAL_FILES = notebook_files_dir("covid19_eval")
 LUPUS_EVAL_FILES = notebook_files_dir("lupus_eval")
 T1D_EVAL_FILES = notebook_files_dir("t1d_eval")
-BASELINE_MODELS_FILES = notebook_files_dir("baseline_models")
 SHORTCUT_LEARNING_FILES = notebook_files_dir("shortcut_learning")
 
 COHORT_METADATA_PATH = COVID19_EVAL_FILES / "cohort_metadata.tsv"

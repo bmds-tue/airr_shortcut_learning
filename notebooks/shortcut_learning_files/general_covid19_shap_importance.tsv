@@ -1,21 +1,21 @@
 feature	block	mean_abs_shap	value-SHAP correlation	association
-clonotypes at 500k reads	depth	0.0352573	-0.694532	negative
-clonotypes at 200k reads	depth	0.0303096	-0.828163	negative
-clonotypes at 48k reads	depth	0.0172449	-0.865944	negative
-TRBV12-4	V genes	0.0159697	0.699593	positive
-clonotypes at 20k reads	depth	0.0141631	-0.852276	negative
-TRBV12-3	V genes	0.0136245	0.883327	positive
-bias_TRBV6-4+TRBJ2-5	VJ bias	0.0120107	0.804413	positive
-TRBV29-1	V genes	0.0104604	-0.788939	negative
-reads	depth	0.0100984	-0.492813	negative
-TRBV27	V genes	0.00973921	0.702722	positive
-bias_TRBV6-4+TRBJ1-1	VJ bias	0.00948671	0.812498	positive
-TRBV9	V genes	0.00891231	0.729547	positive
-TRBV7-8	V genes	0.0073814	-0.842227	negative
-TRBJ1-3	J genes	0.00637876	0.889608	positive
-bias_TRBV6-4+TRBJ1-2	VJ bias	0.00593315	0.572402	positive
-bias_TRBV7-7+TRBJ1-2	VJ bias	0.00517106	0.823122	positive
-TRBV11-1	V genes	0.00479863	0.840491	positive
-cdr3_end_mean	VDJ stats	0.00466664	0.776156	positive
-bias_TRBV6-4+TRBJ2-7	VJ bias	0.00414564	0.817782	positive
-TRBJ2-2	J genes	0.00399697	0.659227	positive
+clonotypes at 500k reads	depth	0.036676	-0.676138	negative
+clonotypes at 200k reads	depth	0.030053	-0.827951	negative
+clonotypes at 48k reads	depth	0.0207106	-0.861595	negative
+TRBV12-4	V genes	0.014785	0.664299	positive
+clonotypes at 20k reads	depth	0.0147467	-0.851657	negative
+TRBV12-3	V genes	0.0126206	0.852735	positive
+reads	depth	0.0117966	-0.503489	negative
+bias_TRBV6-4+TRBJ2-5	VJ bias	0.0106456	0.788901	positive
+TRBV29-1	V genes	0.00959556	-0.861003	negative
+TRBV27	V genes	0.00859591	0.719319	positive
+TRBV9	V genes	0.00849348	0.76108	positive
+bias_TRBV6-4+TRBJ1-1	VJ bias	0.0082638	0.810581	positive
+TRBV7-8	V genes	0.0073523	-0.827027	negative
+TRBJ1-3	J genes	0.00720055	0.811844	positive
+bias_TRBV7-7+TRBJ1-2	VJ bias	0.00676811	0.86872	positive
+bias_TRBV6-4+TRBJ1-2	VJ bias	0.00624036	0.551251	positive
+TRBV6-9	V genes	0.0057428	-0.460629	negative
+TRBV11-1	V genes	0.00487757	0.830601	positive
+TRBV5-1	V genes	0.00406339	0.606798	positive
+cdr3_end_mean	VDJ stats	0.00380743	0.813955	positive

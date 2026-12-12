@@ -1,21 +1,21 @@
 feature	block	mean_abs_shap	value-SHAP correlation	association
-TRBV10-2	V genes	0.0366561	0.895593	positive
-TRBV25-1	V genes	0.0323871	0.78707	positive
-TRBV24-1	V genes	0.028093	0.840047	positive
-clonotypes at 20k reads	depth	0.0267278	-0.761986	negative
-TRBV5-1	V genes	0.0213562	-0.849658	negative
-TRBV7-4	V genes	0.0164745	0.733862	positive
-clonotypes at 48k reads	depth	0.0135173	-0.715937	negative
-TRBV6-6	V genes	0.0102059	0.852037	positive
-n_p_mean	VDJ stats	0.00828526	-0.791281	negative
-TRBV30	V genes	0.00823065	-0.765717	negative
-TRBV16	V genes	0.0081001	-0.718215	negative
-TRBV6-1	V genes	0.00805334	0.875885	positive
-TRBJ1-2	J genes	0.00778671	0.80988	positive
-TRBV7-2	V genes	0.00750047	-0.781061	negative
-n_j_p_mean	VDJ stats	0.00712904	-0.850523	negative
-TRBV15	V genes	0.00668767	-0.716708	negative
-cdr3_end_mean	VDJ stats	0.00648766	-0.785343	negative
-TRBV4-2	V genes	0.00634429	-0.795685	negative
-n_v_trim_mean	VDJ stats	0.00559437	0.901994	positive
-n_p_std	VDJ stats	0.00558284	-0.820335	negative
+TRBV25-1	V genes	0.0298359	0.797709	positive
+TRBV10-2	V genes	0.0284471	0.898338	positive
+clonotypes at 20k reads	depth	0.0279123	-0.762244	negative
+TRBV5-1	V genes	0.0263631	-0.846344	negative
+TRBV24-1	V genes	0.0228291	0.86219	positive
+TRBV7-4	V genes	0.0181452	0.747489	positive
+clonotypes at 48k reads	depth	0.014887	-0.728624	negative
+TRBV30	V genes	0.010001	-0.763892	negative
+TRBV6-6	V genes	0.00980248	0.861387	positive
+TRBJ1-2	J genes	0.00888233	0.837149	positive
+TRBV7-2	V genes	0.00887597	-0.794377	negative
+n_j_p_mean	VDJ stats	0.00886952	-0.846407	negative
+n_p_mean	VDJ stats	0.00850886	-0.797961	negative
+n_p_std	VDJ stats	0.00734263	-0.801467	negative
+TRBV16	V genes	0.00689091	-0.77341	negative
+TRBV6-1	V genes	0.00680033	0.884297	positive
+cdr3_end_mean	VDJ stats	0.00663143	-0.823	negative
+TRBV4-2	V genes	0.00587516	-0.717465	negative
+TRBV15	V genes	0.00579631	-0.689858	negative
+TRBV5-8	V genes	0.0055781	0.733512	positive

@@ -1,21 +1,21 @@
 feature	block	mean_abs_shap	value-SHAP correlation	association
-TRBV12-3	V genes	0.0322226	-0.879175	negative
-reads	depth	0.0295143	0.629501	positive
-TRBV14	V genes	0.0259803	0.868461	positive
-TRBJ2-6	J genes	0.0231157	0.879119	positive
-TRBV29-1	V genes	0.0189301	0.874074	positive
-TRBJ1-4	J genes	0.0117123	-0.853319	negative
-TRBV28	V genes	0.00864655	0.840482	positive
-TRBJ2-2	J genes	0.00735711	0.736672	positive
-clonotypes at 500k reads	depth	0.00725135	0.869855	positive
-TRBV24-1	V genes	0.00716737	-0.73081	negative
-bias_TRBV6-4+TRBJ2-5	VJ bias	0.00710385	-0.858608	negative
-bias_TRBV5-4+TRBJ1-2	VJ bias	0.00701961	-0.691666	negative
-TRBV18	V genes	0.00663586	-0.750271	negative
-n_v_trim_skew	VDJ stats	0.006157	-0.768687	negative
-TRBV2	V genes	0.00601773	0.872074	positive
-TRBV5-1	V genes	0.00562277	0.695678	positive
-bias_TRBV5-4+TRBJ1-1	VJ bias	0.00535853	-0.601579	negative
-bias_TRBV6-4+TRBJ2-4	VJ bias	0.00510602	-0.561252	negative
-bias_TRBV29-1+TRBJ1-5	VJ bias	0.00481626	0.739562	positive
-TRBV27	V genes	0.00474494	-0.800041	negative
+reads	depth	0.0346238	0.633763	positive
+TRBV12-3	V genes	0.0314273	-0.876817	negative
+TRBV14	V genes	0.0249933	0.876748	positive
+TRBJ2-6	J genes	0.0171068	0.875605	positive
+TRBV29-1	V genes	0.0150356	0.881261	positive
+TRBJ1-4	J genes	0.00946803	-0.864136	negative
+bias_TRBV6-4+TRBJ2-5	VJ bias	0.00870805	-0.862359	negative
+bias_TRBV6-4+TRBJ2-4	VJ bias	0.0085241	-0.535058	negative
+TRBJ2-2	J genes	0.00838758	0.771945	positive
+TRBV28	V genes	0.00821795	0.844487	positive
+TRBV24-1	V genes	0.00705116	-0.714149	negative
+clonotypes at 500k reads	depth	0.00674768	0.854468	positive
+bias_TRBV5-4+TRBJ1-2	VJ bias	0.00656411	-0.664851	negative
+TRBV2	V genes	0.00613761	0.842633	positive
+TRBV18	V genes	0.00603598	-0.806224	negative
+TRBV5-1	V genes	0.00587779	0.716745	positive
+n_v_trim_skew	VDJ stats	0.0055138	-0.714733	negative
+TRBV7-6	V genes	0.00509631	-0.742643	negative
+TRBV27	V genes	0.00496192	-0.759577	negative
+clonotypes at 200k reads	depth	0.0047872	0.804347	positive

@@ -16,19 +16,19 @@ Feature sets (all from the vAIRRify package):
 Every feature set is scored on the same repertoires: those with every block.
 
 Forests: vAIRRify's default baseline forest (400 trees, max_features=0.05, max_depth=10,
-class_weight="balanced_subsample", random_state=42).
+class_weight="balanced_subsample") with random_state=0.
 
 The out-of-fold SHAP values of the most important features are cached, with each repertoire's value of
 those features, batch, disease and ancestry, for every class's forest on the general repertoire
-properties (Supplementary Figure S2), the Influenza forest on the general properties and HLA carriage
-(Figure 3B-C, Supplementary Figure S3) and the HIV forest on HLA carriage (Supplementary Figure S4).
+properties (Supplementary Figure S2; its Influenza forest is Figure 3B-C and Supplementary Figure S3) and
+the HIV forest on HLA carriage (Supplementary Figure S4).
 
 Input: the tcrio dataset of build_vairrify_dataset.py (default data/vairrify/processed/malid).
 Outputs, in this directory:
   oof_predictions.tsv          one row per repertoire and feature set; P(class) per disease
   <run>_shap.tsv               one row per repertoire; SHAP value and value of the top features
   <run>_shap_importance.tsv    mean |SHAP| and direction of the top features
-  (runs: general_<class> for the six classes, general_hla_carriage_influenza, hla_carriage_hiv)
+  (runs: general_<class> for the six classes, hla_carriage_hiv)
 
 Needs the vairrify package (and tcrio, shap).
 
@@ -44,6 +44,7 @@ import pandas as pd
 import polars as pl
 
 import vairrify as vf
+from vairrify.baseline import default_forest
 from vairrify.features import FEATURE_BLOCKS
 
 HERE = Path(__file__).resolve().parent
@@ -58,11 +59,12 @@ FEATURE_SETS = {
     "hla_carriage": [HLA_CARRIAGE],
     "general_hla_carriage": GENERAL + [HLA_CARRIAGE],
 }
+FOREST = default_forest().set_params(random_state=0)
 CLASSES = {"hiv": "HIV", "t1d": "T1D", "lupus": "Lupus", "covid19": "Covid19", "influenza": "Influenza",
            "healthy": "Healthy/Background"}
 # SHAP runs: output file stem -> (feature set, target class). The top SHAP_TOP features are cached per run.
-SHAP_RUNS = {f"general_{slug}": ("general", cls) for slug, cls in CLASSES.items()}  # Supplementary Figure S2
-SHAP_RUNS["general_hla_carriage_influenza"] = ("general_hla_carriage", "Influenza")  # Figure 3B-C, S3
+# Supplementary Figure S2; general_influenza is also Figure 3B-C and Supplementary Figure S3.
+SHAP_RUNS = {f"general_{slug}": ("general", cls) for slug, cls in CLASSES.items()}
 SHAP_RUNS["hla_carriage_hiv"] = ("hla_carriage", "HIV")  # Supplementary Figure S4
 SHAP_TOP = 20
 
@@ -115,7 +117,7 @@ def main(dataset: Path):
     tables, shap_results = [], {}
     for name, bs in FEATURE_SETS.items():
         d = design(subset(reps, bs), exclude)
-        base = d.baseline(cv_column=CV_COLUMN, min_class_size=10)
+        base = d.baseline(cv_column=CV_COLUMN, min_class_size=10, rf=FOREST)
         print(name, f"{len(base.rows)} repertoires, {d.repertoires.X.shape[1]} features", flush=True)
         print(base.table.filter(pl.col("variable") == "disease").select("class", "auc", "ap"))
         rows = md.iloc[base.rows]

@@ -7,10 +7,10 @@ rearrangements) are reduced to one row per clone, i.e. per (specimen, `clone_id`
 specimen of the same participant.
 
 Outputs, in this directory:
-  {bcr,tcr}_vgene_counts.csv         clones per V gene, one row per specimen
+  {bcr,tcr}_vgene_counts.csv         clones per V gene, one row per specimen (with the influenza day-0
+                                     counts, the input of ../shortcut_learning_files/healthy_control_forests.py)
   {bcr,tcr}_vgene_counts_scaled.csv  the same, log1p-transformed, L2-normalized per specimen and
                                      standardized per V gene: the input of the PCA and PVCA of Figure 2
-                                     (and of healthy_control_forests.py, shortcut_learning_files/)
 
 Needs the Mal-ID data (see ../malid_airr_selection.py); reads ~47 GB of gzipped AIRR files, so give it
 several workers (~1.5 h with 20 workers, mostly BCR; each worker holds one participant's selected rows, at most ~10 GB).

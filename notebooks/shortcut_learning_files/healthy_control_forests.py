@@ -5,12 +5,23 @@ disease of a batch that holds controls and patients, or "Healthy" for a batch of
 Batches without controls are left out. Following Mal-ID's own cross-validation split, one forest
 per Mal-ID test fold is trained on the controls outside that fold and scored on every repertoire
 of the fold, controls and patients alike. Mal-ID assigns whole participants to test folds, so no
-participant is both trained on and scored. There is one set of forests per locus (BCR, TCR),
-each on the standardized V gene count matrix of Figure 2.
+participant is both trained on and scored. There is one set of forests per locus (BCR, TCR).
+
+The 37 influenza day-0 (pre-vaccination) specimens, which Mal-ID does not use, are added as healthy
+controls of the Flu vaccine UPenn 2021 batch (flu_day0_specimens.tsv, counted by
+count_flu_day0_vgenes.py). That batch then holds controls and patients (day 7), so its controls are
+labelled Influenza, a fifth class. Each day-0 specimen is in the test fold of its participant's day-7
+specimen, so no participant's day 0 is trained on while its day 7 is scored. The row order of
+flu_day0_specimens.tsv (by fold, then participant) is the order of the day-0 training rows, which the
+forests' bootstrap draws depend on.
+
+V gene matrices: Figure 2's clone counts plus the day-0 counts, log1p -> L2 per specimen ->
+standardized per V gene over all specimens, as Figure 2 scales its matrices.
 
 Forests: 500 trees, class_weight="balanced", random_state=0.
 
-Inputs: mal_id_variance_analysis_files/{specimen_metadata.tsv,{bcr,tcr}_vgene_counts_scaled.csv},
+Inputs: mal_id_variance_analysis_files/{specimen_metadata.tsv,{bcr,tcr}_vgene_counts.csv},
+shortcut_learning_files/flu_day0_{specimens.tsv,{bcr,tcr}_vgene_counts.csv},
 shortcut_learning_files/malid_test_folds.tsv (the test fold of each specimen in Mal-ID's
 in_house_peak_disease_timepoints split, as its models used it: the fold_id of Mal-ID's BCR and TCR
 test predictions, mal_id_eval_files/prediction_scores_BCR.tsv and malid_prediction_scores_TCR.tsv,
@@ -31,12 +42,20 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 from sklearn.ensemble import RandomForestClassifier
+from sklearn.preprocessing import Normalizer, StandardScaler
 
 HERE = Path(__file__).resolve().parent
 MATRICES = HERE.parent / "mal_id_variance_analysis_files"
 DATA_DIR = HERE  # shortcut_learning_files/, beside the notebook
 HEALTHY = "Healthy/Background"
-LABELS = ["Healthy", "HIV", "Lupus", "T1D"]
+FLU_BATCH = "Flu vaccine UPenn 2021"
+LABELS = ["Healthy", "HIV", "Lupus", "T1D", "Influenza"]
+
+
+def scale(counts):
+    """log1p, then L2 normalization per specimen, then standardization per V gene (as count_vgenes.py)."""
+    x = StandardScaler().fit_transform(Normalizer(norm="l2").fit_transform(np.log1p(counts.to_numpy())))
+    return pd.DataFrame(x, index=counts.index, columns=counts.columns)
 
 
 def batch_labels(meta):
@@ -54,12 +73,20 @@ def batch_labels(meta):
 
 def main():
     meta = pd.read_csv(MATRICES / "specimen_metadata.tsv", sep="\t")
+    day0 = pd.read_csv(DATA_DIR / "flu_day0_specimens.tsv", sep="\t")
+    assert not day0["specimen_label"].isin(meta["specimen_label"]).any()
+    assert (meta.set_index("specimen_label").loc[day0["day7_specimen_label"], "study_name"] == FLU_BATCH).all()
+    meta = pd.concat([meta, pd.DataFrame({"specimen_label": day0["specimen_label"], "study_name": FLU_BATCH,
+                                          "disease": HEALTHY})], ignore_index=True)
     labels = batch_labels(meta)
     meta = meta[meta["study_name"].isin(labels)].copy()
     meta["batch_label"] = meta["study_name"].map(labels)
     meta["role"] = np.where(meta["disease"] == HEALTHY, "control", "patient")
     meta["true_label"] = np.where(meta["role"] == "control", "Healthy", meta["batch_label"])
     folds = pd.read_csv(DATA_DIR / "malid_test_folds.tsv", sep="\t")
+    day7_fold = folds.set_index("specimen_label").loc[day0["day7_specimen_label"], "test_fold"].to_numpy()
+    assert (day0["test_fold"].to_numpy() == day7_fold).all(), "a day-0 specimen outside its participant's fold"
+    folds = pd.concat([folds, day0[["specimen_label", "test_fold"]]], ignore_index=True)
     meta = meta.merge(folds, on="specimen_label", how="left", validate="one_to_one")
     unscored = meta.loc[meta["test_fold"].isna(), "specimen_label"].tolist()
     assert set(unscored) <= {"M64-082", "M64-084"}, f"repertoires outside Mal-ID's test folds: {unscored}"
@@ -69,7 +96,9 @@ def main():
 
     out = []
     for locus in ("BCR", "TCR"):
-        x = pd.read_csv(MATRICES / f"{locus.lower()}_vgene_counts_scaled.csv", index_col=0)
+        counts = pd.concat([pd.read_csv(MATRICES / f"{locus.lower()}_vgene_counts.csv", index_col=0),
+                            pd.read_csv(DATA_DIR / f"flu_day0_{locus.lower()}_vgene_counts.csv", index_col=0)])
+        x = scale(counts.fillna(0).sort_index(axis=1))
         table = meta[meta.index.isin(x.index)]
         # Controls first, then patients, each in metadata order.
         table = pd.concat([table[table["role"] == "control"], table[table["role"] == "patient"]])

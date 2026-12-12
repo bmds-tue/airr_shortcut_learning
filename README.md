@@ -44,22 +44,21 @@ notebooks `mal_id_variance_analysis.ipynb` and `shortcut_learning.ipynb` describ
 
 - **`notebooks/`** — the notebooks, each with its `<notebook>_files/` directory holding its cached inputs
   and the scripts that compute them:
-  - `mal_id_variance_analysis_files/` — BCR and TCR V gene counts per repertoire, specimen metadata, PVCA
-    results; `count_vgenes.py` (V gene counts from the AIRR files), `pvca.R` (PVCA).
+  - `mal_id_variance_analysis_files/` — BCR and TCR V gene counts per repertoire, specimen metadata and
+    PVCA results, with the scripts that count the V genes from the sequence data and compute the PVCA.
   - `shortcut_learning_files/` — out-of-fold predictions and SHAP values of the random forests on TCR
     repertoire properties, sequencing runs of the TCR libraries, AFND allele frequencies, Mal-ID's TCR
-    scores, predictions of the healthy-control forests; `build_vairrify_dataset.py`,
-    `repertoire_property_forests.py`, `afnd_region_frequencies.py`, `healthy_control_forests.py`.
+    scores and predictions of the healthy-control forests, with the scripts that compute them.
   - `mal_id_eval_files/` — Mal-ID's test prediction scores per locus (BCR, TCR, BCR+TCR) and its
     single-submodel metamodel scores.
-  - `covid19_eval_files/` — prediction scores, cohort metadata, TCR signature hits, V gene PCA, Mal-ID
+  - `covid19_eval_files/` — prediction scores, cohort metadata, TCR signature hits, V gene PCA and Mal-ID
     cohort test scores.
   - `lupus_eval_files/` — prediction scores.
   - `t1d_eval_files/` — prediction scores (Mal-ID trained and retrained), baseline and DeepRC
-    predictions, HLA typing scores, cohort metadata, train/test split; `t1d_hla_typing_forest.py`.
-  - `paper_figures_common.py` — paths, plot style and cohort-metadata parsing shared by the notebooks.
-  - `malid_airr_selection.py` — Mal-ID's selection of specimens, sequencing runs and isotypes on its
-    public AIRR files, shared by the scripts that recompute inputs from the sequence data.
+    predictions, HLA typing scores, cohort metadata and train/test split, with the script that computes
+    the HLA typing scores.
+  - Shared code: paths, plot style and cohort-metadata parsing for all notebooks, and Mal-ID's selection
+    of specimens, sequencing runs and isotypes on its public AIRR files.
 - **`figures/`** — the figures written by the notebooks.
 
 ## Citation

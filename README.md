@@ -49,7 +49,9 @@ notebooks `mal_id_variance_analysis.ipynb` and `shortcut_learning.ipynb` describ
   - `shortcut_learning_files/` — out-of-fold predictions and SHAP values of the random forests on TCR
     repertoire properties, sequencing runs of the TCR libraries, AFND allele frequencies, Mal-ID's TCR
     scores and predictions of the healthy-control forests, with the scripts that compute them.
-  - `mal_id_eval_files/` — Mal-ID's test prediction scores per locus (BCR, TCR, BCR+TCR) and its
+  - `mal_id_eval_files/` — Mal-ID's test prediction scores per locus (BCR, TCR, BCR+TCR), its scores of
+    the influenza day-0 (pre-vaccination) specimens that serve as controls in Figure 4's Influenza tile,
+    the sequencing-run set of each HIV-study specimen, which defines the HIV batches in Figure 4, and its
     single-submodel metamodel scores.
   - `covid19_eval_files/` — prediction scores, cohort metadata, TCR signature hits, V gene PCA and Mal-ID
     cohort test scores.

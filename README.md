@@ -53,8 +53,9 @@ notebooks `mal_id_variance_analysis.ipynb` and `shortcut_learning.ipynb` describ
     metamodel scores, its scores of the influenza day-0 (pre-vaccination) specimens that serve as controls in
     the Influenza tiles of Figures 4 and S5 (metamodel and single-submodel metamodels), and the
     sequencing-run set of each HIV-study specimen, which defines the HIV batches in Figures 4 and S5.
-  - `covid19_eval_files/` — prediction scores, cohort metadata, TCR signature hits, V gene PCA and Mal-ID
-    cohort test scores.
+  - `covid19_eval_files/` — prediction scores, cohort metadata, TCR signature hits, V gene PCA, Mal-ID
+    cohort test scores and the sequencing run of each specimen, with the script that reads the runs
+    from the SRA read names.
   - `lupus_eval_files/` — prediction scores of Mal-ID's models on all sequences, without the FR1/CDR1
     requirement of Mal-ID's ETL.
   - `t1d_eval_files/` — prediction scores (Mal-ID trained and retrained), baseline and DeepRC

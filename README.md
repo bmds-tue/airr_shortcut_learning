@@ -55,7 +55,8 @@ notebooks `mal_id_variance_analysis.ipynb` and `shortcut_learning.ipynb` describ
     sequencing-run set of each HIV-study specimen, which defines the HIV batches in Figures 4 and S5.
   - `covid19_eval_files/` — prediction scores, cohort metadata, TCR signature hits, V gene PCA and Mal-ID
     cohort test scores.
-  - `lupus_eval_files/` — prediction scores.
+  - `lupus_eval_files/` — prediction scores of Mal-ID's models on all sequences, without the FR1/CDR1
+    requirement of Mal-ID's ETL.
   - `t1d_eval_files/` — prediction scores (Mal-ID trained and retrained), baseline and DeepRC
     predictions, HLA typing scores, cohort metadata and train/test split, with the script that computes
     the HLA typing scores.
